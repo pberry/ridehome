@@ -9,6 +9,8 @@ layout: category
 
 ### November
 
+- [Twenty-one prominent cryptographers form the Cryptography Incident Review Group amid rumors of AI lab breakthroughs; Anthropic's Steve Weis announced its launch](https://cyberscoop.com/cryptography-incident-review-group-ai-encryption-rumors/) (CyberScoop)
+- [AI companies are sitting on "bombshell" revelations that could disrupt a cornerstone of security for banks and governments within months, experts believe; Scott Aaronson cites "well-attested rumours" of AI breakthroughs on decades-old encryption maths](https://www.theguardian.com/technology/2026/nov/28/ai-artificial-intelligence-encryption-global-chaos) (The Guardian)
 - [The US Treasury's FinCEN says it is investigating a cybersecurity incident that "resulted in unauthorized access to a limited subset of its systems"](https://www.theverge.com/policy/1041957/fincen-treasury-cybersecurity-incident) (The Verge)
 - [Sources: The CIA, NGA, and ODNI found a breach of an unclassified open-source intelligence system, believed to have been carried out with Artex, an AI hacking tool released by a Chinese engineer](https://www.nytimes.com/2026/11/24/us/politics/spy-agencies-computer-network-breaches.html?unlocked_article_code=1.S1E.8Ak8.1m2taItvN8OT) (NYTimes)
 - [CrowdStrike agrees to acquire Zscaler, which develops network security tools, for ~$43.9B in an all-stock deal, one of the largest-ever deals in the sector](https://www.bloomberg.com/news/articles/2026-11-23/crowdstrike-reaches-44-billion-cybersecurity-deal-for-zscaler) (Bloomberg)

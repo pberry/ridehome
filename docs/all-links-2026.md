@@ -5,6 +5,17 @@
 <div class="page-with-sidebar" markdown="1">
 <div class="page-main-content" markdown="1">
 
+**Monday, November 30 2026 - Did Claude Crack Cryptography?**
+
+  * [Twenty-one prominent cryptographers form the Cryptography Incident Review Group amid rumors of AI lab breakthroughs; Anthropic's Steve Weis announced its launch](https://cyberscoop.com/cryptography-incident-review-group-ai-encryption-rumors/) (CyberScoop)
+  * [AI companies are sitting on "bombshell" revelations that could disrupt a cornerstone of security for banks and governments within months, experts believe; Scott Aaronson cites "well-attested rumours" of AI breakthroughs on decades-old encryption maths](https://www.theguardian.com/technology/2026/nov/28/ai-artificial-intelligence-encryption-global-chaos) (The Guardian)
+  * [Dario Amodei releases a new “pacing the frontier” essay, urging Congress to pass laws on risk assessments and preventing full RSI, and details Anthropic's moves](https://darioamodei.com/post/we-must-pace-the-frontier-part-2) (Dario Amodei's blog)
+  * [Anthropic will adopt a 14-day waiting period before using each new frontier model to build future models, a "speed limit" on full RSI, and has delayed pre-training of its next model to January](https://www.reuters.com/business/anthropic-adopt-waiting-period-before-using-frontier-ai-improve-future-ai-models-2026-11-30/) (Reuters)
+  * [AWS unveils AI-native document, spreadsheet, and presentation apps in AWS Quick, launching in preview in December and January, taking on Microsoft and Google](https://www.geekwire.com/2026/amazon-takes-on-microsoft-365-and-google-docs-with-its-own-ai-native-docs-spreadsheets-and-slides/) (GeekWire)
+  * [A potential SpaceX-Tesla merger will likely face scrutiny in the EU and China, a major Tesla market where SpaceX's military contractor status may raise concerns](https://www.wsj.com/business/deals/spacex-and-tesla-close-in-on-merger-to-consolidate-musks-empire-3c294f3e?st=YjRsD4) (WSJ)
+
+
+
 **Wednesday, November 25 2026 - Would Trump Pardon Jensen Huang?**
 
   * [Trump says a pardon for Jensen Huang is "always an option" but likely unnecessary, and it's "probably not too late" for the US to take an equity stake in Nvidia](https://nypost.com/2026/11/24/us-news/trump-leaves-door-open-to-jensen-huang-pardon-and-urges-him-not-to-plead-5th-to-congress-next-week/) (New York Post)

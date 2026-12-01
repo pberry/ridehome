@@ -9,6 +9,7 @@ layout: category
 
 ### November
 
+- [Anthropic will adopt a 14-day waiting period before using each new frontier model to build future models, a "speed limit" on full RSI, and has delayed pre-training of its next model to January](https://www.reuters.com/business/anthropic-adopt-waiting-period-before-using-frontier-ai-improve-future-ai-models-2026-11-30/) (Reuters)
 - [Anthropic rolls out "Install as app" in beta, which turns Claude artifacts into Mac and Windows apps with notifications, optional full computer access, and more](https://claude.com/resources/articles/install-as-app) (Anthropic)
 - [Anthropic says Claude users can now create, run, and share artifacts as desktop apps, capping a year that began with Claude stoking fears of software disruption](https://www.wsj.com/cio-journal/anthropics-claude-output-can-be-installed-as-software-e840ac45) (WSJ)
 - [Sources: Anthropic and OpenAI employees warn that internal, unreleased models have achieved rapid advances in reasoning, making them unsafe to release publicly](https://www.axios.com/2026/11/24/anthropic-openai-unreleased-ai-safety-risks) (Axios)

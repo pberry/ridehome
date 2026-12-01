@@ -3,16 +3,14 @@
 
 <section class="recent-shows">
   <h2>Most Recent Episode</h2>
-  <h3>Wednesday, November 25, 2026 - Would Trump Pardon Jensen Huang?</h3>
+  <h3>Monday, November 30, 2026 - Did Claude Crack Cryptography?</h3>
   <ul>
-    <li><a href="https://nypost.com/2026/11/24/us-news/trump-leaves-door-open-to-jensen-huang-pardon-and-urges-him-not-to-plead-5th-to-congress-next-week/">Trump says a pardon for Jensen Huang is "always an option" but likely unnecessary, and it's "probably not too late" for the US to take an equity stake in Nvidia</a> (New York Post) &mdash; 🤖 <a href="categories/regulation-policy.html" class="ai-category">Regulation/Policy</a></li>
-    <li><a href="https://www.cnbc.com/2026/11/25/trump-huang-pardon-politics.html">Trump says Huang shouldn't need to plead the Fifth at his House and Senate appearances next week; Rep. Jamie Raskin calls the whole thing "a money-making operation"</a> (CNBC) &mdash; 🤖 <a href="categories/regulation-policy.html" class="ai-category">Regulation/Policy</a></li>
-    <li><a href="https://www.nytimes.com/2026/11/23/technology/jensen-huang-nvidia-board-trump.html?unlocked_article_code=1.S1E.egnY.QfAUEI4qFyhS">Experts say Trump effectively overrode Nvidia's board, and reinstating Jensen Huang before its probe ends could invite shareholder suits and political scrutiny</a> (NYTimes) &mdash; 🤖 <a href="categories/regulation-policy.html" class="ai-category">Regulation/Policy</a></li>
-    <li><a href="https://www.cnbc.com/2026/11/24/jensen-huang-nvidia-employee-meeting.html">Sources: Jensen Huang tells employees Nvidia doesn't need a succession plan because of its unique business model, and that such a plan would create unnecessary hierarchy</a> (CNBC) &mdash; 🤖 <a href="categories/other-tech-news.html" class="ai-category">Other Tech News</a></li>
-    <li><a href="https://www.theverge.com/policy/1041957/fincen-treasury-cybersecurity-incident">The US Treasury's FinCEN says it is investigating a cybersecurity incident that "resulted in unauthorized access to a limited subset of its systems"</a> (The Verge) &mdash; 🤖 <a href="categories/security-privacy.html" class="ai-category">Security/Privacy</a></li>
-    <li><a href="https://www.nytimes.com/2026/11/24/us/politics/spy-agencies-computer-network-breaches.html?unlocked_article_code=1.S1E.8Ak8.1m2taItvN8OT">Sources: The CIA, NGA, and ODNI found a breach of an unclassified open-source intelligence system, believed to have been carried out with Artex, an AI hacking tool released by a Chinese engineer</a> (NYTimes) &mdash; 🤖 <a href="categories/security-privacy.html" class="ai-category">Security/Privacy</a></li>
-    <li><a href="https://claude.com/resources/articles/install-as-app">Anthropic rolls out "Install as app" in beta, which turns Claude artifacts into Mac and Windows apps with notifications, optional full computer access, and more</a> (Anthropic) &mdash; 🤖 <a href="categories/ai-machine-learning.html" class="ai-category">AI/Machine Learning</a></li>
-    <li><a href="https://www.wsj.com/cio-journal/anthropics-claude-output-can-be-installed-as-software-e840ac45">Anthropic says Claude users can now create, run, and share artifacts as desktop apps, capping a year that began with Claude stoking fears of software disruption</a> (WSJ) &mdash; 🤖 <a href="categories/ai-machine-learning.html" class="ai-category">AI/Machine Learning</a></li>
+    <li><a href="https://cyberscoop.com/cryptography-incident-review-group-ai-encryption-rumors/">Twenty-one prominent cryptographers form the Cryptography Incident Review Group amid rumors of AI lab breakthroughs; Anthropic's Steve Weis announced its launch</a> (CyberScoop) &mdash; 🤖 <a href="categories/security-privacy.html" class="ai-category">Security/Privacy</a></li>
+    <li><a href="https://www.theguardian.com/technology/2026/nov/28/ai-artificial-intelligence-encryption-global-chaos">AI companies are sitting on "bombshell" revelations that could disrupt a cornerstone of security for banks and governments within months, experts believe; Scott Aaronson cites "well-attested rumours" of AI breakthroughs on decades-old encryption maths</a> (The Guardian) &mdash; 🤖 <a href="categories/security-privacy.html" class="ai-category">Security/Privacy</a></li>
+    <li><a href="https://darioamodei.com/post/we-must-pace-the-frontier-part-2">Dario Amodei releases a new “pacing the frontier” essay, urging Congress to pass laws on risk assessments and preventing full RSI, and details Anthropic's moves</a> (Dario Amodei's blog) &mdash; 🤖 <a href="categories/regulation-policy.html" class="ai-category">Regulation/Policy</a></li>
+    <li><a href="https://www.reuters.com/business/anthropic-adopt-waiting-period-before-using-frontier-ai-improve-future-ai-models-2026-11-30/">Anthropic will adopt a 14-day waiting period before using each new frontier model to build future models, a "speed limit" on full RSI, and has delayed pre-training of its next model to January</a> (Reuters) &mdash; 🤖 <a href="categories/ai-machine-learning.html" class="ai-category">AI/Machine Learning</a></li>
+    <li><a href="https://www.geekwire.com/2026/amazon-takes-on-microsoft-365-and-google-docs-with-its-own-ai-native-docs-spreadsheets-and-slides/">AWS unveils AI-native document, spreadsheet, and presentation apps in AWS Quick, launching in preview in December and January, taking on Microsoft and Google</a> (GeekWire) &mdash; 🤖 <a href="categories/cloud-enterprise.html" class="ai-category">Cloud/Enterprise</a></li>
+    <li><a href="https://www.wsj.com/business/deals/spacex-and-tesla-close-in-on-merger-to-consolidate-musks-empire-3c294f3e?st=YjRsD4">A potential SpaceX-Tesla merger will likely face scrutiny in the EU and China, a major Tesla market where SpaceX's military contractor status may raise concerns</a> (WSJ) &mdash; 🤖 <a href="categories/regulation-policy.html" class="ai-category">Regulation/Policy</a></li>
   </ul>
 </section>
 
@@ -27,10 +25,6 @@
       <h3>Longreads 2026</h3>
       <p class="nav-description">Weekend reading recommendations from Friday episodes</p>
     </a>
-    <a href="2025-wrapped.html" class="nav-card">
-      <h3>2025 Wrapped</h3>
-      <p class="nav-description">Year in review with top sources and topics</p>
-    </a>
   </div>
 </nav>
 
@@ -38,13 +32,13 @@
 
 <section class="status-section" aria-labelledby="status-heading">
   <h2 id="status-heading">Current Status</h2>
-  <p class="status-updated">Last Updated: <time datetime="2026-11-25T17:35:40-08:00">November 25, 2026 at 05:35 PM PST</time></p>
+  <p class="status-updated">Last Updated: <time datetime="2026-12-01T00:20:29-08:00">December 01, 2026 at 12:20 AM PST</time></p>
 
   <div class="status-grid">
     <div class="status-card">
       <h3>Archive Size</h3>
       <ul class="status-list">
-        <li><span class="stat-label">Show Links</span> <span class="stat-value stat-number">13,503</span></li>
+        <li><span class="stat-label">Show Links</span> <span class="stat-value stat-number">13,509</span></li>
         <li><span class="stat-label">Weekend Longreads</span> <span class="stat-value stat-number">1,810</span></li>
       </ul>
     </div>
@@ -52,17 +46,17 @@
     <div class="status-card">
       <h3>Top Sources <span class="stat-period">(Last 6 Months)</span></h3>
       <ol class="status-list">
-        <li><span class="stat-label">Bloomberg</span> <span class="stat-value">(126 links)</span></li>
-        <li><span class="stat-label">The Verge</span> <span class="stat-value">(83 links)</span></li>
-        <li><span class="stat-label">WSJ</span> <span class="stat-value">(64 links)</span></li>
+        <li><span class="stat-label">Bloomberg</span> <span class="stat-value">(124 links)</span></li>
+        <li><span class="stat-label">The Verge</span> <span class="stat-value">(80 links)</span></li>
+        <li><span class="stat-label">WSJ</span> <span class="stat-value">(65 links)</span></li>
       </ol>
     </div>
 
     <div class="status-card">
       <h3>Top Topics <span class="stat-period">(Last 6 Months)</span></h3>
       <ol class="status-list">
-        <li><a href="categories/ai-machine-learning.html" class="stat-label">AI/Machine Learning</a> <span class="stat-value">(280 links)</span></li>
-        <li><a href="categories/hardware-chips.html" class="stat-label">Hardware/Chips</a> <span class="stat-value">(130 links)</span></li>
+        <li><a href="categories/ai-machine-learning.html" class="stat-label">AI/Machine Learning</a> <span class="stat-value">(274 links)</span></li>
+        <li><a href="categories/hardware-chips.html" class="stat-label">Hardware/Chips</a> <span class="stat-value">(126 links)</span></li>
         <li><a href="categories/regulation-policy.html" class="stat-label">Regulation/Policy</a> <span class="stat-value">(114 links)</span></li>
       </ol>
     </div>
@@ -111,6 +105,7 @@
     <div class="archive-column">
       <h3>Wrapped</h3>
       <ul>
+        <li><a href="2025-wrapped.html">2025</a></li>
         <li><a href="2024-wrapped.html">2024</a></li>
         <li><a href="2023-wrapped.html">2023</a></li>
         <li><a href="2022-wrapped.html">2022</a></li>

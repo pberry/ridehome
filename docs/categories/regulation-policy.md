@@ -9,6 +9,8 @@ layout: category
 
 ### November
 
+- [Dario Amodei releases a new “pacing the frontier” essay, urging Congress to pass laws on risk assessments and preventing full RSI, and details Anthropic's moves](https://darioamodei.com/post/we-must-pace-the-frontier-part-2) (Dario Amodei's blog)
+- [A potential SpaceX-Tesla merger will likely face scrutiny in the EU and China, a major Tesla market where SpaceX's military contractor status may raise concerns](https://www.wsj.com/business/deals/spacex-and-tesla-close-in-on-merger-to-consolidate-musks-empire-3c294f3e?st=YjRsD4) (WSJ)
 - [Trump says a pardon for Jensen Huang is "always an option" but likely unnecessary, and it's "probably not too late" for the US to take an equity stake in Nvidia](https://nypost.com/2026/11/24/us-news/trump-leaves-door-open-to-jensen-huang-pardon-and-urges-him-not-to-plead-5th-to-congress-next-week/) (New York Post)
 - [Trump says Huang shouldn't need to plead the Fifth at his House and Senate appearances next week; Rep. Jamie Raskin calls the whole thing "a money-making operation"](https://www.cnbc.com/2026/11/25/trump-huang-pardon-politics.html) (CNBC)
 - [Experts say Trump effectively overrode Nvidia's board, and reinstating Jensen Huang before its probe ends could invite shareholder suits and political scrutiny](https://www.nytimes.com/2026/11/23/technology/jensen-huang-nvidia-board-trump.html?unlocked_article_code=1.S1E.egnY.QfAUEI4qFyhS) (NYTimes)
