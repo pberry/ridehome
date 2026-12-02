@@ -7,6 +7,10 @@ layout: category
 
 ## 2026
 
+### December
+
+- [Sources: OpenAI has been struggling to close a $20B round at a $1.25T valuation, after cutting its $30B target at $1.4T+, and extends the deadline for investors](https://www.ft.com/content/8426bab7-6a3a-474b-a900-e9cfc3a79b26) (FT)
+
 ### November
 
 - [Anthropic closes up 17% at $97.17 in its Nasdaq debut, giving it a market cap of $1.3T, after opening at $111.50, up 34% from its IPO price](https://www.reuters.com/business/finance/anthropics-historic-debut-put-ais-promise-peril-wall-st-test-2026-11-19/) (Reuters)

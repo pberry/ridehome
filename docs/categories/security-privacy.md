@@ -7,6 +7,12 @@ layout: category
 
 ## 2026
 
+### December
+
+- [Anthropic releases theoretical papers on lattice cryptography, a type of post-quantum cryptography, saying the results have no practical security consequences](https://x.com/anthropicai/status/2127538548119339339) (X)
+- [Anthropic says Claude found flaws in some post-quantum encryption standards using unreleased models, shared the results with outside cryptographers and the US government, and none pose an imminent threat](https://www.bloomberg.com/news/articles/2026-11-30/anthropic-says-cryptography-findings-don-t-threaten-systems) (Bloomberg)
+- [Cryptographers say Anthropic's lattice findings don't threaten today's encryption like RSA, but could undercut post-quantum standards like ML-KEM and ML-DSA if paired with a working quantum computer](https://www.wired.com/story/anthropic-lattice-post-quantum-encryption-research/) (Wired)
+
 ### November
 
 - [Twenty-one prominent cryptographers form the Cryptography Incident Review Group amid rumors of AI lab breakthroughs; Anthropic's Steve Weis announced its launch](https://cyberscoop.com/cryptography-incident-review-group-ai-encryption-rumors/) (CyberScoop)

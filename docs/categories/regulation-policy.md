@@ -7,6 +7,10 @@ layout: category
 
 ## 2026
 
+### December
+
+- [Prepared remarks: Jensen Huang says he did not give sensitive information to alleged Chinese spy Alice Huang, as he appears before a closed-door House hearing](https://www.ft.com/content/b13343d9-0394-4a01-b904-4ac3cb0236a7) (FT)
+
 ### November
 
 - [Dario Amodei releases a new “pacing the frontier” essay, urging Congress to pass laws on risk assessments and preventing full RSI, and details Anthropic's moves](https://darioamodei.com/post/we-must-pace-the-frontier-part-2) (Dario Amodei's blog)
