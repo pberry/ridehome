@@ -9,6 +9,10 @@ layout: category
 
 ### December
 
+- [Rep. Brian Mast says Nvidia General Counsel Tim Teter's testimony "absolutely" contradicted what House committee leaders heard from Jensen Huang a day earlier](https://www.cnbc.com/2026/12/02/nvidia-tim-teter-jensen-huang-china-congress.html) (CNBC)
+- [Rep. Greg Meeks says Nvidia General Counsel Tim Teter told House committee leaders he had concerns about Jensen Huang being reinstated as CEO](https://www.bloomberg.com/news/articles/2026-12-03/teter-had-concerns-over-huang-s-return-as-ceo-us-lawmaker-says) (Bloomberg)
+- [US House Rep. Greg Meeks says Jensen Huang admitted under oath before Congress that some Nvidia AI chips were "diverted to China", reversing years of denials](https://www.bloomberg.com/news/articles/2026-12-02/jensen-huang-admits-nvidia-ai-chips-were-diverted-to-china) (Bloomberg)
+- [US lawmakers say Jensen Huang showed "willful blindness" toward national security, revealing he left his phone and computer unattended around a suspected Chinese spy with whom he was having an affair](https://www.bloomberg.com/news/articles/2026-12-01/nvidia-s-jensen-huang-arrives-on-capitol-hill-for-questioning) (Bloomberg)
 - [Prepared remarks: Jensen Huang says he did not give sensitive information to alleged Chinese spy Alice Huang, as he appears before a closed-door House hearing](https://www.ft.com/content/b13343d9-0394-4a01-b904-4ac3cb0236a7) (FT)
 
 ### November

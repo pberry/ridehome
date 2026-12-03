@@ -7,6 +7,10 @@ layout: category
 
 ## 2026
 
+### December
+
+- [Amazon buys an additional 120 Blue Origin New Glenn launches to deploy 5,000+ next-gen Leo satellites beginning in 2029; the deal includes a dedicated launchpad](https://www.bloomberg.com/news/articles/2026-12-03/amazon-buys-120-more-rocket-launches-from-bezos-blue-origin) (Bloomberg)
+
 ### November
 
 - [Sources: Jensen Huang tells employees Nvidia doesn't need a succession plan because of its unique business model, and that such a plan would create unnecessary hierarchy](https://www.cnbc.com/2026/11/24/jensen-huang-nvidia-employee-meeting.html) (CNBC)

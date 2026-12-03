@@ -7,6 +7,10 @@ layout: category
 
 ## 2026
 
+### December
+
+- [AWS launches Greenlight, an automated reasoning service that uses math logic to enforce business rules and block AI agents' actions that break them, in preview](https://www.fastcompany.com/91649738/amazon-thinks-math-can-solve-ai-agents-biggest-problem) (Fast Company)
+
 ### November
 
 - [AWS unveils AI-native document, spreadsheet, and presentation apps in AWS Quick, launching in preview in December and January, taking on Microsoft and Google](https://www.geekwire.com/2026/amazon-takes-on-microsoft-365-and-google-docs-with-its-own-ai-native-docs-spreadsheets-and-slides/) (GeekWire)

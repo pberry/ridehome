@@ -5,6 +5,28 @@
 <div class="page-with-sidebar" markdown="1">
 <div class="page-main-content" markdown="1">
 
+**Thursday, December 03 2026 - Back To Panic Stations On Encryption?**
+
+  * [Amazon, Anthropic, Apple, Cloudflare, Google, Microsoft, OpenAI, and Oracle jointly back US guidance urging faster adoption of NIST's post-quantum cryptography](https://www.anthropic.com/news/joint-statement-post-quantum-cryptography) (Anthropic)
+  * [NSA urges an immediate cryptographic upgrade, saying leading AI companies privately alerted the US government to previously unknown weaknesses in present-day encryption](https://www.wsj.com/tech/ai/nsa-urges-immediate-cryptographic-upgrade-citing-ai-and-quantum-advances-da78cdfc) (WSJ)
+  * [Filippo Valsorda: The NSA's advisory urging an immediate move to post-quantum cryptography is "not business as usual"](https://words.filippo.io/nsa-advisory/) (Filippo Valsorda)
+  * [Rep. Brian Mast says Nvidia General Counsel Tim Teter's testimony "absolutely" contradicted what House committee leaders heard from Jensen Huang a day earlier](https://www.cnbc.com/2026/12/02/nvidia-tim-teter-jensen-huang-china-congress.html) (CNBC)
+  * [Rep. Greg Meeks says Nvidia General Counsel Tim Teter told House committee leaders he had concerns about Jensen Huang being reinstated as CEO](https://www.bloomberg.com/news/articles/2026-12-03/teter-had-concerns-over-huang-s-return-as-ceo-us-lawmaker-says) (Bloomberg)
+  * [Amazon buys an additional 120 Blue Origin New Glenn launches to deploy 5,000+ next-gen Leo satellites beginning in 2029; the deal includes a dedicated launchpad](https://www.bloomberg.com/news/articles/2026-12-03/amazon-buys-120-more-rocket-launches-from-bezos-blue-origin) (Bloomberg)
+  * [Plaud One review: the AI earbuds have good audio quality, stellar AI notetaking, and 4G connectivity included, but recording impacts battery and ANC is mediocre](https://www.engadget.com/2331559/plaud-one-review/) (Engadget)
+
+
+
+**Wednesday, December 02 2026 - Jensen Admitted Nvidia Chips Went To China?**
+
+  * [US House Rep. Greg Meeks says Jensen Huang admitted under oath before Congress that some Nvidia AI chips were "diverted to China", reversing years of denials](https://www.bloomberg.com/news/articles/2026-12-02/jensen-huang-admits-nvidia-ai-chips-were-diverted-to-china) (Bloomberg)
+  * [US lawmakers say Jensen Huang showed "willful blindness" toward national security, revealing he left his phone and computer unattended around a suspected Chinese spy with whom he was having an affair](https://www.bloomberg.com/news/articles/2026-12-01/nvidia-s-jensen-huang-arrives-on-capitol-hill-for-questioning) (Bloomberg)
+  * [AWS launches Greenlight, an automated reasoning service that uses math logic to enforce business rules and block AI agents' actions that break them, in preview](https://www.fastcompany.com/91649738/amazon-thinks-math-can-solve-ai-agents-biggest-problem) (Fast Company)
+  * [OpenAI rolls out Dots access to ChatGPT Plus subscribers at no extra cost in the US, the UK, the EEA, and Switzerland; US users can now use Wallet for purchases](https://www.thedeepview.com/articles/dots-opens-up-with-app-redesign-and-new-users) (The Deep View)
+  * [Spotify rolls out Wrapped 2026, adding specialized versions for artists, creators, and others, Audio Twins, Time Machine, artist "trading cards", and more](https://techcrunch.com/2026/12/02/spotify-wrapped-2026-introduces-audio-twins-artist-trading-cards-and-a-time-machine/) (TechCrunch)
+
+
+
 **Tuesday, December 01 2026 - Jensen Tells Congress His Side**
 
   * [Anthropic releases theoretical papers on lattice cryptography, a type of post-quantum cryptography, saying the results have no practical security consequences](https://x.com/anthropicai/status/2127538548119339339) (X)

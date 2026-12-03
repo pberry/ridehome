@@ -7,6 +7,10 @@ layout: category
 
 ## 2026
 
+### December
+
+- [Spotify rolls out Wrapped 2026, adding specialized versions for artists, creators, and others, Audio Twins, Time Machine, artist "trading cards", and more](https://techcrunch.com/2026/12/02/spotify-wrapped-2026-introduces-audio-twins-artist-trading-cards-and-a-time-machine/) (TechCrunch)
+
 ### October
 
 - [Sources: Spotify aims to launch an AI product in Q1 2027 that lets subscribers create their own remixes and covers for ~$5 per month, pending licensing deals](https://www.ft.com/content/50286bd0-7158-4347-81d8-011cd164f75b) (FT)

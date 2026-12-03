@@ -7,6 +7,10 @@ layout: category
 
 ## 2026
 
+### December
+
+- [OpenAI rolls out Dots access to ChatGPT Plus subscribers at no extra cost in the US, the UK, the EEA, and Switzerland; US users can now use Wallet for purchases](https://www.thedeepview.com/articles/dots-opens-up-with-app-redesign-and-new-users) (The Deep View)
+
 ### November
 
 - [Anthropic will adopt a 14-day waiting period before using each new frontier model to build future models, a "speed limit" on full RSI, and has delayed pre-training of its next model to January](https://www.reuters.com/business/anthropic-adopt-waiting-period-before-using-frontier-ai-improve-future-ai-models-2026-11-30/) (Reuters)

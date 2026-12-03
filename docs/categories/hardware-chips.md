@@ -9,6 +9,7 @@ layout: category
 
 ### December
 
+- [Plaud One review: the AI earbuds have good audio quality, stellar AI notetaking, and 4G connectivity included, but recording impacts battery and ANC is mediocre](https://www.engadget.com/2331559/plaud-one-review/) (Engadget)
 - [Nvidia unveils Kyber Galaxy, a space-designed AI system that packs 72 Rubin GPUs and 36 Vera CPUs into a compact box, set to launch via SpaceX in 2027](https://www.cnbc.com/2026/12/01/nvidia-kyber-galaxy-spacex-space.html) (CNBC)
 
 ### November

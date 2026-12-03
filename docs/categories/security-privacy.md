@@ -9,6 +9,9 @@ layout: category
 
 ### December
 
+- [Amazon, Anthropic, Apple, Cloudflare, Google, Microsoft, OpenAI, and Oracle jointly back US guidance urging faster adoption of NIST's post-quantum cryptography](https://www.anthropic.com/news/joint-statement-post-quantum-cryptography) (Anthropic)
+- [NSA urges an immediate cryptographic upgrade, saying leading AI companies privately alerted the US government to previously unknown weaknesses in present-day encryption](https://www.wsj.com/tech/ai/nsa-urges-immediate-cryptographic-upgrade-citing-ai-and-quantum-advances-da78cdfc) (WSJ)
+- [Filippo Valsorda: The NSA's advisory urging an immediate move to post-quantum cryptography is "not business as usual"](https://words.filippo.io/nsa-advisory/) (Filippo Valsorda)
 - [Anthropic releases theoretical papers on lattice cryptography, a type of post-quantum cryptography, saying the results have no practical security consequences](https://x.com/anthropicai/status/2127538548119339339) (X)
 - [Anthropic says Claude found flaws in some post-quantum encryption standards using unreleased models, shared the results with outside cryptographers and the US government, and none pose an imminent threat](https://www.bloomberg.com/news/articles/2026-11-30/anthropic-says-cryptography-findings-don-t-threaten-systems) (Bloomberg)
 - [Cryptographers say Anthropic's lattice findings don't threaten today's encryption like RSA, but could undercut post-quantum standards like ML-KEM and ML-DSA if paired with a working quantum computer](https://www.wired.com/story/anthropic-lattice-post-quantum-encryption-research/) (Wired)
