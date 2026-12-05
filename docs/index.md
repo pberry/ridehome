@@ -103,6 +103,7 @@
     <div class="archive-column">
       <h3>Wrapped</h3>
       <ul>
+        <li><a href="2026-wrapped.html">2026</a></li>
         <li><a href="2025-wrapped.html">2025</a></li>
         <li><a href="2024-wrapped.html">2024</a></li>
         <li><a href="2023-wrapped.html">2023</a></li>
