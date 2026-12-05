@@ -6,6 +6,13 @@ The format is based on [Keep a Changelog](https://keepachangelog.com/en/1.0.0/).
 
 ## [Unreleased]
 
+### Added
+- **Festive Wrapped styling** 🎄 - Year-end Wrapped pages get holiday cheer via CSS
+  - Twinkling string of lights, gentle CSS snowfall, candy-cane `h2` underlines, garland section dividers with 🎁/⛄/🔔 ornaments, present-wrapped tables with gold podium ribbons, and a holiday greeting card
+  - Markup hooks live in `docs/_includes/wrapped-header.md`, so every year's report (2018–2026) picks it up without regeneration
+  - Styles in `docs/assets/main.scss` are scoped with `.post-content:has(.festive-wrapped)`; the rest of the site is untouched
+  - Light/dark theme aware with WCAG AA text colors; respects `prefers-reduced-motion` (lights stop twinkling, snow stops) and hides decorations when printing
+
 ## [2.2.0] - 2026-06-28
 
 ### Added

@@ -965,3 +965,220 @@ a.ai-category:focus {
     margin-bottom: 2em;
   }
 }
+
+/* ==========================================================================
+   Festive Wrapped 🎄
+   Scoped to year-end Wrapped pages via the .festive-wrapped marker emitted
+   by _includes/wrapped-header.md. Nothing here touches the rest of the site.
+   ========================================================================== */
+
+$xmas-red:        #b3202a;  // 6.3:1 on $base3
+$xmas-red-dark:   #ff6b6b;  // 5.6:1 on $base03
+$xmas-green:      #1d6b34;  // 6.2:1 on $base3
+$xmas-green-dark: #5fd38a;  // 8.4:1 on $base03
+$xmas-gold:       #d4a017;
+$xmas-snow:       #ffffff;
+
+.post-content:has(.festive-wrapped) {
+  --xmas-red: #{$xmas-red};
+  --xmas-green: #{$xmas-green};
+  --xmas-gold: #{$xmas-gold};
+  --xmas-tint: #{rgba($xmas-red, 0.06)};
+  --xmas-snow: #{$base1};
+  position: relative;
+}
+
+[data-theme="dark"] .post-content:has(.festive-wrapped) {
+  --xmas-red: #{$xmas-red-dark};
+  --xmas-green: #{$xmas-green-dark};
+  --xmas-tint: #{rgba($xmas-green-dark, 0.06)};
+  --xmas-snow: #{$xmas-snow};
+}
+
+/* --- String of twinkling lights across the top --- */
+.festive-wrapped .xmas-lights {
+  display: flex;
+  justify-content: space-between;
+  position: relative;
+  height: 2.2em;
+  margin: 0 0 0.5em;
+  padding: 0 0.5em;
+
+  // the wire
+  &::before {
+    content: "";
+    position: absolute;
+    inset: 0 0 auto 0;
+    height: 0.9em;
+    border-bottom: 2px solid var(--xmas-green);
+    border-radius: 0 0 50% 50% / 0 0 100% 100%;
+  }
+
+  span {
+    position: relative;
+    top: 0.75em;
+    width: 0.7em;
+    height: 1.05em;
+    border-radius: 50%;
+    background: var(--xmas-red);
+    box-shadow: 0 0.2em 1em 0.1em var(--xmas-red);
+    animation: xmas-twinkle 1.6s ease-in-out infinite alternate;
+
+    // little socket cap
+    &::before {
+      content: "";
+      position: absolute;
+      top: -0.3em;
+      left: 0.12em;
+      width: 0.46em;
+      height: 0.35em;
+      border-radius: 2px;
+      background: var(--text-tertiary);
+    }
+
+    &:nth-child(4n+2) { background: var(--xmas-gold);  box-shadow: 0 0.2em 1em 0.1em var(--xmas-gold);  animation-delay: 0.4s; }
+    &:nth-child(4n+3) { background: var(--xmas-green); box-shadow: 0 0.2em 1em 0.1em var(--xmas-green); animation-delay: 0.8s; }
+    &:nth-child(4n+4) { background: #3ca0e6;          box-shadow: 0 0.2em 1em 0.1em #3ca0e6;          animation-delay: 1.2s; }
+    &:nth-child(odd)  { top: 0.95em; }
+  }
+}
+
+@keyframes xmas-twinkle {
+  0%   { opacity: 1;    filter: brightness(1.15); }
+  100% { opacity: 0.35; filter: brightness(0.7);  box-shadow: none; }
+}
+
+/* --- Gentle snowfall (decorative, click-through) --- */
+.festive-wrapped .snowfall {
+  position: fixed;
+  inset: 0;
+  overflow: hidden;
+  pointer-events: none;
+  z-index: 0;
+
+  span {
+    position: absolute;
+    top: -2em;
+    color: var(--xmas-snow);
+    opacity: 0.7;
+    font-size: 1.1em;
+    animation: xmas-snowfall 14s linear infinite;
+
+    @for $i from 1 through 14 {
+      &:nth-child(#{$i}) {
+        left: ($i * 7 - 4) * 1%;
+        font-size: 0.7em + ($i % 4) * 0.3em;
+        animation-duration: 10s + ($i % 5) * 2.5s;
+        animation-delay: -($i * 1.7s);
+      }
+    }
+  }
+}
+
+@keyframes xmas-snowfall {
+  0%   { transform: translate(0, 0) rotate(0deg); }
+  50%  { transform: translate(2em, 55vh) rotate(180deg); }
+  100% { transform: translate(-1em, 110vh) rotate(360deg); }
+}
+
+/* --- Headings: candy-cane underline --- */
+.post-content:has(.festive-wrapped) {
+  > *:not(.festive-wrapped) {
+    position: relative;
+    z-index: 1;
+  }
+
+  h2 {
+    color: var(--xmas-red);
+    border-bottom: 0;
+    padding-bottom: 0.45em;
+    background:
+      repeating-linear-gradient(
+        -45deg,
+        var(--xmas-red) 0 8px,
+        #{$xmas-snow} 8px 16px
+      ) bottom left / 100% 6px no-repeat;
+    border-radius: 0 0 3px 3px;
+  }
+
+  h3 {
+    color: var(--xmas-green);
+  }
+
+  /* --- Section dividers become garland with an ornament --- */
+  hr {
+    border: 0;
+    height: 1.4em;
+    margin: 2.5em 0;
+    overflow: visible;
+    text-align: center;
+    background:
+      radial-gradient(circle, var(--xmas-green) 2px, transparent 3px) center / 12px 12px repeat-x;
+
+    &::after {
+      content: "🎁";
+      display: inline-block;
+      padding: 0 0.6em;
+      background: var(--bg-primary);
+      font-size: 1.1em;
+      line-height: 1.4em;
+    }
+  }
+
+  hr:nth-of-type(3n+2)::after { content: "⛄"; }
+  hr:nth-of-type(3n+3)::after { content: "🔔"; }
+
+  /* --- Tables: wrapped like presents --- */
+  table {
+    border: 2px solid var(--xmas-green);
+    border-radius: 8px;
+    overflow: hidden;
+    border-collapse: separate;
+    border-spacing: 0;
+    box-shadow: 0 4px 14px rgba(0, 0, 0, 0.08);
+  }
+
+  th {
+    background: var(--xmas-green);
+    color: var(--bg-primary);
+    border-color: var(--xmas-green);
+  }
+
+  td {
+    border-color: var(--bg-secondary);
+  }
+
+  tr:nth-child(even) {
+    background-color: var(--xmas-tint);
+  }
+
+  // Podium rows (🥇🥈🥉) get a gold ribbon
+  tbody tr:nth-child(-n+3) td:first-child {
+    box-shadow: inset 4px 0 0 var(--xmas-gold);
+  }
+
+  strong {
+    color: var(--xmas-red);
+  }
+
+  /* --- Holiday greeting card --- */
+  .festive-greeting {
+    margin: 1.5em 0;
+    padding: 0.9em 1.2em;
+    text-align: center;
+    font-style: italic;
+    border: 2px dashed var(--xmas-red);
+    border-radius: 10px;
+    background: var(--xmas-tint);
+  }
+}
+
+/* Respect users who prefer less motion: lights glow steadily, snow stays home */
+@media (prefers-reduced-motion: reduce) {
+  .festive-wrapped .xmas-lights span { animation: none; }
+  .festive-wrapped .snowfall { display: none; }
+}
+
+@media print {
+  .festive-wrapped { display: none; }
+}
