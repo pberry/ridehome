@@ -10,6 +10,12 @@ title: Weekend Longreads 2026
 <div class="page-with-sidebar" markdown="1">
 <div class="page-main-content" markdown="1">
 
+**Friday, December 04 2026**
+
+  * [⁠Roughly nine out of 10 time capsules go missing; a history of the time capsule, from the 1939 World's Fair to Voyager⁠](https://longreads.com/2026/11/05/time-capsules-ashley-stimpson/) (Longreads)
+
+
+
 **Friday, November 20 2026**
 
   * [Current and former Nvidia staffers describe decades of abusive behavior and humiliation by Jensen Huang, who they say ruled through fear](https://www.nytimes.com/2026/11/20/technology/jensen-huang-nvidia-culture.html?unlocked_article_code=1.R1E.IEmx.Gn88RJ0uVjFO) (The New York Times)

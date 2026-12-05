@@ -5,6 +5,15 @@
 <div class="page-with-sidebar" markdown="1">
 <div class="page-main-content" markdown="1">
 
+**Friday, December 04 2026 - Huang's Testimony Disaster**
+
+  * [⁠As some Republicans turn on the president over Nvidia and China, some Trump allies fear he has tied his own fate to Huang's credibility and could be impeached⁠](https://www.axios.com/2026/12/04/trump-nvidia-impeachment-jensen-huang) (Axios)
+  * [⁠Sources: the NSA recently asked OpenAI and Anthropic to pause cryptography research and limit further work to a small team coordinating closely with the agency⁠](https://www.nytimes.com/2026/12/03/us/cybersecurity-encryption-ai-nsa.html?unlocked_article_code=1.VFE.f28J.N8JwGPx1-bwU) (NYTimes)
+  * [⁠Sources: the AI lab discovery that triggered the NSA alert is separate from Anthropic's theoretical quantum research and involves "other algorithms currently in use," UK's NCSC confirms⁠](https://www.ft.com/content/319cf763-44ce-4597-bfd6-518d73038f39) (FT)
+  * [⁠Sources: OpenAI ended November with $50B in annualized revenue, about where it stood two months earlier and 20% lower than its internal outlook for the quarter⁠](https://www.wsj.com/tech/ai/anthropic-ipo-openai-funding-a98add56?st=2gzGWv) (WSJ)
+
+
+
 **Thursday, December 03 2026 - Back To Panic Stations On Encryption?**
 
   * [Amazon, Anthropic, Apple, Cloudflare, Google, Microsoft, OpenAI, and Oracle jointly back US guidance urging faster adoption of NIST's post-quantum cryptography](https://www.anthropic.com/news/joint-statement-post-quantum-cryptography) (Anthropic)
