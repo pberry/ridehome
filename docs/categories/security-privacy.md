@@ -9,6 +9,7 @@ layout: category
 
 ### December
 
+- [Sources: the NSA is weighing security clearances and a first look at AI cryptography findings, after asking Google, OpenAI, and Anthropic to pause such research](https://www.reuters.com/world/us-nsa-weighing-restrictions-ai-powered-cryptography-work-2026-12-06/) (Reuters)
 - [Amazon, Anthropic, Apple, Cloudflare, Google, Microsoft, OpenAI, and Oracle jointly back US guidance urging faster adoption of NIST's post-quantum cryptography](https://www.anthropic.com/news/joint-statement-post-quantum-cryptography) (Anthropic)
 - [NSA urges an immediate cryptographic upgrade, saying leading AI companies privately alerted the US government to previously unknown weaknesses in present-day encryption](https://www.wsj.com/tech/ai/nsa-urges-immediate-cryptographic-upgrade-citing-ai-and-quantum-advances-da78cdfc) (WSJ)
 - [Filippo Valsorda: The NSA's advisory urging an immediate move to post-quantum cryptography is "not business as usual"](https://words.filippo.io/nsa-advisory/) (Filippo Valsorda)

@@ -3,12 +3,16 @@
 
 <section class="recent-shows">
   <h2>Most Recent Episode</h2>
-  <h3>Friday, December 04, 2026 - Huang's Testimony Disaster</h3>
+  <h3>Monday, December 07, 2026 - Tesla And SpaceX Call Off The Merger</h3>
   <ul>
-    <li><a href="https://www.axios.com/2026/12/04/trump-nvidia-impeachment-jensen-huang">⁠As some Republicans turn on the president over Nvidia and China, some Trump allies fear he has tied his own fate to Huang's credibility and could be impeached⁠</a> (Axios)</li>
-    <li><a href="https://www.nytimes.com/2026/12/03/us/cybersecurity-encryption-ai-nsa.html?unlocked_article_code=1.VFE.f28J.N8JwGPx1-bwU">⁠Sources: the NSA recently asked OpenAI and Anthropic to pause cryptography research and limit further work to a small team coordinating closely with the agency⁠</a> (NYTimes)</li>
-    <li><a href="https://www.ft.com/content/319cf763-44ce-4597-bfd6-518d73038f39">⁠Sources: the AI lab discovery that triggered the NSA alert is separate from Anthropic's theoretical quantum research and involves "other algorithms currently in use," UK's NCSC confirms⁠</a> (FT)</li>
-    <li><a href="https://www.wsj.com/tech/ai/anthropic-ipo-openai-funding-a98add56?st=2gzGWv">⁠Sources: OpenAI ended November with $50B in annualized revenue, about where it stood two months earlier and 20% lower than its internal outlook for the quarter⁠</a> (WSJ)</li>
+    <li><a href="https://www.bloomberg.com/news/articles/2026-12-07/tesla-ends-talks-to-combine-with-spacex-unable-to-agree-terms">Tesla terminates merger discussions with SpaceX after special committees of both companies were unable to agree on terms, including a valuation; TSLA falls 9%+</a> (Bloomberg) &mdash; 🤖 <a href="categories/regulation-policy.html" class="ai-category">Regulation/Policy</a></li>
+    <li><a href="https://www.reuters.com/world/us-nsa-weighing-restrictions-ai-powered-cryptography-work-2026-12-06/">Sources: the NSA is weighing security clearances and a first look at AI cryptography findings, after asking Google, OpenAI, and Anthropic to pause such research</a> (Reuters) &mdash; 🤖 <a href="categories/security-privacy.html" class="ai-category">Security/Privacy</a></li>
+    <li><a href="https://x.com/darioamodei/status/2129780817027379486">Dario Amodei proposes pacing AI development globally by having democracies use regulation and crackdowns on chip exports and distillation to slow down China</a> (X) &mdash; 🤖 <a href="categories/regulation-policy.html" class="ai-category">Regulation/Policy</a></li>
+    <li><a href="https://www.reuters.com/world/china/anthropic-ceo-says-us-should-only-pause-ai-development-if-china-does-too-2026-12-07/">Anthropic CEO Dario Amodei says the US should not unilaterally pause AI development unless China joins too, calling the odds of China signing on "very low," but "we should try"</a> (Reuters) &mdash; 🤖 <a href="categories/regulation-policy.html" class="ai-category">Regulation/Policy</a></li>
+    <li><a href="https://www.technologyreview.com/2026/12/07/1151253/openais-chief-scientist-we-must-establish-a-stopping-point/">OpenAI chief scientist Jakub Pachocki proposes a mutual, enforceable stopping point for pretraining, built on the in-house "perplexity" scores OpenAI has tracked since GPT-2</a> (MIT Technology Review) &mdash; 🤖 <a href="categories/ai-machine-learning.html" class="ai-category">AI/Machine Learning</a></li>
+    <li><a href="https://defensesindepth.bio/quantifying-the-mathocalypse/">Analysis: 32 of the 100 most-studied open math problems were resolved since May, more than in 1992-2025 combined; a typical AI solution cost ~$100 in compute</a> (Defenses in Depth) &mdash; 🤖 <a href="categories/ai-machine-learning.html" class="ai-category">AI/Machine Learning</a></li>
+    <li><a href="https://www.nature.com/articles/d41586-026-03994-0">OpenAI says it has shown there are infinitely many distinct ways for a four-dimensional sphere to exist, resolving a problem mathematicians couldn't settle for decades</a> (Nature) &mdash; 🤖 <a href="categories/ai-machine-learning.html" class="ai-category">AI/Machine Learning</a></li>
+    <li><a href="https://www.nytimes.com/2026/12/07/business/new-york-times-letterboxd-330-million.html?unlocked_article_code=1.WFE.8HXK.I3NajP_B64dN">The NYT agrees to acquire Letterboxd for $330M, closing in early 2027, adding 35M monthly users to its products; Letterboxd projects ~$15M in 2026 earnings</a> (The New York Times) &mdash; 🤖 <a href="categories/streaming-entertainment.html" class="ai-category">Streaming/Entertainment</a></li>
   </ul>
 </section>
 
@@ -23,6 +27,10 @@
       <h3>Longreads 2026</h3>
       <p class="nav-description">Weekend reading recommendations from Friday episodes</p>
     </a>
+    <a href="2026-wrapped.html" class="nav-card">
+      <h3>2026 Wrapped</h3>
+      <p class="nav-description">Year in review with top sources and topics</p>
+    </a>
   </div>
 </nav>
 
@@ -30,13 +38,13 @@
 
 <section class="status-section" aria-labelledby="status-heading">
   <h2 id="status-heading">Current Status</h2>
-  <p class="status-updated">Last Updated: <time datetime="2026-12-04T16:38:48-08:00">December 04, 2026 at 04:38 PM PST</time></p>
+  <p class="status-updated">Last Updated: <time datetime="2026-12-07T21:58:19-08:00">December 07, 2026 at 09:58 PM PST</time></p>
 
   <div class="status-grid">
     <div class="status-card">
       <h3>Archive Size</h3>
       <ul class="status-list">
-        <li><span class="stat-label">Show Links</span> <span class="stat-value stat-number">13,531</span></li>
+        <li><span class="stat-label">Show Links</span> <span class="stat-value stat-number">13,539</span></li>
         <li><span class="stat-label">Weekend Longreads</span> <span class="stat-value stat-number">1,811</span></li>
       </ul>
     </div>
@@ -44,18 +52,18 @@
     <div class="status-card">
       <h3>Top Sources <span class="stat-period">(Last 6 Months)</span></h3>
       <ol class="status-list">
-        <li><span class="stat-label">Bloomberg</span> <span class="stat-value">(125 links)</span></li>
-        <li><span class="stat-label">The Verge</span> <span class="stat-value">(80 links)</span></li>
-        <li><span class="stat-label">WSJ</span> <span class="stat-value">(67 links)</span></li>
+        <li><span class="stat-label">Bloomberg</span> <span class="stat-value">(123 links)</span></li>
+        <li><span class="stat-label">The Verge</span> <span class="stat-value">(79 links)</span></li>
+        <li><span class="stat-label">WSJ</span> <span class="stat-value">(66 links)</span></li>
       </ol>
     </div>
 
     <div class="status-card">
       <h3>Top Topics <span class="stat-period">(Last 6 Months)</span></h3>
       <ol class="status-list">
-        <li><a href="categories/ai-machine-learning.html" class="stat-label">AI/Machine Learning</a> <span class="stat-value">(273 links)</span></li>
+        <li><a href="categories/ai-machine-learning.html" class="stat-label">AI/Machine Learning</a> <span class="stat-value">(270 links)</span></li>
         <li><a href="categories/hardware-chips.html" class="stat-label">Hardware/Chips</a> <span class="stat-value">(127 links)</span></li>
-        <li><a href="categories/regulation-policy.html" class="stat-label">Regulation/Policy</a> <span class="stat-value">(117 links)</span></li>
+        <li><a href="categories/regulation-policy.html" class="stat-label">Regulation/Policy</a> <span class="stat-value">(118 links)</span></li>
       </ol>
     </div>
   </div>
@@ -103,7 +111,6 @@
     <div class="archive-column">
       <h3>Wrapped</h3>
       <ul>
-        <li><a href="2026-wrapped.html">2026</a></li>
         <li><a href="2025-wrapped.html">2025</a></li>
         <li><a href="2024-wrapped.html">2024</a></li>
         <li><a href="2023-wrapped.html">2023</a></li>

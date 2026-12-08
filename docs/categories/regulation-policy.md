@@ -9,6 +9,9 @@ layout: category
 
 ### December
 
+- [Tesla terminates merger discussions with SpaceX after special committees of both companies were unable to agree on terms, including a valuation; TSLA falls 9%+](https://www.bloomberg.com/news/articles/2026-12-07/tesla-ends-talks-to-combine-with-spacex-unable-to-agree-terms) (Bloomberg)
+- [Dario Amodei proposes pacing AI development globally by having democracies use regulation and crackdowns on chip exports and distillation to slow down China](https://x.com/darioamodei/status/2129780817027379486) (X)
+- [Anthropic CEO Dario Amodei says the US should not unilaterally pause AI development unless China joins too, calling the odds of China signing on "very low," but "we should try"](https://www.reuters.com/world/china/anthropic-ceo-says-us-should-only-pause-ai-development-if-china-does-too-2026-12-07/) (Reuters)
 - [Rep. Brian Mast says Nvidia General Counsel Tim Teter's testimony "absolutely" contradicted what House committee leaders heard from Jensen Huang a day earlier](https://www.cnbc.com/2026/12/02/nvidia-tim-teter-jensen-huang-china-congress.html) (CNBC)
 - [Rep. Greg Meeks says Nvidia General Counsel Tim Teter told House committee leaders he had concerns about Jensen Huang being reinstated as CEO](https://www.bloomberg.com/news/articles/2026-12-03/teter-had-concerns-over-huang-s-return-as-ceo-us-lawmaker-says) (Bloomberg)
 - [US House Rep. Greg Meeks says Jensen Huang admitted under oath before Congress that some Nvidia AI chips were "diverted to China", reversing years of denials](https://www.bloomberg.com/news/articles/2026-12-02/jensen-huang-admits-nvidia-ai-chips-were-diverted-to-china) (Bloomberg)

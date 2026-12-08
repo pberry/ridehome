@@ -9,6 +9,9 @@ layout: category
 
 ### December
 
+- [OpenAI chief scientist Jakub Pachocki proposes a mutual, enforceable stopping point for pretraining, built on the in-house "perplexity" scores OpenAI has tracked since GPT-2](https://www.technologyreview.com/2026/12/07/1151253/openais-chief-scientist-we-must-establish-a-stopping-point/) (MIT Technology Review)
+- [Analysis: 32 of the 100 most-studied open math problems were resolved since May, more than in 1992-2025 combined; a typical AI solution cost ~$100 in compute](https://defensesindepth.bio/quantifying-the-mathocalypse/) (Defenses in Depth)
+- [OpenAI says it has shown there are infinitely many distinct ways for a four-dimensional sphere to exist, resolving a problem mathematicians couldn't settle for decades](https://www.nature.com/articles/d41586-026-03994-0) (Nature)
 - [OpenAI rolls out Dots access to ChatGPT Plus subscribers at no extra cost in the US, the UK, the EEA, and Switzerland; US users can now use Wallet for purchases](https://www.thedeepview.com/articles/dots-opens-up-with-app-redesign-and-new-users) (The Deep View)
 
 ### November
