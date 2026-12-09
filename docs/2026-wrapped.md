@@ -6,10 +6,10 @@
 
 | Metric | Count |
 |--------|-------|
-| **Daily Show Episodes** | 227 days |
-| **Friday Longreads Episodes** | 40 Fridays |
-| **Total Episodes** | **267 episodes** |
-| **Year Coverage** | **62.2%** of 2026 |
+| **Daily Show Episodes** | 230 days |
+| **Friday Longreads Episodes** | 41 Fridays |
+| **Total Episodes** | **271 episodes** |
+| **Year Coverage** | **63.0%** of 2026 |
 
 ---
 
@@ -17,9 +17,9 @@
 
 | Category | Links | Average per Episode |
 |----------|-------|---------------------|
-| **Daily Show Links** | 1,435 | 6.3 links/episode |
-| **Weekend Longreads** | 69 | 1.7 links/episode |
-| **TOTAL** | **1,504** | - |
+| **Daily Show Links** | 1,455 | 6.3 links/episode |
+| **Weekend Longreads** | 70 | 1.7 links/episode |
+| **TOTAL** | **1,525** | - |
 
 ---
 
@@ -27,15 +27,15 @@
 
 | Rank | Source | Links |
 |------|--------|-------|
-| 🥇 | **Bloomberg** | 213 |
+| 🥇 | **Bloomberg** | 215 |
 | 🥈 | **The Verge** | 139 |
-| 🥉 | **WSJ** | 116 |
-| 4 | CNBC | 83 |
-| 5 | TechCrunch | 82 |
-| 6 | FT | 82 |
-| 7 | Reuters | 64 |
+| 🥉 | **WSJ** | 117 |
+| 4 | FT | 84 |
+| 5 | CNBC | 83 |
+| 6 | TechCrunch | 82 |
+| 7 | Reuters | 66 |
 | 8 | The Information | 49 |
-| 9 | NYTimes | 41 |
+| 9 | NYTimes | 43 |
 | 10 | Wired | 40 |
 
 ---
@@ -49,9 +49,9 @@
 | 🥉 | **WSJ** | 8 |
 | 4 | Bloomberg | 8 |
 | 5 | NYTimes | 5 |
-| 6 | The New York Times | 3 |
-| 7 | TechCrunch | 3 |
-| 8 | Longreads | 2 |
+| 6 | Longreads | 3 |
+| 7 | The New York Times | 3 |
+| 8 | TechCrunch | 3 |
 | 9 | The Atlantic | 2 |
 | 10 | Forbes | 2 |
 
@@ -59,18 +59,18 @@
 
 ## 🎯 Top Topics (AI Categorization)
 
-Topics covered across 1,480 categorized links:
+Topics covered across 1,496 categorized links:
 
 | Rank | Topic | Links | Percentage |
 |------|-------|-------|------------|
-| 🥇 | **[AI/Machine Learning](categories/ai-machine-learning.html)** | 507 | 34.3% |
-| 🥈 | **[Hardware/Chips](categories/hardware-chips.html)** | 203 | 13.7% |
-| 🥉 | **[Regulation/Policy](categories/regulation-policy.html)** | 195 | 13.2% |
-| 4 | [Security/Privacy](categories/security-privacy.html) | 146 | 9.9% |
-| 5 | [Other Tech News](categories/other-tech-news.html) | 118 | 8.0% |
+| 🥇 | **[AI/Machine Learning](categories/ai-machine-learning.html)** | 512 | 34.2% |
+| 🥈 | **[Hardware/Chips](categories/hardware-chips.html)** | 203 | 13.6% |
+| 🥉 | **[Regulation/Policy](categories/regulation-policy.html)** | 202 | 13.5% |
+| 4 | [Security/Privacy](categories/security-privacy.html) | 148 | 9.9% |
+| 5 | [Other Tech News](categories/other-tech-news.html) | 118 | 7.9% |
 | 6 | [IPO](categories/ipo.html) | 70 | 4.7% |
-| 7 | [Cloud/Enterprise](categories/cloud-enterprise.html) | 60 | 4.1% |
-| 8 | [Streaming/Entertainment](categories/streaming-entertainment.html) | 56 | 3.8% |
+| 7 | [Cloud/Enterprise](categories/cloud-enterprise.html) | 60 | 4.0% |
+| 8 | [Streaming/Entertainment](categories/streaming-entertainment.html) | 57 | 3.8% |
 | 9 | [Automotive/Mobility](categories/automotive-mobility.html) | 27 | 1.8% |
 | 10 | [Gaming](categories/gaming.html) | 27 | 1.8% |
 
@@ -82,36 +82,35 @@ The tech companies that dominated headlines in 2026:
 
 | Company | Mentions | Chart |
 |---------|----------|-------|
-| 🏆 **OpenAI** | **415** | ███████████████████████████████████████████████████████████████████████████████████ |
-| 🤖 **Anthropic** | **415** | ███████████████████████████████████████████████████████████████████████████████████ |
+| 🏆 **Anthropic** | **424** | ████████████████████████████████████████████████████████████████████████████████████ |
+| 🤖 **OpenAI** | **423** | ████████████████████████████████████████████████████████████████████████████████████ |
 | 🍎 **Apple** | **270** | ██████████████████████████████████████████████████████ |
-| 🔍 **Google** | **214** | ██████████████████████████████████████████ |
+| 🔍 **Google** | **215** | ███████████████████████████████████████████ |
 | 👤 **Meta** | **206** | █████████████████████████████████████████ |
-| 🎮 **Nvidia** | **174** | ██████████████████████████████████ |
-| 💼 **Microsoft** | **113** | ██████████████████████ |
+| 🎮 **Nvidia** | **176** | ███████████████████████████████████ |
+| 💼 **Microsoft** | **118** | ███████████████████████ |
 | 📦 **Amazon** | **98** | ███████████████████ |
-| 🚗 **Tesla** | **35** | ███████ |
+| 🚗 **Tesla** | **38** | ███████ |
 | 🎬 **Netflix** | **19** | ███ |
 
 ---
 
 ## 💡 Fun Facts
 
-- 🏆 **Most Mentioned Company:** OpenAI dominated with 415 mentions - AI clearly defined the tech narrative
-- 📰 **Top Daily News Source:** Bloomberg with 213 links
+- 🏆 **Most Mentioned Company:** Anthropic dominated with 424 mentions- 📰 **Top Daily News Source:** Bloomberg with 215 links
 - 📖 **Top Longreads Source:** FT (10 articles)
 - 📊 **Links Per Episode:** An average of 6.3 daily links kept listeners informed
-- 📅 **Consistency:** 227 daily episodes means coverage on most weekdays throughout the year
-- 🎯 **Quality Curation:** 1,504 total links from premium sources
+- 📅 **Consistency:** 230 daily episodes means coverage on most weekdays throughout the year
+- 🎯 **Quality Curation:** 1,525 total links from premium sources
 
 ---
 
 ## 📈 Key Takeaways
 
-**2026 in tech** featured 1,504 curated links across 267 episodes, bringing the most important tech news to listeners.
+**2026 in tech** featured 1,525 curated links across 271 episodes, bringing the most important tech news to listeners.
 
-**The Ride Home covered 62.2% of 2026**, bringing tech news to thousands of listeners.
+**The Ride Home covered 63.0% of 2026**, bringing tech news to thousands of listeners.
 
 ---
 
-_Generated 12/04/26_ | _Data source: docs/all-links-2026.md and docs/longreads-2026.md_
+_Generated 12/08/26_ | _Data source: docs/all-links-2026.md and docs/longreads-2026.md_
