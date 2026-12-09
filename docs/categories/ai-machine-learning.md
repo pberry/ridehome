@@ -9,6 +9,8 @@ layout: category
 
 ### December
 
+- [Anthropic's Levent Alpöge claims he and an unnamed colleague used Claude to prove the abc conjecture, effective Mordell and Roth, Vojta's conjecture, and more](https://x.com/__alpoge__/status/2130080183470411888) (X)
+- [Alpöge's eight-item list of claimed results, from abc to a new route toward the extended Riemann hypothesis, so far ships as Lean statement files with "sorry" placeholders and no complete proofs](https://runtimewire.com/article/anthropic-mathematician-claims-claude-helped-prove-abc-vojta-and-a-batch-of) (RunTimeWire)
 - [OpenAI chief scientist Jakub Pachocki proposes a mutual, enforceable stopping point for pretraining, built on the in-house "perplexity" scores OpenAI has tracked since GPT-2](https://www.technologyreview.com/2026/12/07/1151253/openais-chief-scientist-we-must-establish-a-stopping-point/) (MIT Technology Review)
 - [Analysis: 32 of the 100 most-studied open math problems were resolved since May, more than in 1992-2025 combined; a typical AI solution cost ~$100 in compute](https://defensesindepth.bio/quantifying-the-mathocalypse/) (Defenses in Depth)
 - [OpenAI says it has shown there are infinitely many distinct ways for a four-dimensional sphere to exist, resolving a problem mathematicians couldn't settle for decades](https://www.nature.com/articles/d41586-026-03994-0) (Nature)

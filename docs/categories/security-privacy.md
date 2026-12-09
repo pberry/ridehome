@@ -9,6 +9,7 @@ layout: category
 
 ### December
 
+- [Sources: Anthropic found a weakness in elliptic curve cryptography in October, and OpenAI largely replicated it sometime in November, raising fears at the NSA](https://www.nytimes.com/2026/12/07/us/politics/nsa-encryption-ai.html?unlocked_article_code=1.WFE.sg8U.T6zQNXsoLHwJ) (NYTimes)
 - [Sources: the NSA is weighing security clearances and a first look at AI cryptography findings, after asking Google, OpenAI, and Anthropic to pause such research](https://www.reuters.com/world/us-nsa-weighing-restrictions-ai-powered-cryptography-work-2026-12-06/) (Reuters)
 - [Amazon, Anthropic, Apple, Cloudflare, Google, Microsoft, OpenAI, and Oracle jointly back US guidance urging faster adoption of NIST's post-quantum cryptography](https://www.anthropic.com/news/joint-statement-post-quantum-cryptography) (Anthropic)
 - [NSA urges an immediate cryptographic upgrade, saying leading AI companies privately alerted the US government to previously unknown weaknesses in present-day encryption](https://www.wsj.com/tech/ai/nsa-urges-immediate-cryptographic-upgrade-citing-ai-and-quantum-advances-da78cdfc) (WSJ)

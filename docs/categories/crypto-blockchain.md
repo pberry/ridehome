@@ -7,6 +7,10 @@ layout: category
 
 ## 2026
 
+### December
+
+- [Bitcoin developers propose a new post-quantum output type using a Merkle tree of Tapscript-like Scripts, as the crypto industry responds to the NSA's warning](https://www.theblock.co/news/ecosystems/2026-12-08-bitcoin-developers-post-quantum-upgrade-proposal-451186) (The Block)
+
 ### October
 
 - [Binance says initial investigation suggests a compromised DevOps laptop may have enabled a ~$6.3B hack; Tether froze 1.5B+ USDT and Circle froze 800M+ USDC](https://www.theblock.co/news/markets/2026-10-29-binance-investigating-hack-suspicious-outflows-5-billion-432171) (The Block)

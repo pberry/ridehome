@@ -9,6 +9,10 @@ layout: category
 
 ### December
 
+- [Microsoft urges Congress to pass AI laws in H1 2027: government power to halt AI model releases, KYC requirements, banning RSI with unlimited compute, and more](https://blogs.microsoft.com/blog/2026/12/08/ai-safety-cant-wait/) (Microsoft)
+- [Microsoft says AI is "veering off course" and "slipping beyond our control," calls on Congress to pass sweeping AI safety laws by July 2027](https://www.theguardian.com/technology/2026/dec/08/microsoft-calls-for-ai-safety-laws-brad-smith) (The Guardian)
+- [Brad Smith says US lawmakers seem "resigned to the probability" of an AI catastrophe, warning of serious risk to water, food, or the financial system in the coming year](https://www.ft.com/content/63d8a610-73f7-4934-b3be-3595be68b04b) (FT)
+- [A comparison of Jensen Huang's and Tim Teter's congressional testimonies, which had contradictory details about Megaspeed, export compliance roles, and more](https://www.bloomberg.com/graphics/2026-jensen-huang-tim-teter-annotated-testimony/?accessToken=eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJzb3VyY2UiOiJTdWJzY3JpYmVyR2lmdGVkQXJ0aWNsZSIsImlhdCI6MTc5NjcxMDE1NiwiZXhwIjoxNzk3MzE0OTU2LCJhcnRpY2xlSWQiOiJUUFBOOEdLSVVQU0owMCIsImJjb25uZWN0SWQiOiIwNEFGQkMxQkYyMTA0NUVEODg3MzQxQkQwQzIyNzRBMCJ9.nPw5EOH_1y9j6dxWGzQkyn6l7vJD-FDi4Zbrq7STcYs) (Bloomberg)
 - [Tesla terminates merger discussions with SpaceX after special committees of both companies were unable to agree on terms, including a valuation; TSLA falls 9%+](https://www.bloomberg.com/news/articles/2026-12-07/tesla-ends-talks-to-combine-with-spacex-unable-to-agree-terms) (Bloomberg)
 - [Dario Amodei proposes pacing AI development globally by having democracies use regulation and crackdowns on chip exports and distillation to slow down China](https://x.com/darioamodei/status/2129780817027379486) (X)
 - [Anthropic CEO Dario Amodei says the US should not unilaterally pause AI development unless China joins too, calling the odds of China signing on "very low," but "we should try"](https://www.reuters.com/world/china/anthropic-ceo-says-us-should-only-pause-ai-development-if-china-does-too-2026-12-07/) (Reuters)

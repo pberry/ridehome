@@ -3,16 +3,16 @@
 
 <section class="recent-shows">
   <h2>Most Recent Episode</h2>
-  <h3>Monday, December 07, 2026 - Tesla And SpaceX Call Off The Merger</h3>
+  <h3>Tuesday, December 08, 2026 - Another Math Problem Falls To Alpöge</h3>
   <ul>
-    <li><a href="https://www.bloomberg.com/news/articles/2026-12-07/tesla-ends-talks-to-combine-with-spacex-unable-to-agree-terms">Tesla terminates merger discussions with SpaceX after special committees of both companies were unable to agree on terms, including a valuation; TSLA falls 9%+</a> (Bloomberg) &mdash; 🤖 <a href="categories/regulation-policy.html" class="ai-category">Regulation/Policy</a></li>
-    <li><a href="https://www.reuters.com/world/us-nsa-weighing-restrictions-ai-powered-cryptography-work-2026-12-06/">Sources: the NSA is weighing security clearances and a first look at AI cryptography findings, after asking Google, OpenAI, and Anthropic to pause such research</a> (Reuters) &mdash; 🤖 <a href="categories/security-privacy.html" class="ai-category">Security/Privacy</a></li>
-    <li><a href="https://x.com/darioamodei/status/2129780817027379486">Dario Amodei proposes pacing AI development globally by having democracies use regulation and crackdowns on chip exports and distillation to slow down China</a> (X) &mdash; 🤖 <a href="categories/regulation-policy.html" class="ai-category">Regulation/Policy</a></li>
-    <li><a href="https://www.reuters.com/world/china/anthropic-ceo-says-us-should-only-pause-ai-development-if-china-does-too-2026-12-07/">Anthropic CEO Dario Amodei says the US should not unilaterally pause AI development unless China joins too, calling the odds of China signing on "very low," but "we should try"</a> (Reuters) &mdash; 🤖 <a href="categories/regulation-policy.html" class="ai-category">Regulation/Policy</a></li>
-    <li><a href="https://www.technologyreview.com/2026/12/07/1151253/openais-chief-scientist-we-must-establish-a-stopping-point/">OpenAI chief scientist Jakub Pachocki proposes a mutual, enforceable stopping point for pretraining, built on the in-house "perplexity" scores OpenAI has tracked since GPT-2</a> (MIT Technology Review) &mdash; 🤖 <a href="categories/ai-machine-learning.html" class="ai-category">AI/Machine Learning</a></li>
-    <li><a href="https://defensesindepth.bio/quantifying-the-mathocalypse/">Analysis: 32 of the 100 most-studied open math problems were resolved since May, more than in 1992-2025 combined; a typical AI solution cost ~$100 in compute</a> (Defenses in Depth) &mdash; 🤖 <a href="categories/ai-machine-learning.html" class="ai-category">AI/Machine Learning</a></li>
-    <li><a href="https://www.nature.com/articles/d41586-026-03994-0">OpenAI says it has shown there are infinitely many distinct ways for a four-dimensional sphere to exist, resolving a problem mathematicians couldn't settle for decades</a> (Nature) &mdash; 🤖 <a href="categories/ai-machine-learning.html" class="ai-category">AI/Machine Learning</a></li>
-    <li><a href="https://www.nytimes.com/2026/12/07/business/new-york-times-letterboxd-330-million.html?unlocked_article_code=1.WFE.8HXK.I3NajP_B64dN">The NYT agrees to acquire Letterboxd for $330M, closing in early 2027, adding 35M monthly users to its products; Letterboxd projects ~$15M in 2026 earnings</a> (The New York Times) &mdash; 🤖 <a href="categories/streaming-entertainment.html" class="ai-category">Streaming/Entertainment</a></li>
+    <li><a href="https://x.com/__alpoge__/status/2130080183470411888">Anthropic's Levent Alpöge claims he and an unnamed colleague used Claude to prove the abc conjecture, effective Mordell and Roth, Vojta's conjecture, and more</a> (X) &mdash; 🤖 <a href="categories/ai-machine-learning.html" class="ai-category">AI/Machine Learning</a></li>
+    <li><a href="https://runtimewire.com/article/anthropic-mathematician-claims-claude-helped-prove-abc-vojta-and-a-batch-of">Alpöge's eight-item list of claimed results, from abc to a new route toward the extended Riemann hypothesis, so far ships as Lean statement files with "sorry" placeholders and no complete proofs</a> (RunTimeWire) &mdash; 🤖 <a href="categories/ai-machine-learning.html" class="ai-category">AI/Machine Learning</a></li>
+    <li><a href="https://blogs.microsoft.com/blog/2026/12/08/ai-safety-cant-wait/">Microsoft urges Congress to pass AI laws in H1 2027: government power to halt AI model releases, KYC requirements, banning RSI with unlimited compute, and more</a> (Microsoft) &mdash; 🤖 <a href="categories/regulation-policy.html" class="ai-category">Regulation/Policy</a></li>
+    <li><a href="https://www.theguardian.com/technology/2026/dec/08/microsoft-calls-for-ai-safety-laws-brad-smith">Microsoft says AI is "veering off course" and "slipping beyond our control," calls on Congress to pass sweeping AI safety laws by July 2027</a> (The Guardian) &mdash; 🤖 <a href="categories/regulation-policy.html" class="ai-category">Regulation/Policy</a></li>
+    <li><a href="https://www.ft.com/content/63d8a610-73f7-4934-b3be-3595be68b04b">Brad Smith says US lawmakers seem "resigned to the probability" of an AI catastrophe, warning of serious risk to water, food, or the financial system in the coming year</a> (FT) &mdash; 🤖 <a href="categories/regulation-policy.html" class="ai-category">Regulation/Policy</a></li>
+    <li><a href="https://www.nytimes.com/2026/12/07/us/politics/nsa-encryption-ai.html?unlocked_article_code=1.WFE.sg8U.T6zQNXsoLHwJ">Sources: Anthropic found a weakness in elliptic curve cryptography in October, and OpenAI largely replicated it sometime in November, raising fears at the NSA</a> (NYTimes) &mdash; 🤖 <a href="categories/security-privacy.html" class="ai-category">Security/Privacy</a></li>
+    <li><a href="https://www.theblock.co/news/ecosystems/2026-12-08-bitcoin-developers-post-quantum-upgrade-proposal-451186">Bitcoin developers propose a new post-quantum output type using a Merkle tree of Tapscript-like Scripts, as the crypto industry responds to the NSA's warning</a> (The Block) &mdash; 🤖 <a href="categories/crypto-blockchain.html" class="ai-category">Crypto/Blockchain</a></li>
+    <li><a href="https://www.bloomberg.com/graphics/2026-jensen-huang-tim-teter-annotated-testimony/?accessToken=eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJzb3VyY2UiOiJTdWJzY3JpYmVyR2lmdGVkQXJ0aWNsZSIsImlhdCI6MTc5NjcxMDE1NiwiZXhwIjoxNzk3MzE0OTU2LCJhcnRpY2xlSWQiOiJUUFBOOEdLSVVQU0owMCIsImJjb25uZWN0SWQiOiIwNEFGQkMxQkYyMTA0NUVEODg3MzQxQkQwQzIyNzRBMCJ9.nPw5EOH_1y9j6dxWGzQkyn6l7vJD-FDi4Zbrq7STcYs">A comparison of Jensen Huang's and Tim Teter's congressional testimonies, which had contradictory details about Megaspeed, export compliance roles, and more</a> (Bloomberg) &mdash; 🤖 <a href="categories/regulation-policy.html" class="ai-category">Regulation/Policy</a></li>
   </ul>
 </section>
 
@@ -38,13 +38,13 @@
 
 <section class="status-section" aria-labelledby="status-heading">
   <h2 id="status-heading">Current Status</h2>
-  <p class="status-updated">Last Updated: <time datetime="2026-12-07T21:58:19-08:00">December 07, 2026 at 09:58 PM PST</time></p>
+  <p class="status-updated">Last Updated: <time datetime="2026-12-08T16:42:21-08:00">December 08, 2026 at 04:42 PM PST</time></p>
 
   <div class="status-grid">
     <div class="status-card">
       <h3>Archive Size</h3>
       <ul class="status-list">
-        <li><span class="stat-label">Show Links</span> <span class="stat-value stat-number">13,539</span></li>
+        <li><span class="stat-label">Show Links</span> <span class="stat-value stat-number">13,547</span></li>
         <li><span class="stat-label">Weekend Longreads</span> <span class="stat-value stat-number">1,811</span></li>
       </ul>
     </div>
@@ -52,9 +52,9 @@
     <div class="status-card">
       <h3>Top Sources <span class="stat-period">(Last 6 Months)</span></h3>
       <ol class="status-list">
-        <li><span class="stat-label">Bloomberg</span> <span class="stat-value">(123 links)</span></li>
+        <li><span class="stat-label">Bloomberg</span> <span class="stat-value">(124 links)</span></li>
         <li><span class="stat-label">The Verge</span> <span class="stat-value">(79 links)</span></li>
-        <li><span class="stat-label">WSJ</span> <span class="stat-value">(66 links)</span></li>
+        <li><span class="stat-label">WSJ</span> <span class="stat-value">(65 links)</span></li>
       </ol>
     </div>
 
@@ -63,7 +63,7 @@
       <ol class="status-list">
         <li><a href="categories/ai-machine-learning.html" class="stat-label">AI/Machine Learning</a> <span class="stat-value">(270 links)</span></li>
         <li><a href="categories/hardware-chips.html" class="stat-label">Hardware/Chips</a> <span class="stat-value">(127 links)</span></li>
-        <li><a href="categories/regulation-policy.html" class="stat-label">Regulation/Policy</a> <span class="stat-value">(118 links)</span></li>
+        <li><a href="categories/regulation-policy.html" class="stat-label">Regulation/Policy</a> <span class="stat-value">(121 links)</span></li>
       </ol>
     </div>
   </div>
