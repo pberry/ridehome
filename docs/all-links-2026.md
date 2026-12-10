@@ -5,6 +5,21 @@
 <div class="page-with-sidebar" markdown="1">
 <div class="page-main-content" markdown="1">
 
+**Wednesday, December 09 2026 - OpenAI Is Losing To Open Models**
+
+  * [Anthropic updates its Usage Policy to prohibit using Claude to develop methods to break widely used cryptography or solve the math problems behind its security](https://claude.com/changelog/cyber-safeguards-cryptanalysis) (Anthropic)
+  * [Anthropic's new cryptography guardrails apply to Mythos 5.2, Opus 5.5, and Fable 5.2 for all users, including members of its Cyber Verification Program](https://techcrunch.com/2026/12/08/anthropic-bans-use-of-claude-to-research-vulnerabilities-in-widely-used-encryption/) (TechCrunch)
+  * [Google Cloud rolls out Gemini agent globally to Workspace and launches customizable, avatar-equipped AI coworker agents called minis to handle recurring tasks](https://www.axios.com/2026/12/09/google-gemini-agent-openai-anthropic) (Axios)
+  * [Google's Gemini agent works across Workspace and connected services like Slack, and people can build specialized "Minis" agents for individual or team use](https://www.theverge.com/tech/1052532/google-gemini-ai-agent-work-minis) (The Verge)
+  * [Gemini agent runs on Gemini 4 Neon, routes easier tasks to cheaper models like Gemini Flash, and offers third-party models including Claude Opus 5.5, with OpenAI models coming next week](https://siliconangle.com/2026/12/09/google-just-unleashed-gemini-agent-to-transform-the-way-people-get-work-done/) (SiliconANGLE)
+  * [Kodak says it will revive its line of microfilm for records preservation, citing data loss due to cyberattacks as a key motivator for bringing back the tech](https://www.nytimes.com/2026/12/09/us/kodak-return-microfilm-document-storage.html?unlocked_article_code=1.WlE.52hA.Y-nex5xC91mB) (NYTimes)
+  * [Kodak says its microfilm can preserve records for up to 500 years, and is partnering with UK firm Genus to distribute 80 new microfilm products launching in 2027](https://www.nbcnews.com/tech/security/kodak-brings-back-microfilm-organizations-seek-nondigital-ways-record-rcna613564) (NBC News)
+  * [OpenRouter: token usage flipped from ~80% closed-weight in early 2025 to ~80% open-weight by November 2026, and closed-weight model spend fell from ~90% to ~70%](https://www.wsj.com/tech/ai/openai-anthropic-china-ai-model-competition-7ae7665b?st=RiLWKn) (WSJ)
+  * [A PhD student details how Claude Fable 5.2 identified a new dwarf planet candidate in under five hours after being prompted to analyze public telescope archives](https://www.anthropic.com/research/new-dwarf-planet-hidden-in-public-data) (Anthropic)
+  * ["Please find Planet 9": a University of Toronto PhD student used a conversational prompt, plus some encouragement, to get Claude to find a hidden dwarf planet in 12-year-old telescope data](https://www.techradar.com/ai-platforms-assistants/please-find-planet-9-a-phd-student-just-used-claude-ai-to-find-a-hidden-dwarf-planet-in-12-year-old-space-data-and-it-made-the-astronomical-discovery-in-under-five-hours) (TechRadar)
+
+
+
 **Tuesday, December 08 2026 - Another Math Problem Falls To Alpöge**
 
   * [Anthropic's Levent Alpöge claims he and an unnamed colleague used Claude to prove the abc conjecture, effective Mordell and Roth, Vojta's conjecture, and more](https://x.com/__alpoge__/status/2130080183470411888) (X)

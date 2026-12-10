@@ -9,6 +9,9 @@ layout: category
 
 ### December
 
+- [Anthropic updates its Usage Policy to prohibit using Claude to develop methods to break widely used cryptography or solve the math problems behind its security](https://claude.com/changelog/cyber-safeguards-cryptanalysis) (Anthropic)
+- [Anthropic's new cryptography guardrails apply to Mythos 5.2, Opus 5.5, and Fable 5.2 for all users, including members of its Cyber Verification Program](https://techcrunch.com/2026/12/08/anthropic-bans-use-of-claude-to-research-vulnerabilities-in-widely-used-encryption/) (TechCrunch)
+- [Kodak says it will revive its line of microfilm for records preservation, citing data loss due to cyberattacks as a key motivator for bringing back the tech](https://www.nytimes.com/2026/12/09/us/kodak-return-microfilm-document-storage.html?unlocked_article_code=1.WlE.52hA.Y-nex5xC91mB) (NYTimes)
 - [Sources: Anthropic found a weakness in elliptic curve cryptography in October, and OpenAI largely replicated it sometime in November, raising fears at the NSA](https://www.nytimes.com/2026/12/07/us/politics/nsa-encryption-ai.html?unlocked_article_code=1.WFE.sg8U.T6zQNXsoLHwJ) (NYTimes)
 - [Sources: the NSA is weighing security clearances and a first look at AI cryptography findings, after asking Google, OpenAI, and Anthropic to pause such research](https://www.reuters.com/world/us-nsa-weighing-restrictions-ai-powered-cryptography-work-2026-12-06/) (Reuters)
 - [Amazon, Anthropic, Apple, Cloudflare, Google, Microsoft, OpenAI, and Oracle jointly back US guidance urging faster adoption of NIST's post-quantum cryptography](https://www.anthropic.com/news/joint-statement-post-quantum-cryptography) (Anthropic)
