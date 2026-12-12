@@ -5,6 +5,17 @@
 <div class="page-with-sidebar" markdown="1">
 <div class="page-main-content" markdown="1">
 
+**Friday, December 11 2026 - Is Washington About to Nationalize AI?**
+
+  * [Sources: US officials and AI labs discuss "soft nationalization", like classifying frontier research, but many top researchers would struggle to get clearances](https://www.axios.com/2026/12/11/ai-soft-nationalization-security-clearance) (Axios)
+  * [Jensen Huang tells the Intelligence Committee his affair and device handling "reflected poor judgment about security", and admits he held security clearances](https://www.cnbc.com/2026/12/10/nvidia-jensen-huang-capitol-hill-classified.html) (CNBC)
+  * [OpenAI releases GPT-6.3 Astra, which it says meets the Critical threshold for Cybersecurity capabilities and the High threshold for AI Self-Improvement](https://deploymentsafety.openai.com/gpt-6-3-astra) (OpenAI)
+  * [GPT-6.3 Astra natively perceives audio and video for the first time, adds a "persistent" Codex mode that can work 24+ hours, and beats Gemini 4 Neon and Claude Fable 5.2 on Terminal-Bench 4.1](https://www.theverge.com/ai-artificial-intelligence/1054987/openai-gpt-6-3-astra) (The Verge)
+  * [Perfect, which lets users scroll personalized AI shopping videos generated in real time, faces backlash; it raised a $70M seed from Index, Sequoia, and others](https://www.businessinsider.com/ai-shopping-app-perfect-sparks-online-hate-tech-investors-defend-2026-12) (Business Insider)
+  * [Perfect, founded by Kalshi founding engineer Ben Rapport, generates AI salespeople who answer viewers' chat in real time; it raised its Index-led $70M seed just 61 days after forming](https://www.404media.co/perfect-intelligent-media/) (404 Media)
+
+
+
 **Wednesday, December 09 2026 - OpenAI Is Losing To Open Models**
 
   * [Anthropic updates its Usage Policy to prohibit using Claude to develop methods to break widely used cryptography or solve the math problems behind its security](https://claude.com/changelog/cyber-safeguards-cryptanalysis) (Anthropic)

@@ -9,6 +9,7 @@ layout: category
 
 ### December
 
+- [Sources: US officials and AI labs discuss "soft nationalization", like classifying frontier research, but many top researchers would struggle to get clearances](https://www.axios.com/2026/12/11/ai-soft-nationalization-security-clearance) (Axios)
 - [Microsoft urges Congress to pass AI laws in H1 2027: government power to halt AI model releases, KYC requirements, banning RSI with unlimited compute, and more](https://blogs.microsoft.com/blog/2026/12/08/ai-safety-cant-wait/) (Microsoft)
 - [Microsoft says AI is "veering off course" and "slipping beyond our control," calls on Congress to pass sweeping AI safety laws by July 2027](https://www.theguardian.com/technology/2026/dec/08/microsoft-calls-for-ai-safety-laws-brad-smith) (The Guardian)
 - [Brad Smith says US lawmakers seem "resigned to the probability" of an AI catastrophe, warning of serious risk to water, food, or the financial system in the coming year](https://www.ft.com/content/63d8a610-73f7-4934-b3be-3595be68b04b) (FT)

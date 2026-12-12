@@ -3,18 +3,14 @@
 
 <section class="recent-shows">
   <h2>Most Recent Episode</h2>
-  <h3>Wednesday, December 09, 2026 - OpenAI Is Losing To Open Models</h3>
+  <h3>Friday, December 11, 2026 - Is Washington About to Nationalize AI?</h3>
   <ul>
-    <li><a href="https://claude.com/changelog/cyber-safeguards-cryptanalysis">Anthropic updates its Usage Policy to prohibit using Claude to develop methods to break widely used cryptography or solve the math problems behind its security</a> (Anthropic) &mdash; 🤖 <a href="categories/security-privacy.html" class="ai-category">Security/Privacy</a></li>
-    <li><a href="https://techcrunch.com/2026/12/08/anthropic-bans-use-of-claude-to-research-vulnerabilities-in-widely-used-encryption/">Anthropic's new cryptography guardrails apply to Mythos 5.2, Opus 5.5, and Fable 5.2 for all users, including members of its Cyber Verification Program</a> (TechCrunch) &mdash; 🤖 <a href="categories/security-privacy.html" class="ai-category">Security/Privacy</a></li>
-    <li><a href="https://www.axios.com/2026/12/09/google-gemini-agent-openai-anthropic">Google Cloud rolls out Gemini agent globally to Workspace and launches customizable, avatar-equipped AI coworker agents called minis to handle recurring tasks</a> (Axios) &mdash; 🤖 <a href="categories/ai-machine-learning.html" class="ai-category">AI/Machine Learning</a></li>
-    <li><a href="https://www.theverge.com/tech/1052532/google-gemini-ai-agent-work-minis">Google's Gemini agent works across Workspace and connected services like Slack, and people can build specialized "Minis" agents for individual or team use</a> (The Verge) &mdash; 🤖 <a href="categories/ai-machine-learning.html" class="ai-category">AI/Machine Learning</a></li>
-    <li><a href="https://siliconangle.com/2026/12/09/google-just-unleashed-gemini-agent-to-transform-the-way-people-get-work-done/">Gemini agent runs on Gemini 4 Neon, routes easier tasks to cheaper models like Gemini Flash, and offers third-party models including Claude Opus 5.5, with OpenAI models coming next week</a> (SiliconANGLE) &mdash; 🤖 <a href="categories/ai-machine-learning.html" class="ai-category">AI/Machine Learning</a></li>
-    <li><a href="https://www.nytimes.com/2026/12/09/us/kodak-return-microfilm-document-storage.html?unlocked_article_code=1.WlE.52hA.Y-nex5xC91mB">Kodak says it will revive its line of microfilm for records preservation, citing data loss due to cyberattacks as a key motivator for bringing back the tech</a> (NYTimes) &mdash; 🤖 <a href="categories/security-privacy.html" class="ai-category">Security/Privacy</a></li>
-    <li><a href="https://www.nbcnews.com/tech/security/kodak-brings-back-microfilm-organizations-seek-nondigital-ways-record-rcna613564">Kodak says its microfilm can preserve records for up to 500 years, and is partnering with UK firm Genus to distribute 80 new microfilm products launching in 2027</a> (NBC News) &mdash; 🤖 <a href="categories/hardware-chips.html" class="ai-category">Hardware/Chips</a></li>
-    <li><a href="https://www.wsj.com/tech/ai/openai-anthropic-china-ai-model-competition-7ae7665b?st=RiLWKn">OpenRouter: token usage flipped from ~80% closed-weight in early 2025 to ~80% open-weight by November 2026, and closed-weight model spend fell from ~90% to ~70%</a> (WSJ) &mdash; 🤖 <a href="categories/ai-machine-learning.html" class="ai-category">AI/Machine Learning</a></li>
-    <li><a href="https://www.anthropic.com/research/new-dwarf-planet-hidden-in-public-data">A PhD student details how Claude Fable 5.2 identified a new dwarf planet candidate in under five hours after being prompted to analyze public telescope archives</a> (Anthropic) &mdash; 🤖 <a href="categories/ai-machine-learning.html" class="ai-category">AI/Machine Learning</a></li>
-    <li><a href="https://www.techradar.com/ai-platforms-assistants/please-find-planet-9-a-phd-student-just-used-claude-ai-to-find-a-hidden-dwarf-planet-in-12-year-old-space-data-and-it-made-the-astronomical-discovery-in-under-five-hours">"Please find Planet 9": a University of Toronto PhD student used a conversational prompt, plus some encouragement, to get Claude to find a hidden dwarf planet in 12-year-old telescope data</a> (TechRadar) &mdash; 🤖 <a href="categories/ai-machine-learning.html" class="ai-category">AI/Machine Learning</a></li>
+    <li><a href="https://www.axios.com/2026/12/11/ai-soft-nationalization-security-clearance">Sources: US officials and AI labs discuss "soft nationalization", like classifying frontier research, but many top researchers would struggle to get clearances</a> (Axios) &mdash; 🤖 <a href="categories/regulation-policy.html" class="ai-category">Regulation/Policy</a></li>
+    <li><a href="https://www.cnbc.com/2026/12/10/nvidia-jensen-huang-capitol-hill-classified.html">Jensen Huang tells the Intelligence Committee his affair and device handling "reflected poor judgment about security", and admits he held security clearances</a> (CNBC) &mdash; 🤖 <a href="categories/security-privacy.html" class="ai-category">Security/Privacy</a></li>
+    <li><a href="https://deploymentsafety.openai.com/gpt-6-3-astra">OpenAI releases GPT-6.3 Astra, which it says meets the Critical threshold for Cybersecurity capabilities and the High threshold for AI Self-Improvement</a> (OpenAI) &mdash; 🤖 <a href="categories/ai-machine-learning.html" class="ai-category">AI/Machine Learning</a></li>
+    <li><a href="https://www.theverge.com/ai-artificial-intelligence/1054987/openai-gpt-6-3-astra">GPT-6.3 Astra natively perceives audio and video for the first time, adds a "persistent" Codex mode that can work 24+ hours, and beats Gemini 4 Neon and Claude Fable 5.2 on Terminal-Bench 4.1</a> (The Verge) &mdash; 🤖 <a href="categories/ai-machine-learning.html" class="ai-category">AI/Machine Learning</a></li>
+    <li><a href="https://www.businessinsider.com/ai-shopping-app-perfect-sparks-online-hate-tech-investors-defend-2026-12">Perfect, which lets users scroll personalized AI shopping videos generated in real time, faces backlash; it raised a $70M seed from Index, Sequoia, and others</a> (Business Insider) &mdash; 🤖 <a href="categories/e-commerce-retail.html" class="ai-category">E-commerce/Retail</a></li>
+    <li><a href="https://www.404media.co/perfect-intelligent-media/">Perfect, founded by Kalshi founding engineer Ben Rapport, generates AI salespeople who answer viewers' chat in real time; it raised its Index-led $70M seed just 61 days after forming</a> (404 Media) &mdash; 🤖 <a href="categories/e-commerce-retail.html" class="ai-category">E-commerce/Retail</a></li>
   </ul>
 </section>
 
@@ -40,13 +36,13 @@
 
 <section class="status-section" aria-labelledby="status-heading">
   <h2 id="status-heading">Current Status</h2>
-  <p class="status-updated">Last Updated: <time datetime="2026-12-09T23:21:26-08:00">December 09, 2026 at 11:21 PM PST</time></p>
+  <p class="status-updated">Last Updated: <time datetime="2026-12-12T01:10:10-08:00">December 12, 2026 at 01:10 AM PST</time></p>
 
   <div class="status-grid">
     <div class="status-card">
       <h3>Archive Size</h3>
       <ul class="status-list">
-        <li><span class="stat-label">Show Links</span> <span class="stat-value stat-number">13,557</span></li>
+        <li><span class="stat-label">Show Links</span> <span class="stat-value stat-number">13,563</span></li>
         <li><span class="stat-label">Weekend Longreads</span> <span class="stat-value stat-number">1,811</span></li>
       </ul>
     </div>
@@ -55,7 +51,7 @@
       <h3>Top Sources <span class="stat-period">(Last 6 Months)</span></h3>
       <ol class="status-list">
         <li><span class="stat-label">Bloomberg</span> <span class="stat-value">(121 links)</span></li>
-        <li><span class="stat-label">The Verge</span> <span class="stat-value">(80 links)</span></li>
+        <li><span class="stat-label">The Verge</span> <span class="stat-value">(81 links)</span></li>
         <li><span class="stat-label">WSJ</span> <span class="stat-value">(64 links)</span></li>
       </ol>
     </div>
@@ -63,9 +59,9 @@
     <div class="status-card">
       <h3>Top Topics <span class="stat-period">(Last 6 Months)</span></h3>
       <ol class="status-list">
-        <li><a href="categories/ai-machine-learning.html" class="stat-label">AI/Machine Learning</a> <span class="stat-value">(273 links)</span></li>
+        <li><a href="categories/ai-machine-learning.html" class="stat-label">AI/Machine Learning</a> <span class="stat-value">(275 links)</span></li>
         <li><a href="categories/hardware-chips.html" class="stat-label">Hardware/Chips</a> <span class="stat-value">(128 links)</span></li>
-        <li><a href="categories/regulation-policy.html" class="stat-label">Regulation/Policy</a> <span class="stat-value">(120 links)</span></li>
+        <li><a href="categories/regulation-policy.html" class="stat-label">Regulation/Policy</a> <span class="stat-value">(121 links)</span></li>
       </ol>
     </div>
   </div>

@@ -9,6 +9,8 @@ layout: category
 
 ### December
 
+- [OpenAI releases GPT-6.3 Astra, which it says meets the Critical threshold for Cybersecurity capabilities and the High threshold for AI Self-Improvement](https://deploymentsafety.openai.com/gpt-6-3-astra) (OpenAI)
+- [GPT-6.3 Astra natively perceives audio and video for the first time, adds a "persistent" Codex mode that can work 24+ hours, and beats Gemini 4 Neon and Claude Fable 5.2 on Terminal-Bench 4.1](https://www.theverge.com/ai-artificial-intelligence/1054987/openai-gpt-6-3-astra) (The Verge)
 - [Google Cloud rolls out Gemini agent globally to Workspace and launches customizable, avatar-equipped AI coworker agents called minis to handle recurring tasks](https://www.axios.com/2026/12/09/google-gemini-agent-openai-anthropic) (Axios)
 - [Google's Gemini agent works across Workspace and connected services like Slack, and people can build specialized "Minis" agents for individual or team use](https://www.theverge.com/tech/1052532/google-gemini-ai-agent-work-minis) (The Verge)
 - [Gemini agent runs on Gemini 4 Neon, routes easier tasks to cheaper models like Gemini Flash, and offers third-party models including Claude Opus 5.5, with OpenAI models coming next week](https://siliconangle.com/2026/12/09/google-just-unleashed-gemini-agent-to-transform-the-way-people-get-work-done/) (SiliconANGLE)

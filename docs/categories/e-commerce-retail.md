@@ -7,6 +7,11 @@ layout: category
 
 ## 2026
 
+### December
+
+- [Perfect, which lets users scroll personalized AI shopping videos generated in real time, faces backlash; it raised a $70M seed from Index, Sequoia, and others](https://www.businessinsider.com/ai-shopping-app-perfect-sparks-online-hate-tech-investors-defend-2026-12) (Business Insider)
+- [Perfect, founded by Kalshi founding engineer Ben Rapport, generates AI salespeople who answer viewers' chat in real time; it raised its Index-led $70M seed just 61 days after forming](https://www.404media.co/perfect-intelligent-media/) (404 Media)
+
 ### October
 
 - [DoorDash agrees to acquire Instacart in a ~$17B deal, paying $65 per share, a 26% premium to its October 22 close, as the platform delivery market consolidates](https://www.reuters.com/legal/transactional/doordash-strikes-17-billion-deal-us-rival-instacart-bets-grocery-delivery-2026-10-29/) (Reuters)
