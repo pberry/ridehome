@@ -9,6 +9,12 @@ layout: category
 
 ### December
 
+- [An interview with Dario Amodei on AI's existential risks, RSI speeding up model development by 20%+, Trump, staying ahead of China, biology progress, and more](https://www.cbsnews.com/news/anthropic-ceo-dario-amodei-on-promises-and-perils-of-ai-60-minutes-transcript/) (CBS News)
+- [Amodei says some chip and software executives underestimate how unpredictable AI is, and that Trump's line that superintelligence will be "really super" is "a little too super"](https://www.cnbc.com/2026/12/13/anthropic-dario-amodei-ai-safety.html) (CNBC)
+- [Amodei puts the odds of AI destroying humanity below one-in-10, wants a government "circuit-breaker" to slow recursive self-improvement to "human speed," and says AI will break codes but eventually make better ones](https://www.cbsnews.com/news/9-takeaways-anthropic-ceo-dario-amodeis-60-minutes-interview/) (CBS News)
+- [Google announces the Gemini agent, a free and proactive assistant with a continuous conversation thread, available via Gemini apps, RCS, iMessage, and email](https://www.wired.com/story/google-takes-on-metas-muse-with-gemini-agent/) (Wired)
+- [The Gemini agent lives in a new Agent tab as a single messaging-style thread, sends morning briefings and urgent nudges, can make calls and Google Pay purchases in the US, and is rolling out free in Australia, Canada, South Korea, and the US](https://9to5google.com/2026/12/14/gemini-app-agent/) (9to5Google)
+- [Harvard's Math 55, dubbed the world's hardest math class and whose alumni include Levent Alpöge, sees record enrollment of 70 students as AI transforms math](https://www.wsj.com/tech/ai/harvard-math-class-ai-future-34aa87fa?st=Ty6jQA) (WSJ)
 - [OpenAI releases GPT-6.3 Astra, which it says meets the Critical threshold for Cybersecurity capabilities and the High threshold for AI Self-Improvement](https://deploymentsafety.openai.com/gpt-6-3-astra) (OpenAI)
 - [GPT-6.3 Astra natively perceives audio and video for the first time, adds a "persistent" Codex mode that can work 24+ hours, and beats Gemini 4 Neon and Claude Fable 5.2 on Terminal-Bench 4.1](https://www.theverge.com/ai-artificial-intelligence/1054987/openai-gpt-6-3-astra) (The Verge)
 - [Google Cloud rolls out Gemini agent globally to Workspace and launches customizable, avatar-equipped AI coworker agents called minis to handle recurring tasks](https://www.axios.com/2026/12/09/google-gemini-agent-openai-anthropic) (Axios)

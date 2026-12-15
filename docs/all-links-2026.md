@@ -5,6 +5,18 @@
 <div class="page-with-sidebar" markdown="1">
 <div class="page-main-content" markdown="1">
 
+**Monday, December 14 2026 - Dario On 60 Minutes**
+
+  * [An interview with Dario Amodei on AI's existential risks, RSI speeding up model development by 20%+, Trump, staying ahead of China, biology progress, and more](https://www.cbsnews.com/news/anthropic-ceo-dario-amodei-on-promises-and-perils-of-ai-60-minutes-transcript/) (CBS News)
+  * [Amodei says some chip and software executives underestimate how unpredictable AI is, and that Trump's line that superintelligence will be "really super" is "a little too super"](https://www.cnbc.com/2026/12/13/anthropic-dario-amodei-ai-safety.html) (CNBC)
+  * [Amodei puts the odds of AI destroying humanity below one-in-10, wants a government "circuit-breaker" to slow recursive self-improvement to "human speed," and says AI will break codes but eventually make better ones](https://www.cbsnews.com/news/9-takeaways-anthropic-ceo-dario-amodeis-60-minutes-interview/) (CBS News)
+  * [A look at Apple's 2027 roadmap: a record number of new products, Siri AI expansion, major Watch and watchOS redesigns, multitasking rethink for iOS 28, more](https://www.bloomberg.com/news/newsletters/2026-12-13/apple-2027-product-roadmap-iphone-20-glasses-robot-m7-ios-28-multitasking?accessToken=eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJzb3VyY2UiOiJTdWJzY3JpYmVyR2lmdGVkQXJ0aWNsZSIsImlhdCI6MTc5NzE3NDA3MCwiZXhwIjoxNzk3Nzc4ODcwLCJhcnRpY2xlSWQiOiJUUFpPQzJSS1YyVEQwMCIsImJjb25uZWN0SWQiOiJDNEVEQ0FFMUZBMDU0MEJFQTI0QTlGMjExQzFFOTA4MCJ9.I9rFaDkN6VyzfxFoJhqks1PNSbTncHz6egfGdYy3I1k) (Bloomberg)
+  * [Google announces the Gemini agent, a free and proactive assistant with a continuous conversation thread, available via Gemini apps, RCS, iMessage, and email](https://www.wired.com/story/google-takes-on-metas-muse-with-gemini-agent/) (Wired)
+  * [The Gemini agent lives in a new Agent tab as a single messaging-style thread, sends morning briefings and urgent nudges, can make calls and Google Pay purchases in the US, and is rolling out free in Australia, Canada, South Korea, and the US](https://9to5google.com/2026/12/14/gemini-app-agent/) (9to5Google)
+  * [Harvard's Math 55, dubbed the world's hardest math class and whose alumni include Levent Alpöge, sees record enrollment of 70 students as AI transforms math](https://www.wsj.com/tech/ai/harvard-math-class-ai-future-34aa87fa?st=Ty6jQA) (WSJ)
+
+
+
 **Friday, December 11 2026 - Is Washington About to Nationalize AI?**
 
   * [Sources: US officials and AI labs discuss "soft nationalization", like classifying frontier research, but many top researchers would struggle to get clearances](https://www.axios.com/2026/12/11/ai-soft-nationalization-security-clearance) (Axios)
