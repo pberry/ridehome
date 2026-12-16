@@ -9,6 +9,7 @@ layout: category
 
 ### December
 
+- [An AI model watched MacBook webcam video of people's thumb movements to work out iPhone passcodes, though Face ID, physical access, and lockouts limit the real-world risk](https://9to5mac.com/2026/12/16/ai-model-used-macbook-webcam-to-work-out-iphone-passcodes-from-thumb-movements/) (9to5Mac)
 - [Jensen Huang tells the Intelligence Committee his affair and device handling "reflected poor judgment about security", and admits he held security clearances](https://www.cnbc.com/2026/12/10/nvidia-jensen-huang-capitol-hill-classified.html) (CNBC)
 - [Anthropic updates its Usage Policy to prohibit using Claude to develop methods to break widely used cryptography or solve the math problems behind its security](https://claude.com/changelog/cyber-safeguards-cryptanalysis) (Anthropic)
 - [Anthropic's new cryptography guardrails apply to Mythos 5.2, Opus 5.5, and Fable 5.2 for all users, including members of its Cyber Verification Program](https://techcrunch.com/2026/12/08/anthropic-bans-use-of-claude-to-research-vulnerabilities-in-widely-used-encryption/) (TechCrunch)

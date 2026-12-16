@@ -9,6 +9,8 @@ layout: category
 
 ### December
 
+- [Sources: Jensen Huang told a House panel he had sex with more foreign nationals than he acknowledged, raising questions about possible discrepancies under oath](https://www.nytimes.com/2026/12/15/us/politics/nvidia-chief-affairs-testimony.html?unlocked_article_code=1.YVE.zptu.GzFT1d2WHdjK) (NYTimes)
+- [Sources: New York AG Letitia James is investigating what Nvidia's board and leaders knew about Jensen Huang's affairs and his dealings with Megaspeed, a customer suspected of smuggling AI chips to China](https://www.wsj.com/tech/new-york-attorney-general-probes-nvidia-over-huangs-affairs-megaspeed-dealings-ca6b499e?st=qChqiV) (WSJ)
 - [Sources: US officials and AI labs discuss "soft nationalization", like classifying frontier research, but many top researchers would struggle to get clearances](https://www.axios.com/2026/12/11/ai-soft-nationalization-security-clearance) (Axios)
 - [Microsoft urges Congress to pass AI laws in H1 2027: government power to halt AI model releases, KYC requirements, banning RSI with unlimited compute, and more](https://blogs.microsoft.com/blog/2026/12/08/ai-safety-cant-wait/) (Microsoft)
 - [Microsoft says AI is "veering off course" and "slipping beyond our control," calls on Congress to pass sweeping AI safety laws by July 2027](https://www.theguardian.com/technology/2026/dec/08/microsoft-calls-for-ai-safety-laws-brad-smith) (The Guardian)

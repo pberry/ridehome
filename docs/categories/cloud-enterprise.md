@@ -9,6 +9,7 @@ layout: category
 
 ### December
 
+- [Sources: Anthropic is in talks with lenders to raise ~$17B to buy chips from Nvidia, the first such deal out of a $500B partnership Nvidia announced in 2026](https://www.bloomberg.com/news/articles/2026-12-16/goldman-apollo-weigh-17-billion-chip-debt-deal-for-anthropic) (Bloomberg)
 - [Oracle confirms Microsoft wound down a large cloud contract, saying it resold the GPU cluster to a customer within hours at a 12% premium to the Microsoft deal](https://techcrunch.com/2026/12/14/oracle-said-it-immediately-sold-microsofts-abandoned-gpus/) (TechCrunch)
 - [AWS launches Greenlight, an automated reasoning service that uses math logic to enforce business rules and block AI agents' actions that break them, in preview](https://www.fastcompany.com/91649738/amazon-thinks-math-can-solve-ai-agents-biggest-problem) (Fast Company)
 

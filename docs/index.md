@@ -3,15 +3,17 @@
 
 <section class="recent-shows">
   <h2>Most Recent Episode</h2>
-  <h3>Tuesday, December 15, 2026 - OpenAI's Skydive Drives Your Mac</h3>
+  <h3>Wednesday, December 16, 2026 - Did Jensen Huang Mislead Congress?</h3>
   <ul>
-    <li><a href="https://www.axios.com/2026/12/14/openai-skydive-speech-computing">OpenAI launches Skydive, a ChatGPT computer-use tool driven by voice or text that it says responds 17x faster than before, for Pro and Business Premium on macOS</a> (Axios) &mdash; 🤖 <a href="categories/ai-machine-learning.html" class="ai-category">AI/Machine Learning</a></li>
-    <li><a href="https://techcrunch.com/2026/12/14/openais-skydive-offers-high-speed-voice-controlled-computer-use/">OpenAI's Skydive can click 300 times per minute in its "fastest" mode and needed a new real-time safety stack; $100-a-month users get about 5 hours of it a week</a> (TechCrunch) &mdash; 🤖 <a href="categories/ai-machine-learning.html" class="ai-category">AI/Machine Learning</a></li>
-    <li><a href="https://www.thedeepview.com/articles/openai-s-skydive-shifts-how-we-interact-with-ai">OpenAI's Skydive works from a live video feed instead of screenshots and runs on GPT-6.1 Terra, which OpenAI calls "optimal for these workloads"</a> (The Deep View) &mdash; 🤖 <a href="categories/ai-machine-learning.html" class="ai-category">AI/Machine Learning</a></li>
-    <li><a href="https://thezvi.substack.com/p/almost-everybody-likes-astra-63">GPT-6.3 Astra users praise it for conversation, coding, 3D, music, and its persistent mode, but some report increased sycophancy and broader misalignment issues</a> (Zvi Mowshowitz) &mdash; 🤖 <a href="categories/ai-machine-learning.html" class="ai-category">AI/Machine Learning</a></li>
-    <li><a href="https://www.bloomberg.com/news/articles/2026-12-15/halter-hits-5-3-billion-valuation-with-new-deal-bringing-ai-to-cows">Auckland-founded Halter, which makes AI cow collars for remote herding, raised a $255M Series F co-led by Iconiq, DST, and Blackbird at a $5.3B valuation</a> (Bloomberg) &mdash; 🤖 <a href="categories/ai-machine-learning.html" class="ai-category">AI/Machine Learning</a></li>
-    <li><a href="https://techcrunch.com/2026/12/14/oracle-said-it-immediately-sold-microsofts-abandoned-gpus/">Oracle confirms Microsoft wound down a large cloud contract, saying it resold the GPU cluster to a customer within hours at a 12% premium to the Microsoft deal</a> (TechCrunch) &mdash; 🤖 <a href="categories/cloud-enterprise.html" class="ai-category">Cloud/Enterprise</a></li>
-    <li><a href="https://www.wsj.com/finance/oracle-sits-on-an-ai-knife-edge-26cf1fbc">Oracle's credit-default swaps imply a 29% risk of default and its 20-year debt yields about 9.5%, even as it pitches a $638B backlog</a> (WSJ) &mdash; 🤖 <a href="categories/fintech.html" class="ai-category">FinTech</a></li>
+    <li><a href="https://www.nytimes.com/2026/12/15/us/politics/nvidia-chief-affairs-testimony.html?unlocked_article_code=1.YVE.zptu.GzFT1d2WHdjK">Sources: Jensen Huang told a House panel he had sex with more foreign nationals than he acknowledged, raising questions about possible discrepancies under oath</a> (NYTimes) &mdash; 🤖 <a href="categories/regulation-policy.html" class="ai-category">Regulation/Policy</a></li>
+    <li><a href="https://www.wsj.com/tech/new-york-attorney-general-probes-nvidia-over-huangs-affairs-megaspeed-dealings-ca6b499e?st=qChqiV">Sources: New York AG Letitia James is investigating what Nvidia's board and leaders knew about Jensen Huang's affairs and his dealings with Megaspeed, a customer suspected of smuggling AI chips to China</a> (WSJ) &mdash; 🤖 <a href="categories/regulation-policy.html" class="ai-category">Regulation/Policy</a></li>
+    <li><a href="https://www.reuters.com/world/openai-faces-resistance-banks-bid-additional-credit-sources-say-2026-12-16/">Sources: OpenAI is facing resistance from some banks as it approaches lenders to expand its existing $5.2B revolving credit facility ahead of its planned IPO</a> (Reuters) &mdash; 🤖 <a href="categories/ipo.html" class="ai-category">IPO</a></li>
+    <li><a href="https://www.bloomberg.com/news/articles/2026-12-16/goldman-apollo-weigh-17-billion-chip-debt-deal-for-anthropic">Sources: Anthropic is in talks with lenders to raise ~$17B to buy chips from Nvidia, the first such deal out of a $500B partnership Nvidia announced in 2026</a> (Bloomberg) &mdash; 🤖 <a href="categories/cloud-enterprise.html" class="ai-category">Cloud/Enterprise</a></li>
+    <li><a href="https://x.com/intelligence_ai/status/2132995321836052915">GPT-6.3 Astra guessed a phone password from a video with the screen obscured within 10 tries on 4/5 tests; Gemini 4 Neon hit 1/5 and Opus 5.5 refused the task</a> (X) &mdash; 🤖 <a href="categories/ai-machine-learning.html" class="ai-category">AI/Machine Learning</a></li>
+    <li><a href="https://9to5mac.com/2026/12/16/ai-model-used-macbook-webcam-to-work-out-iphone-passcodes-from-thumb-movements/">An AI model watched MacBook webcam video of people's thumb movements to work out iPhone passcodes, though Face ID, physical access, and lockouts limit the real-world risk</a> (9to5Mac) &mdash; 🤖 <a href="categories/security-privacy.html" class="ai-category">Security/Privacy</a></li>
+    <li><a href="https://www.pi.website/blog/pi1">Physical Intelligence introduces π1, a robot foundation model pre-trained with robotic actions as a first-class modality alongside images, videos, and language</a> (Physical Intelligence) &mdash; 🤖 <a href="categories/ai-machine-learning.html" class="ai-category">AI/Machine Learning</a></li>
+    <li><a href="https://fortune.com/2026/12/16/physical-intelligence-unveils-a-new-robot-brain-as-openais-skydive-fuels-talk-of-a-chatgpt-moment-for-robotics/">Physical Intelligence's π1 debuts as developers using OpenAI's Skydive to control robots in real time fuel talk of a "ChatGPT moment" for robotics</a> (Fortune) &mdash; 🤖 <a href="categories/ai-machine-learning.html" class="ai-category">AI/Machine Learning</a></li>
+    <li><a href="https://www.theverge.com/ai-artificial-intelligence/1056919/chatgpt-skydive-voice-control-hands-on">Skydive hands-on: an impressive and weird experience, and the tool has its own cursor; a few hours of spreadsheet tasks used 75% of Pro's weekly token allowance</a> (The Verge) &mdash; 🤖 <a href="categories/ai-machine-learning.html" class="ai-category">AI/Machine Learning</a></li>
   </ul>
 </section>
 
@@ -37,13 +39,13 @@
 
 <section class="status-section" aria-labelledby="status-heading">
   <h2 id="status-heading">Current Status</h2>
-  <p class="status-updated">Last Updated: <time datetime="2026-12-16T00:22:11-08:00">December 16, 2026 at 12:22 AM PST</time></p>
+  <p class="status-updated">Last Updated: <time datetime="2026-12-16T15:46:04-08:00">December 16, 2026 at 03:46 PM PST</time></p>
 
   <div class="status-grid">
     <div class="status-card">
       <h3>Archive Size</h3>
       <ul class="status-list">
-        <li><span class="stat-label">Show Links</span> <span class="stat-value stat-number">13,577</span></li>
+        <li><span class="stat-label">Show Links</span> <span class="stat-value stat-number">13,586</span></li>
         <li><span class="stat-label">Weekend Longreads</span> <span class="stat-value stat-number">1,811</span></li>
       </ul>
     </div>
@@ -51,18 +53,18 @@
     <div class="status-card">
       <h3>Top Sources <span class="stat-period">(Last 6 Months)</span></h3>
       <ol class="status-list">
-        <li><span class="stat-label">Bloomberg</span> <span class="stat-value">(121 links)</span></li>
-        <li><span class="stat-label">The Verge</span> <span class="stat-value">(77 links)</span></li>
-        <li><span class="stat-label">WSJ</span> <span class="stat-value">(62 links)</span></li>
+        <li><span class="stat-label">Bloomberg</span> <span class="stat-value">(122 links)</span></li>
+        <li><span class="stat-label">The Verge</span> <span class="stat-value">(78 links)</span></li>
+        <li><span class="stat-label">WSJ</span> <span class="stat-value">(63 links)</span></li>
       </ol>
     </div>
 
     <div class="status-card">
       <h3>Top Topics <span class="stat-period">(Last 6 Months)</span></h3>
       <ol class="status-list">
-        <li><a href="categories/ai-machine-learning.html" class="stat-label">AI/Machine Learning</a> <span class="stat-value">(272 links)</span></li>
+        <li><a href="categories/ai-machine-learning.html" class="stat-label">AI/Machine Learning</a> <span class="stat-value">(276 links)</span></li>
         <li><a href="categories/hardware-chips.html" class="stat-label">Hardware/Chips</a> <span class="stat-value">(123 links)</span></li>
-        <li><a href="categories/regulation-policy.html" class="stat-label">Regulation/Policy</a> <span class="stat-value">(113 links)</span></li>
+        <li><a href="categories/regulation-policy.html" class="stat-label">Regulation/Policy</a> <span class="stat-value">(115 links)</span></li>
       </ol>
     </div>
   </div>

@@ -9,6 +9,7 @@ layout: category
 
 ### December
 
+- [Sources: OpenAI is facing resistance from some banks as it approaches lenders to expand its existing $5.2B revolving credit facility ahead of its planned IPO](https://www.reuters.com/world/openai-faces-resistance-banks-bid-additional-credit-sources-say-2026-12-16/) (Reuters)
 - [Sources: OpenAI has been struggling to close a $20B round at a $1.25T valuation, after cutting its $30B target at $1.4T+, and extends the deadline for investors](https://www.ft.com/content/8426bab7-6a3a-474b-a900-e9cfc3a79b26) (FT)
 
 ### November

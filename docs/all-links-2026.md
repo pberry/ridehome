@@ -5,6 +5,20 @@
 <div class="page-with-sidebar" markdown="1">
 <div class="page-main-content" markdown="1">
 
+**Wednesday, December 16 2026 - Did Jensen Huang Mislead Congress?**
+
+  * [Sources: Jensen Huang told a House panel he had sex with more foreign nationals than he acknowledged, raising questions about possible discrepancies under oath](https://www.nytimes.com/2026/12/15/us/politics/nvidia-chief-affairs-testimony.html?unlocked_article_code=1.YVE.zptu.GzFT1d2WHdjK) (NYTimes)
+  * [Sources: New York AG Letitia James is investigating what Nvidia's board and leaders knew about Jensen Huang's affairs and his dealings with Megaspeed, a customer suspected of smuggling AI chips to China](https://www.wsj.com/tech/new-york-attorney-general-probes-nvidia-over-huangs-affairs-megaspeed-dealings-ca6b499e?st=qChqiV) (WSJ)
+  * [Sources: OpenAI is facing resistance from some banks as it approaches lenders to expand its existing $5.2B revolving credit facility ahead of its planned IPO](https://www.reuters.com/world/openai-faces-resistance-banks-bid-additional-credit-sources-say-2026-12-16/) (Reuters)
+  * [Sources: Anthropic is in talks with lenders to raise ~$17B to buy chips from Nvidia, the first such deal out of a $500B partnership Nvidia announced in 2026](https://www.bloomberg.com/news/articles/2026-12-16/goldman-apollo-weigh-17-billion-chip-debt-deal-for-anthropic) (Bloomberg)
+  * [GPT-6.3 Astra guessed a phone password from a video with the screen obscured within 10 tries on 4/5 tests; Gemini 4 Neon hit 1/5 and Opus 5.5 refused the task](https://x.com/intelligence_ai/status/2132995321836052915) (X)
+  * [An AI model watched MacBook webcam video of people's thumb movements to work out iPhone passcodes, though Face ID, physical access, and lockouts limit the real-world risk](https://9to5mac.com/2026/12/16/ai-model-used-macbook-webcam-to-work-out-iphone-passcodes-from-thumb-movements/) (9to5Mac)
+  * [Physical Intelligence introduces π1, a robot foundation model pre-trained with robotic actions as a first-class modality alongside images, videos, and language](https://www.pi.website/blog/pi1) (Physical Intelligence)
+  * [Physical Intelligence's π1 debuts as developers using OpenAI's Skydive to control robots in real time fuel talk of a "ChatGPT moment" for robotics](https://fortune.com/2026/12/16/physical-intelligence-unveils-a-new-robot-brain-as-openais-skydive-fuels-talk-of-a-chatgpt-moment-for-robotics/) (Fortune)
+  * [Skydive hands-on: an impressive and weird experience, and the tool has its own cursor; a few hours of spreadsheet tasks used 75% of Pro's weekly token allowance](https://www.theverge.com/ai-artificial-intelligence/1056919/chatgpt-skydive-voice-control-hands-on) (The Verge)
+
+
+
 **Tuesday, December 15 2026 - OpenAI's Skydive Drives Your Mac**
 
   * [OpenAI launches Skydive, a ChatGPT computer-use tool driven by voice or text that it says responds 17x faster than before, for Pro and Business Premium on macOS](https://www.axios.com/2026/12/14/openai-skydive-speech-computing) (Axios)

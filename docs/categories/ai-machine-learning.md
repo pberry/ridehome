@@ -9,6 +9,10 @@ layout: category
 
 ### December
 
+- [GPT-6.3 Astra guessed a phone password from a video with the screen obscured within 10 tries on 4/5 tests; Gemini 4 Neon hit 1/5 and Opus 5.5 refused the task](https://x.com/intelligence_ai/status/2132995321836052915) (X)
+- [Physical Intelligence introduces π1, a robot foundation model pre-trained with robotic actions as a first-class modality alongside images, videos, and language](https://www.pi.website/blog/pi1) (Physical Intelligence)
+- [Physical Intelligence's π1 debuts as developers using OpenAI's Skydive to control robots in real time fuel talk of a "ChatGPT moment" for robotics](https://fortune.com/2026/12/16/physical-intelligence-unveils-a-new-robot-brain-as-openais-skydive-fuels-talk-of-a-chatgpt-moment-for-robotics/) (Fortune)
+- [Skydive hands-on: an impressive and weird experience, and the tool has its own cursor; a few hours of spreadsheet tasks used 75% of Pro's weekly token allowance](https://www.theverge.com/ai-artificial-intelligence/1056919/chatgpt-skydive-voice-control-hands-on) (The Verge)
 - [OpenAI launches Skydive, a ChatGPT computer-use tool driven by voice or text that it says responds 17x faster than before, for Pro and Business Premium on macOS](https://www.axios.com/2026/12/14/openai-skydive-speech-computing) (Axios)
 - [OpenAI's Skydive can click 300 times per minute in its "fastest" mode and needed a new real-time safety stack; $100-a-month users get about 5 hours of it a week](https://techcrunch.com/2026/12/14/openais-skydive-offers-high-speed-voice-controlled-computer-use/) (TechCrunch)
 - [OpenAI's Skydive works from a live video feed instead of screenshots and runs on GPT-6.1 Terra, which OpenAI calls "optimal for these workloads"](https://www.thedeepview.com/articles/openai-s-skydive-shifts-how-we-interact-with-ai) (The Deep View)
