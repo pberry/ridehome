@@ -9,6 +9,11 @@ layout: category
 
 ### December
 
+- [OpenAI launches Skydive, a ChatGPT computer-use tool driven by voice or text that it says responds 17x faster than before, for Pro and Business Premium on macOS](https://www.axios.com/2026/12/14/openai-skydive-speech-computing) (Axios)
+- [OpenAI's Skydive can click 300 times per minute in its "fastest" mode and needed a new real-time safety stack; $100-a-month users get about 5 hours of it a week](https://techcrunch.com/2026/12/14/openais-skydive-offers-high-speed-voice-controlled-computer-use/) (TechCrunch)
+- [OpenAI's Skydive works from a live video feed instead of screenshots and runs on GPT-6.1 Terra, which OpenAI calls "optimal for these workloads"](https://www.thedeepview.com/articles/openai-s-skydive-shifts-how-we-interact-with-ai) (The Deep View)
+- [GPT-6.3 Astra users praise it for conversation, coding, 3D, music, and its persistent mode, but some report increased sycophancy and broader misalignment issues](https://thezvi.substack.com/p/almost-everybody-likes-astra-63) (Zvi Mowshowitz)
+- [Auckland-founded Halter, which makes AI cow collars for remote herding, raised a $255M Series F co-led by Iconiq, DST, and Blackbird at a $5.3B valuation](https://www.bloomberg.com/news/articles/2026-12-15/halter-hits-5-3-billion-valuation-with-new-deal-bringing-ai-to-cows) (Bloomberg)
 - [An interview with Dario Amodei on AI's existential risks, RSI speeding up model development by 20%+, Trump, staying ahead of China, biology progress, and more](https://www.cbsnews.com/news/anthropic-ceo-dario-amodei-on-promises-and-perils-of-ai-60-minutes-transcript/) (CBS News)
 - [Amodei says some chip and software executives underestimate how unpredictable AI is, and that Trump's line that superintelligence will be "really super" is "a little too super"](https://www.cnbc.com/2026/12/13/anthropic-dario-amodei-ai-safety.html) (CNBC)
 - [Amodei puts the odds of AI destroying humanity below one-in-10, wants a government "circuit-breaker" to slow recursive self-improvement to "human speed," and says AI will break codes but eventually make better ones](https://www.cbsnews.com/news/9-takeaways-anthropic-ceo-dario-amodeis-60-minutes-interview/) (CBS News)

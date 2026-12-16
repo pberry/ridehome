@@ -5,6 +5,18 @@
 <div class="page-with-sidebar" markdown="1">
 <div class="page-main-content" markdown="1">
 
+**Tuesday, December 15 2026 - OpenAI's Skydive Drives Your Mac**
+
+  * [OpenAI launches Skydive, a ChatGPT computer-use tool driven by voice or text that it says responds 17x faster than before, for Pro and Business Premium on macOS](https://www.axios.com/2026/12/14/openai-skydive-speech-computing) (Axios)
+  * [OpenAI's Skydive can click 300 times per minute in its "fastest" mode and needed a new real-time safety stack; $100-a-month users get about 5 hours of it a week](https://techcrunch.com/2026/12/14/openais-skydive-offers-high-speed-voice-controlled-computer-use/) (TechCrunch)
+  * [OpenAI's Skydive works from a live video feed instead of screenshots and runs on GPT-6.1 Terra, which OpenAI calls "optimal for these workloads"](https://www.thedeepview.com/articles/openai-s-skydive-shifts-how-we-interact-with-ai) (The Deep View)
+  * [GPT-6.3 Astra users praise it for conversation, coding, 3D, music, and its persistent mode, but some report increased sycophancy and broader misalignment issues](https://thezvi.substack.com/p/almost-everybody-likes-astra-63) (Zvi Mowshowitz)
+  * [Auckland-founded Halter, which makes AI cow collars for remote herding, raised a $255M Series F co-led by Iconiq, DST, and Blackbird at a $5.3B valuation](https://www.bloomberg.com/news/articles/2026-12-15/halter-hits-5-3-billion-valuation-with-new-deal-bringing-ai-to-cows) (Bloomberg)
+  * [Oracle confirms Microsoft wound down a large cloud contract, saying it resold the GPU cluster to a customer within hours at a 12% premium to the Microsoft deal](https://techcrunch.com/2026/12/14/oracle-said-it-immediately-sold-microsofts-abandoned-gpus/) (TechCrunch)
+  * [Oracle's credit-default swaps imply a 29% risk of default and its 20-year debt yields about 9.5%, even as it pitches a $638B backlog](https://www.wsj.com/finance/oracle-sits-on-an-ai-knife-edge-26cf1fbc) (WSJ)
+
+
+
 **Monday, December 14 2026 - Dario On 60 Minutes**
 
   * [An interview with Dario Amodei on AI's existential risks, RSI speeding up model development by 20%+, Trump, staying ahead of China, biology progress, and more](https://www.cbsnews.com/news/anthropic-ceo-dario-amodei-on-promises-and-perils-of-ai-60-minutes-transcript/) (CBS News)

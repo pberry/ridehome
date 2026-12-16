@@ -9,6 +9,7 @@ layout: category
 
 ### December
 
+- [Oracle confirms Microsoft wound down a large cloud contract, saying it resold the GPU cluster to a customer within hours at a 12% premium to the Microsoft deal](https://techcrunch.com/2026/12/14/oracle-said-it-immediately-sold-microsofts-abandoned-gpus/) (TechCrunch)
 - [AWS launches Greenlight, an automated reasoning service that uses math logic to enforce business rules and block AI agents' actions that break them, in preview](https://www.fastcompany.com/91649738/amazon-thinks-math-can-solve-ai-agents-biggest-problem) (Fast Company)
 
 ### November

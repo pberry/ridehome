@@ -7,6 +7,10 @@ layout: category
 
 ## 2026
 
+### December
+
+- [Oracle's credit-default swaps imply a 29% risk of default and its 20-year debt yields about 9.5%, even as it pitches a $638B backlog](https://www.wsj.com/finance/oracle-sits-on-an-ai-knife-edge-26cf1fbc) (WSJ)
+
 ### November
 
 - [Anthropic launches Personal Finance in Claude, letting users connect bank and credit card accounts via Plaid with read-only access to analyze spending trends](https://www.zdnet.com/innovation/personal-finance-claude-anthropic/) (ZDNet)
