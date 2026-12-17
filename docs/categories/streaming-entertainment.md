@@ -9,6 +9,8 @@ layout: category
 
 ### December
 
+- [Spotify now lets users upload their own audio to stream across devices and share with up to 10 people; uploads are capped at 10 hours on Free and 100 on Premium](https://www.theverge.com/entertainment/1058193/spotify-local-files-streaming-sharing) (The Verge)
+- [Spotify's Local Files upgrade lets users import personal recordings from the Create menu, drop them into any playlist, and share them privately; imports stay private by default](https://www.techradar.com/audio/spotify/finally-a-music-feature-that-isnt-ai-spotifys-local-files-upgrade-is-a-great-new-perk-and-a-key-reason-to-stick-with-streaming-in-2027) (TechRadar)
 - [The NYT agrees to acquire Letterboxd for $330M, closing in early 2027, adding 35M monthly users to its products; Letterboxd projects ~$15M in 2026 earnings](https://www.nytimes.com/2026/12/07/business/new-york-times-letterboxd-330-million.html?unlocked_article_code=1.WFE.8HXK.I3NajP_B64dN) (The New York Times)
 - [Spotify rolls out Wrapped 2026, adding specialized versions for artists, creators, and others, Audio Twins, Time Machine, artist "trading cards", and more](https://techcrunch.com/2026/12/02/spotify-wrapped-2026-introduces-audio-twins-artist-trading-cards-and-a-time-machine/) (TechCrunch)
 

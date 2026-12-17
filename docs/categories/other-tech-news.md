@@ -9,6 +9,7 @@ layout: category
 
 ### December
 
+- [OnlyFans star Sophie Rain, who grossed $121M since 2023, says monthly earnings fell 35% from May to October 2026, blaming competition from AI bots and deepfakes](https://www.nytimes.com/2026/12/17/arts/sophie-rain-onlyfans-ai-sex-bots.html?unlocked_article_code=1.YlE.mHrn.mXtdxEf1tGQq) (NYTimes)
 - [Amazon buys an additional 120 Blue Origin New Glenn launches to deploy 5,000+ next-gen Leo satellites beginning in 2029; the deal includes a dedicated launchpad](https://www.bloomberg.com/news/articles/2026-12-03/amazon-buys-120-more-rocket-launches-from-bezos-blue-origin) (Bloomberg)
 
 ### November

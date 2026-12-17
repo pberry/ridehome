@@ -9,6 +9,8 @@ layout: category
 
 ### December
 
+- [Meta launches Muse Video 2, which can generate clips of up to 30 seconds with synced audio, and Muse Image 2, both available in Muse and via the Meta Model API](https://about.fb.com/news/2026/12/introducing-muse-image-2-muse-video-2-new-ai-features/) (Meta)
+- [Meta's Muse Video 2 knocks Google's Gemini Omni 1.2 Flash off the top of two Arena leaderboards and costs developers $2.40 for a 30-second clip via the Meta Model API](https://venturebeat.com/technology/metas-muse-video-2-overtakes-google-as-the-highest-scoring-ai-video-model-globally-offering-30-second-clips-for-2-40) (VentureBeat)
 - [GPT-6.3 Astra guessed a phone password from a video with the screen obscured within 10 tries on 4/5 tests; Gemini 4 Neon hit 1/5 and Opus 5.5 refused the task](https://x.com/intelligence_ai/status/2132995321836052915) (X)
 - [Physical Intelligence introduces π1, a robot foundation model pre-trained with robotic actions as a first-class modality alongside images, videos, and language](https://www.pi.website/blog/pi1) (Physical Intelligence)
 - [Physical Intelligence's π1 debuts as developers using OpenAI's Skydive to control robots in real time fuel talk of a "ChatGPT moment" for robotics](https://fortune.com/2026/12/16/physical-intelligence-unveils-a-new-robot-brain-as-openais-skydive-fuels-talk-of-a-chatgpt-moment-for-robotics/) (Fortune)

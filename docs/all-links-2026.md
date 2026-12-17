@@ -5,6 +5,21 @@
 <div class="page-with-sidebar" markdown="1">
 <div class="page-main-content" markdown="1">
 
+**Thursday, December 17 2026 - Did Lutnick Go Easy On Nvidia?**
+
+  * [Investigation: Nvidia and Jensen Huang's yearslong campaign to dilute US chip controls went far beyond the standard playbook, including targeting think tanks](https://www.nytimes.com/2026/12/17/us/politics/nvidia-secretive-influence-campaign.html?unlocked_article_code=1.YlE.-jG3.Y84Qg3CfHkSH) (NYTimes)
+  * [Sources: Under Howard Lutnick, Commerce went over a year without adding companies to the entity list and made agents get approval before contacting Nvidia, chilling chip-smuggling enforcement](https://www.nytimes.com/2026/12/17/business/economy/lutnick-stalled-chip-crackdowns.html?unlocked_article_code=1.YlE.3c2P.gPD_5CFoXTZg) (NYTimes)
+  * [Sources: Lutnick's staff warned him in March that billions of dollars of Nvidia's advanced chips were being illegally diverted to China, yet he did little to tighten export controls](https://www.wsj.com/politics/national-security/missed-warnings-and-lax-oversight-put-lutnick-in-the-hot-seat-8e63f9db?st=G5vPwT) (WSJ)
+  * [A June 2026 State Department cable warned of "industrial-scale" smuggling of Nvidia chips to China through Taiwan, worth at least $1.2B, and blamed lax Commerce enforcement](https://www.cbsnews.com/news/state-department-warning-nvidia-chips-industrial-scale-diversion/) (CBS News)
+  * [The FTC says Google agreed to pay $1B and let parents and K-12 schools globally use Search without AI Mode, marking the largest COPPA settlement to date](https://www.reuters.com/business/google-pay-1-billion-let-schools-opt-out-ai-mode-ftc-settlement-2026-12-16/) (Reuters)
+  * [Meta launches Muse Video 2, which can generate clips of up to 30 seconds with synced audio, and Muse Image 2, both available in Muse and via the Meta Model API](https://about.fb.com/news/2026/12/introducing-muse-image-2-muse-video-2-new-ai-features/) (Meta)
+  * [Meta's Muse Video 2 knocks Google's Gemini Omni 1.2 Flash off the top of two Arena leaderboards and costs developers $2.40 for a 30-second clip via the Meta Model API](https://venturebeat.com/technology/metas-muse-video-2-overtakes-google-as-the-highest-scoring-ai-video-model-globally-offering-30-second-clips-for-2-40) (VentureBeat)
+  * [Spotify now lets users upload their own audio to stream across devices and share with up to 10 people; uploads are capped at 10 hours on Free and 100 on Premium](https://www.theverge.com/entertainment/1058193/spotify-local-files-streaming-sharing) (The Verge)
+  * [Spotify's Local Files upgrade lets users import personal recordings from the Create menu, drop them into any playlist, and share them privately; imports stay private by default](https://www.techradar.com/audio/spotify/finally-a-music-feature-that-isnt-ai-spotifys-local-files-upgrade-is-a-great-new-perk-and-a-key-reason-to-stick-with-streaming-in-2027) (TechRadar)
+  * [OnlyFans star Sophie Rain, who grossed $121M since 2023, says monthly earnings fell 35% from May to October 2026, blaming competition from AI bots and deepfakes](https://www.nytimes.com/2026/12/17/arts/sophie-rain-onlyfans-ai-sex-bots.html?unlocked_article_code=1.YlE.mHrn.mXtdxEf1tGQq) (NYTimes)
+
+
+
 **Wednesday, December 16 2026 - Did Jensen Huang Mislead Congress?**
 
   * [Sources: Jensen Huang told a House panel he had sex with more foreign nationals than he acknowledged, raising questions about possible discrepancies under oath](https://www.nytimes.com/2026/12/15/us/politics/nvidia-chief-affairs-testimony.html?unlocked_article_code=1.YVE.zptu.GzFT1d2WHdjK) (NYTimes)
