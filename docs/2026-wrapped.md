@@ -114,4 +114,4 @@ The tech companies that dominated headlines in 2026:
 
 ---
 
-_Generated 12/16/26_ | _Data source: docs/all-links-2026.md and docs/longreads-2026.md_
+_Generated 12/17/26_ | _Data source: docs/all-links-2026.md and docs/longreads-2026.md_
