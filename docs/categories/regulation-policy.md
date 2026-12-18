@@ -9,6 +9,9 @@ layout: category
 
 ### December
 
+- [Documents: Nvidia is asking neoclouds to report known or suspected violations of new US export controls and vet companies that access computing power downstream](https://www.cnbc.com/2026/12/18/nvidia-ai-cloud-compliance.html) (CNBC)
+- [Commerce Secretary Howard Lutnick shifted blame to fellow Trump officials as senators from both parties pressed him on how billions of dollars' worth of Nvidia chips reached China, and said of Jensen Huang, "We should investigate him"](https://www.cnbc.com/2026/12/17/howard-lutnick-testimony-live-updates.html) (CNBC)
+- [Google Search now requires users to sign in to view results beyond page three, affecting SEO tools that track rankings outside the top 30](https://www.seroundtable.com/google-search-login-30-results-42783.html) (Search Engine Roundtable)
 - [Investigation: Nvidia and Jensen Huang's yearslong campaign to dilute US chip controls went far beyond the standard playbook, including targeting think tanks](https://www.nytimes.com/2026/12/17/us/politics/nvidia-secretive-influence-campaign.html?unlocked_article_code=1.YlE.-jG3.Y84Qg3CfHkSH) (NYTimes)
 - [Sources: Under Howard Lutnick, Commerce went over a year without adding companies to the entity list and made agents get approval before contacting Nvidia, chilling chip-smuggling enforcement](https://www.nytimes.com/2026/12/17/business/economy/lutnick-stalled-chip-crackdowns.html?unlocked_article_code=1.YlE.3c2P.gPD_5CFoXTZg) (NYTimes)
 - [Sources: Lutnick's staff warned him in March that billions of dollars of Nvidia's advanced chips were being illegally diverted to China, yet he did little to tighten export controls](https://www.wsj.com/politics/national-security/missed-warnings-and-lax-oversight-put-lutnick-in-the-hot-seat-8e63f9db?st=G5vPwT) (WSJ)

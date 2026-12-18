@@ -9,6 +9,13 @@ layout: category
 
 ### December
 
+- [Google unveils Gemini Helium for high-volume workloads and complex tasks, saying it matches Hydrogen's top intelligence score with 40%+ fewer output tokens](https://www.cnbc.com/2026/12/18/google-gemini-helium-ai-model.html) (CNBC)
+- [Gemini Helium replaces Hydrogen as the Gemini app default, scores 55 vs. Hydrogen's 50 on the Artificial Analysis Intelligence Index, and Google drops the "4" from its model names](https://9to5google.com/2026/12/18/gemini-helium/) (9to5Google)
+- [Gemini Helium leads AutomationBench v1.5 at 52%, adds five thinking levels, and is priced at $1.50/$7.50 per million input/output tokens in the API](https://www.thedeepview.com/articles/google-s-helium-brings-upgrades-to-everyday-ai) (The Deep View)
+- [OpenAI launches GPT-Live-1.2, a voice model with native full-duplex video, letting it listen, speak, and see at the same time, in ChatGPT and the API](https://openai.com/index/introducing-gpt-live-1-2/) (OpenAI)
+- [GPT-Live-1.2 lets users show ChatGPT their surroundings through the phone camera or share their screen, and becomes the default voice model for Plus, Pro, Business, and Enterprise](https://techcrunch.com/2026/12/18/openai-adds-live-video-chat-to-chatgpt/) (TechCrunch)
+- [ChatGPT on iPhone gets live video and screen sharing in voice mode; Free and Go users get GPT-Live-1.2 Quip, and OpenAI adds 15 new voices for 41 total across 11 languages](https://9to5mac.com/2026/12/18/chatgpt-voice-iphone-gpt-live-video-screen-sharing/) (9to5Mac)
+- [Farmers are one sector embracing AI with both hands](https://www.nytimes.com/2026/12/08/technology/ai-farming.html) (NYTimes)
 - [Meta launches Muse Video 2, which can generate clips of up to 30 seconds with synced audio, and Muse Image 2, both available in Muse and via the Meta Model API](https://about.fb.com/news/2026/12/introducing-muse-image-2-muse-video-2-new-ai-features/) (Meta)
 - [Meta's Muse Video 2 knocks Google's Gemini Omni 1.2 Flash off the top of two Arena leaderboards and costs developers $2.40 for a 30-second clip via the Meta Model API](https://venturebeat.com/technology/metas-muse-video-2-overtakes-google-as-the-highest-scoring-ai-video-model-globally-offering-30-second-clips-for-2-40) (VentureBeat)
 - [GPT-6.3 Astra guessed a phone password from a video with the screen obscured within 10 tries on 4/5 tests; Gemini 4 Neon hit 1/5 and Opus 5.5 refused the task](https://x.com/intelligence_ai/status/2132995321836052915) (X)

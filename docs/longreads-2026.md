@@ -10,6 +10,12 @@ title: Weekend Longreads 2026
 <div class="page-with-sidebar" markdown="1">
 <div class="page-main-content" markdown="1">
 
+**Friday, December 18 2026**
+
+  * [Farmers are one sector embracing AI with both hands](https://www.nytimes.com/2026/12/08/technology/ai-farming.html) (NYTimes)
+
+
+
 **Friday, December 04 2026**
 
   * [⁠Roughly nine out of 10 time capsules go missing; a history of the time capsule, from the 1939 World's Fair to Voyager⁠](https://longreads.com/2026/11/05/time-capsules-ashley-stimpson/) (Longreads)

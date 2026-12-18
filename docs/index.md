@@ -3,18 +3,19 @@
 
 <section class="recent-shows">
   <h2>Most Recent Episode</h2>
-  <h3>Thursday, December 17, 2026 - Did Lutnick Go Easy On Nvidia?</h3>
+  <h3>Friday, December 18, 2026 - Nvidia Does What Huang Called Impossible</h3>
   <ul>
-    <li><a href="https://www.nytimes.com/2026/12/17/us/politics/nvidia-secretive-influence-campaign.html?unlocked_article_code=1.YlE.-jG3.Y84Qg3CfHkSH">Investigation: Nvidia and Jensen Huang's yearslong campaign to dilute US chip controls went far beyond the standard playbook, including targeting think tanks</a> (NYTimes) &mdash; 🤖 <a href="categories/regulation-policy.html" class="ai-category">Regulation/Policy</a></li>
-    <li><a href="https://www.nytimes.com/2026/12/17/business/economy/lutnick-stalled-chip-crackdowns.html?unlocked_article_code=1.YlE.3c2P.gPD_5CFoXTZg">Sources: Under Howard Lutnick, Commerce went over a year without adding companies to the entity list and made agents get approval before contacting Nvidia, chilling chip-smuggling enforcement</a> (NYTimes) &mdash; 🤖 <a href="categories/regulation-policy.html" class="ai-category">Regulation/Policy</a></li>
-    <li><a href="https://www.wsj.com/politics/national-security/missed-warnings-and-lax-oversight-put-lutnick-in-the-hot-seat-8e63f9db?st=G5vPwT">Sources: Lutnick's staff warned him in March that billions of dollars of Nvidia's advanced chips were being illegally diverted to China, yet he did little to tighten export controls</a> (WSJ) &mdash; 🤖 <a href="categories/regulation-policy.html" class="ai-category">Regulation/Policy</a></li>
-    <li><a href="https://www.cbsnews.com/news/state-department-warning-nvidia-chips-industrial-scale-diversion/">A June 2026 State Department cable warned of "industrial-scale" smuggling of Nvidia chips to China through Taiwan, worth at least $1.2B, and blamed lax Commerce enforcement</a> (CBS News) &mdash; 🤖 <a href="categories/regulation-policy.html" class="ai-category">Regulation/Policy</a></li>
-    <li><a href="https://www.reuters.com/business/google-pay-1-billion-let-schools-opt-out-ai-mode-ftc-settlement-2026-12-16/">The FTC says Google agreed to pay $1B and let parents and K-12 schools globally use Search without AI Mode, marking the largest COPPA settlement to date</a> (Reuters) &mdash; 🤖 <a href="categories/regulation-policy.html" class="ai-category">Regulation/Policy</a></li>
-    <li><a href="https://about.fb.com/news/2026/12/introducing-muse-image-2-muse-video-2-new-ai-features/">Meta launches Muse Video 2, which can generate clips of up to 30 seconds with synced audio, and Muse Image 2, both available in Muse and via the Meta Model API</a> (Meta) &mdash; 🤖 <a href="categories/ai-machine-learning.html" class="ai-category">AI/Machine Learning</a></li>
-    <li><a href="https://venturebeat.com/technology/metas-muse-video-2-overtakes-google-as-the-highest-scoring-ai-video-model-globally-offering-30-second-clips-for-2-40">Meta's Muse Video 2 knocks Google's Gemini Omni 1.2 Flash off the top of two Arena leaderboards and costs developers $2.40 for a 30-second clip via the Meta Model API</a> (VentureBeat) &mdash; 🤖 <a href="categories/ai-machine-learning.html" class="ai-category">AI/Machine Learning</a></li>
-    <li><a href="https://www.theverge.com/entertainment/1058193/spotify-local-files-streaming-sharing">Spotify now lets users upload their own audio to stream across devices and share with up to 10 people; uploads are capped at 10 hours on Free and 100 on Premium</a> (The Verge) &mdash; 🤖 <a href="categories/streaming-entertainment.html" class="ai-category">Streaming/Entertainment</a></li>
-    <li><a href="https://www.techradar.com/audio/spotify/finally-a-music-feature-that-isnt-ai-spotifys-local-files-upgrade-is-a-great-new-perk-and-a-key-reason-to-stick-with-streaming-in-2027">Spotify's Local Files upgrade lets users import personal recordings from the Create menu, drop them into any playlist, and share them privately; imports stay private by default</a> (TechRadar) &mdash; 🤖 <a href="categories/streaming-entertainment.html" class="ai-category">Streaming/Entertainment</a></li>
-    <li><a href="https://www.nytimes.com/2026/12/17/arts/sophie-rain-onlyfans-ai-sex-bots.html?unlocked_article_code=1.YlE.mHrn.mXtdxEf1tGQq">OnlyFans star Sophie Rain, who grossed $121M since 2023, says monthly earnings fell 35% from May to October 2026, blaming competition from AI bots and deepfakes</a> (NYTimes) &mdash; 🤖 <a href="categories/other-tech-news.html" class="ai-category">Other Tech News</a></li>
+    <li><a href="https://www.cnbc.com/2026/12/18/nvidia-ai-cloud-compliance.html">Documents: Nvidia is asking neoclouds to report known or suspected violations of new US export controls and vet companies that access computing power downstream</a> (CNBC) &mdash; 🤖 <a href="categories/regulation-policy.html" class="ai-category">Regulation/Policy</a></li>
+    <li><a href="https://www.cnbc.com/2026/12/17/howard-lutnick-testimony-live-updates.html">Commerce Secretary Howard Lutnick shifted blame to fellow Trump officials as senators from both parties pressed him on how billions of dollars' worth of Nvidia chips reached China, and said of Jensen Huang, "We should investigate him"</a> (CNBC) &mdash; 🤖 <a href="categories/regulation-policy.html" class="ai-category">Regulation/Policy</a></li>
+    <li><a href="https://www.seroundtable.com/google-search-login-30-results-42783.html">Google Search now requires users to sign in to view results beyond page three, affecting SEO tools that track rankings outside the top 30</a> (Search Engine Roundtable) &mdash; 🤖 <a href="categories/regulation-policy.html" class="ai-category">Regulation/Policy</a></li>
+    <li><a href="https://www.theverge.com/tech/1057988/google-is-limiting-search-results-for-users-who-arent-signed-in">Google is limiting signed-out desktop users to the first three pages of Search results, even in incognito and guest mode, likely to block scrapers</a> (The Verge) &mdash; 🤖 <a href="categories/security-privacy.html" class="ai-category">Security/Privacy</a></li>
+    <li><a href="https://www.cnbc.com/2026/12/18/google-gemini-helium-ai-model.html">Google unveils Gemini Helium for high-volume workloads and complex tasks, saying it matches Hydrogen's top intelligence score with 40%+ fewer output tokens</a> (CNBC) &mdash; 🤖 <a href="categories/ai-machine-learning.html" class="ai-category">AI/Machine Learning</a></li>
+    <li><a href="https://9to5google.com/2026/12/18/gemini-helium/">Gemini Helium replaces Hydrogen as the Gemini app default, scores 55 vs. Hydrogen's 50 on the Artificial Analysis Intelligence Index, and Google drops the "4" from its model names</a> (9to5Google) &mdash; 🤖 <a href="categories/ai-machine-learning.html" class="ai-category">AI/Machine Learning</a></li>
+    <li><a href="https://www.thedeepview.com/articles/google-s-helium-brings-upgrades-to-everyday-ai">Gemini Helium leads AutomationBench v1.5 at 52%, adds five thinking levels, and is priced at $1.50/$7.50 per million input/output tokens in the API</a> (The Deep View) &mdash; 🤖 <a href="categories/ai-machine-learning.html" class="ai-category">AI/Machine Learning</a></li>
+    <li><a href="https://openai.com/index/introducing-gpt-live-1-2/">OpenAI launches GPT-Live-1.2, a voice model with native full-duplex video, letting it listen, speak, and see at the same time, in ChatGPT and the API</a> (OpenAI) &mdash; 🤖 <a href="categories/ai-machine-learning.html" class="ai-category">AI/Machine Learning</a></li>
+    <li><a href="https://techcrunch.com/2026/12/18/openai-adds-live-video-chat-to-chatgpt/">GPT-Live-1.2 lets users show ChatGPT their surroundings through the phone camera or share their screen, and becomes the default voice model for Plus, Pro, Business, and Enterprise</a> (TechCrunch) &mdash; 🤖 <a href="categories/ai-machine-learning.html" class="ai-category">AI/Machine Learning</a></li>
+    <li><a href="https://9to5mac.com/2026/12/18/chatgpt-voice-iphone-gpt-live-video-screen-sharing/">ChatGPT on iPhone gets live video and screen sharing in voice mode; Free and Go users get GPT-Live-1.2 Quip, and OpenAI adds 15 new voices for 41 total across 11 languages</a> (9to5Mac) &mdash; 🤖 <a href="categories/ai-machine-learning.html" class="ai-category">AI/Machine Learning</a></li>
+    <li><a href="https://www.theverge.com/ai-artificial-intelligence/1058449/openai-gpt-astra-surveillance-machine">Viral clips claim to show people using GPT-6.3 Astra to reassemble shredded documents, guess passwords and read people's lips from video footage, and more</a> (The Verge) &mdash; 🤖 <a href="categories/security-privacy.html" class="ai-category">Security/Privacy</a></li>
   </ul>
 </section>
 
@@ -40,14 +41,14 @@
 
 <section class="status-section" aria-labelledby="status-heading">
   <h2 id="status-heading">Current Status</h2>
-  <p class="status-updated">Last Updated: <time datetime="2026-12-17T13:48:13-08:00">December 17, 2026 at 01:48 PM PST</time></p>
+  <p class="status-updated">Last Updated: <time datetime="2026-12-18T13:37:47-08:00">December 18, 2026 at 01:37 PM PST</time></p>
 
   <div class="status-grid">
     <div class="status-card">
       <h3>Archive Size</h3>
       <ul class="status-list">
-        <li><span class="stat-label">Show Links</span> <span class="stat-value stat-number">13,596</span></li>
-        <li><span class="stat-label">Weekend Longreads</span> <span class="stat-value stat-number">1,811</span></li>
+        <li><span class="stat-label">Show Links</span> <span class="stat-value stat-number">13,607</span></li>
+        <li><span class="stat-label">Weekend Longreads</span> <span class="stat-value stat-number">1,812</span></li>
       </ul>
     </div>
 
@@ -55,7 +56,7 @@
       <h3>Top Sources <span class="stat-period">(Last 6 Months)</span></h3>
       <ol class="status-list">
         <li><span class="stat-label">Bloomberg</span> <span class="stat-value">(122 links)</span></li>
-        <li><span class="stat-label">The Verge</span> <span class="stat-value">(79 links)</span></li>
+        <li><span class="stat-label">The Verge</span> <span class="stat-value">(81 links)</span></li>
         <li><span class="stat-label">WSJ</span> <span class="stat-value">(64 links)</span></li>
       </ol>
     </div>
@@ -63,9 +64,9 @@
     <div class="status-card">
       <h3>Top Topics <span class="stat-period">(Last 6 Months)</span></h3>
       <ol class="status-list">
-        <li><a href="categories/ai-machine-learning.html" class="stat-label">AI/Machine Learning</a> <span class="stat-value">(278 links)</span></li>
+        <li><a href="categories/ai-machine-learning.html" class="stat-label">AI/Machine Learning</a> <span class="stat-value">(285 links)</span></li>
         <li><a href="categories/hardware-chips.html" class="stat-label">Hardware/Chips</a> <span class="stat-value">(123 links)</span></li>
-        <li><a href="categories/regulation-policy.html" class="stat-label">Regulation/Policy</a> <span class="stat-value">(120 links)</span></li>
+        <li><a href="categories/regulation-policy.html" class="stat-label">Regulation/Policy</a> <span class="stat-value">(123 links)</span></li>
       </ol>
     </div>
   </div>

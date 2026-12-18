@@ -5,6 +5,22 @@
 <div class="page-with-sidebar" markdown="1">
 <div class="page-main-content" markdown="1">
 
+**Friday, December 18 2026 - Nvidia Does What Huang Called Impossible**
+
+  * [Documents: Nvidia is asking neoclouds to report known or suspected violations of new US export controls and vet companies that access computing power downstream](https://www.cnbc.com/2026/12/18/nvidia-ai-cloud-compliance.html) (CNBC)
+  * [Commerce Secretary Howard Lutnick shifted blame to fellow Trump officials as senators from both parties pressed him on how billions of dollars' worth of Nvidia chips reached China, and said of Jensen Huang, "We should investigate him"](https://www.cnbc.com/2026/12/17/howard-lutnick-testimony-live-updates.html) (CNBC)
+  * [Google Search now requires users to sign in to view results beyond page three, affecting SEO tools that track rankings outside the top 30](https://www.seroundtable.com/google-search-login-30-results-42783.html) (Search Engine Roundtable)
+  * [Google is limiting signed-out desktop users to the first three pages of Search results, even in incognito and guest mode, likely to block scrapers](https://www.theverge.com/tech/1057988/google-is-limiting-search-results-for-users-who-arent-signed-in) (The Verge)
+  * [Google unveils Gemini Helium for high-volume workloads and complex tasks, saying it matches Hydrogen's top intelligence score with 40%+ fewer output tokens](https://www.cnbc.com/2026/12/18/google-gemini-helium-ai-model.html) (CNBC)
+  * [Gemini Helium replaces Hydrogen as the Gemini app default, scores 55 vs. Hydrogen's 50 on the Artificial Analysis Intelligence Index, and Google drops the "4" from its model names](https://9to5google.com/2026/12/18/gemini-helium/) (9to5Google)
+  * [Gemini Helium leads AutomationBench v1.5 at 52%, adds five thinking levels, and is priced at $1.50/$7.50 per million input/output tokens in the API](https://www.thedeepview.com/articles/google-s-helium-brings-upgrades-to-everyday-ai) (The Deep View)
+  * [OpenAI launches GPT-Live-1.2, a voice model with native full-duplex video, letting it listen, speak, and see at the same time, in ChatGPT and the API](https://openai.com/index/introducing-gpt-live-1-2/) (OpenAI)
+  * [GPT-Live-1.2 lets users show ChatGPT their surroundings through the phone camera or share their screen, and becomes the default voice model for Plus, Pro, Business, and Enterprise](https://techcrunch.com/2026/12/18/openai-adds-live-video-chat-to-chatgpt/) (TechCrunch)
+  * [ChatGPT on iPhone gets live video and screen sharing in voice mode; Free and Go users get GPT-Live-1.2 Quip, and OpenAI adds 15 new voices for 41 total across 11 languages](https://9to5mac.com/2026/12/18/chatgpt-voice-iphone-gpt-live-video-screen-sharing/) (9to5Mac)
+  * [Viral clips claim to show people using GPT-6.3 Astra to reassemble shredded documents, guess passwords and read people's lips from video footage, and more](https://www.theverge.com/ai-artificial-intelligence/1058449/openai-gpt-astra-surveillance-machine) (The Verge)
+
+
+
 **Thursday, December 17 2026 - Did Lutnick Go Easy On Nvidia?**
 
   * [Investigation: Nvidia and Jensen Huang's yearslong campaign to dilute US chip controls went far beyond the standard playbook, including targeting think tanks](https://www.nytimes.com/2026/12/17/us/politics/nvidia-secretive-influence-campaign.html?unlocked_article_code=1.YlE.-jG3.Y84Qg3CfHkSH) (NYTimes)

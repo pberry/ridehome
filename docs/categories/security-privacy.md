@@ -9,6 +9,8 @@ layout: category
 
 ### December
 
+- [Google is limiting signed-out desktop users to the first three pages of Search results, even in incognito and guest mode, likely to block scrapers](https://www.theverge.com/tech/1057988/google-is-limiting-search-results-for-users-who-arent-signed-in) (The Verge)
+- [Viral clips claim to show people using GPT-6.3 Astra to reassemble shredded documents, guess passwords and read people's lips from video footage, and more](https://www.theverge.com/ai-artificial-intelligence/1058449/openai-gpt-astra-surveillance-machine) (The Verge)
 - [An AI model watched MacBook webcam video of people's thumb movements to work out iPhone passcodes, though Face ID, physical access, and lockouts limit the real-world risk](https://9to5mac.com/2026/12/16/ai-model-used-macbook-webcam-to-work-out-iphone-passcodes-from-thumb-movements/) (9to5Mac)
 - [Jensen Huang tells the Intelligence Committee his affair and device handling "reflected poor judgment about security", and admits he held security clearances](https://www.cnbc.com/2026/12/10/nvidia-jensen-huang-capitol-hill-classified.html) (CNBC)
 - [Anthropic updates its Usage Policy to prohibit using Claude to develop methods to break widely used cryptography or solve the math problems behind its security](https://claude.com/changelog/cyber-safeguards-cryptanalysis) (Anthropic)
