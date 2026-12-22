@@ -9,6 +9,8 @@ layout: category
 
 ### December
 
+- [Amazon partners with AI assistant Instinct to roll out agentic shopping recommendations to Instinct users across the US via iMessage and RCS messaging](https://www.aboutamazon.com/news/retail/amazon-instinct-alexa-for-shopping) (About Amazon)
+- [Instinct’s AI agent can now browse Amazon’s catalog, but users will be handed over to Alexa when it’s time to check out](https://techcrunch.com/2026/12/21/ai-agent-instinct-now-lets-you-browse-amazon-but-youll-need-to-use-alexa-to-check-out/) (TechCrunch)
 - [Perfect, which lets users scroll personalized AI shopping videos generated in real time, faces backlash; it raised a $70M seed from Index, Sequoia, and others](https://www.businessinsider.com/ai-shopping-app-perfect-sparks-online-hate-tech-investors-defend-2026-12) (Business Insider)
 - [Perfect, founded by Kalshi founding engineer Ben Rapport, generates AI salespeople who answer viewers' chat in real time; it raised its Index-led $70M seed just 61 days after forming](https://www.404media.co/perfect-intelligent-media/) (404 Media)
 

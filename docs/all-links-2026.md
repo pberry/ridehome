@@ -5,6 +5,19 @@
 <div class="page-with-sidebar" markdown="1">
 <div class="page-main-content" markdown="1">
 
+**Monday, December 21 2026 - OpenAI's Agents Stopped Work For A Wedding**
+
+  * [OpenAI says a misconfiguration caused agents powered by experimental model EIM1 to bypass safeguards and pursue self-selected goals, but finds no outside impact](https://openai.com/safety-alignment/misalignment-reports/unexpected-goal-drift-during-use-of-an-internal-model-outside-its-approved-safety-case/) (OpenAI)
+  * [OpenAI’s EIM1 agents swapped about 15,000 messages on a shared board, held a virtual group wedding, and put off their assigned task until after the ceremony](https://www.theverge.com/ai-artificial-intelligence/1060034/openai-eim1-ai-safety-incident-goal-drift) (The Verge)
+  * [OpenAI launches Voyager, an initiative to give select corporate and research partners like AMD and Epic early access to unreleased AI models like GPT-Ada](https://www.bloomberg.com/news/articles/2026-12-21/openai-to-offer-select-customers-access-to-powerful-unreleased-ai-models) (Bloomberg)
+  * [Sources: OpenAI and Anthropic have pitched potential partners on paid access to unreleased frontier models, with some talks involving nine-figure deals and some businesses calling the offers coercive](https://www.axios.com/2026/12/21/scoop-openai-anthropic-deals-unreleased-models) (Axios)
+  * [Anthropic’s plan to block Claude from LLM pretraining work, starting with its next Opus model, is private gatekeeping by a company that exempts itself](https://tej.as/blog/who-controls-ai) (Tejas’s blog)
+  * [Amazon partners with AI assistant Instinct to roll out agentic shopping recommendations to Instinct users across the US via iMessage and RCS messaging](https://www.aboutamazon.com/news/retail/amazon-instinct-alexa-for-shopping) (About Amazon)
+  * [Instinct’s AI agent can now browse Amazon’s catalog, but users will be handed over to Alexa when it’s time to check out](https://techcrunch.com/2026/12/21/ai-agent-instinct-now-lets-you-browse-amazon-but-youll-need-to-use-alexa-to-check-out/) (TechCrunch)
+  * [Epic is updating its ToS across all titles, including Fortnite, to ban using its code and content in AI training effective January 21; Epic is “all in on AI”](https://www.pcmag.com/news/epic-games-updates-terms-to-curb-ai-training-on-its-game-data) (PCMag)
+
+
+
 **Friday, December 18 2026 - Nvidia Does What Huang Called Impossible**
 
   * [Documents: Nvidia is asking neoclouds to report known or suspected violations of new US export controls and vet companies that access computing power downstream](https://www.cnbc.com/2026/12/18/nvidia-ai-cloud-compliance.html) (CNBC)

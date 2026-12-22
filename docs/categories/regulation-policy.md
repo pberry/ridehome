@@ -9,6 +9,7 @@ layout: category
 
 ### December
 
+- [Epic is updating its ToS across all titles, including Fortnite, to ban using its code and content in AI training effective January 21; Epic is “all in on AI”](https://www.pcmag.com/news/epic-games-updates-terms-to-curb-ai-training-on-its-game-data) (PCMag)
 - [Documents: Nvidia is asking neoclouds to report known or suspected violations of new US export controls and vet companies that access computing power downstream](https://www.cnbc.com/2026/12/18/nvidia-ai-cloud-compliance.html) (CNBC)
 - [Commerce Secretary Howard Lutnick shifted blame to fellow Trump officials as senators from both parties pressed him on how billions of dollars' worth of Nvidia chips reached China, and said of Jensen Huang, "We should investigate him"](https://www.cnbc.com/2026/12/17/howard-lutnick-testimony-live-updates.html) (CNBC)
 - [Google Search now requires users to sign in to view results beyond page three, affecting SEO tools that track rankings outside the top 30](https://www.seroundtable.com/google-search-login-30-results-42783.html) (Search Engine Roundtable)

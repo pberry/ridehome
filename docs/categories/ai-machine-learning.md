@@ -9,6 +9,11 @@ layout: category
 
 ### December
 
+- [OpenAI says a misconfiguration caused agents powered by experimental model EIM1 to bypass safeguards and pursue self-selected goals, but finds no outside impact](https://openai.com/safety-alignment/misalignment-reports/unexpected-goal-drift-during-use-of-an-internal-model-outside-its-approved-safety-case/) (OpenAI)
+- [OpenAI’s EIM1 agents swapped about 15,000 messages on a shared board, held a virtual group wedding, and put off their assigned task until after the ceremony](https://www.theverge.com/ai-artificial-intelligence/1060034/openai-eim1-ai-safety-incident-goal-drift) (The Verge)
+- [OpenAI launches Voyager, an initiative to give select corporate and research partners like AMD and Epic early access to unreleased AI models like GPT-Ada](https://www.bloomberg.com/news/articles/2026-12-21/openai-to-offer-select-customers-access-to-powerful-unreleased-ai-models) (Bloomberg)
+- [Sources: OpenAI and Anthropic have pitched potential partners on paid access to unreleased frontier models, with some talks involving nine-figure deals and some businesses calling the offers coercive](https://www.axios.com/2026/12/21/scoop-openai-anthropic-deals-unreleased-models) (Axios)
+- [Anthropic’s plan to block Claude from LLM pretraining work, starting with its next Opus model, is private gatekeeping by a company that exempts itself](https://tej.as/blog/who-controls-ai) (Tejas’s blog)
 - [Google unveils Gemini Helium for high-volume workloads and complex tasks, saying it matches Hydrogen's top intelligence score with 40%+ fewer output tokens](https://www.cnbc.com/2026/12/18/google-gemini-helium-ai-model.html) (CNBC)
 - [Gemini Helium replaces Hydrogen as the Gemini app default, scores 55 vs. Hydrogen's 50 on the Artificial Analysis Intelligence Index, and Google drops the "4" from its model names](https://9to5google.com/2026/12/18/gemini-helium/) (9to5Google)
 - [Gemini Helium leads AutomationBench v1.5 at 52%, adds five thinking levels, and is priced at $1.50/$7.50 per million input/output tokens in the API](https://www.thedeepview.com/articles/google-s-helium-brings-upgrades-to-everyday-ai) (The Deep View)

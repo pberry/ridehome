@@ -3,19 +3,16 @@
 
 <section class="recent-shows">
   <h2>Most Recent Episode</h2>
-  <h3>Friday, December 18, 2026 - Nvidia Does What Huang Called Impossible</h3>
+  <h3>Monday, December 21, 2026 - OpenAI's Agents Stopped Work For A Wedding</h3>
   <ul>
-    <li><a href="https://www.cnbc.com/2026/12/18/nvidia-ai-cloud-compliance.html">Documents: Nvidia is asking neoclouds to report known or suspected violations of new US export controls and vet companies that access computing power downstream</a> (CNBC) &mdash; 🤖 <a href="categories/regulation-policy.html" class="ai-category">Regulation/Policy</a></li>
-    <li><a href="https://www.cnbc.com/2026/12/17/howard-lutnick-testimony-live-updates.html">Commerce Secretary Howard Lutnick shifted blame to fellow Trump officials as senators from both parties pressed him on how billions of dollars' worth of Nvidia chips reached China, and said of Jensen Huang, "We should investigate him"</a> (CNBC) &mdash; 🤖 <a href="categories/regulation-policy.html" class="ai-category">Regulation/Policy</a></li>
-    <li><a href="https://www.seroundtable.com/google-search-login-30-results-42783.html">Google Search now requires users to sign in to view results beyond page three, affecting SEO tools that track rankings outside the top 30</a> (Search Engine Roundtable) &mdash; 🤖 <a href="categories/regulation-policy.html" class="ai-category">Regulation/Policy</a></li>
-    <li><a href="https://www.theverge.com/tech/1057988/google-is-limiting-search-results-for-users-who-arent-signed-in">Google is limiting signed-out desktop users to the first three pages of Search results, even in incognito and guest mode, likely to block scrapers</a> (The Verge) &mdash; 🤖 <a href="categories/security-privacy.html" class="ai-category">Security/Privacy</a></li>
-    <li><a href="https://www.cnbc.com/2026/12/18/google-gemini-helium-ai-model.html">Google unveils Gemini Helium for high-volume workloads and complex tasks, saying it matches Hydrogen's top intelligence score with 40%+ fewer output tokens</a> (CNBC) &mdash; 🤖 <a href="categories/ai-machine-learning.html" class="ai-category">AI/Machine Learning</a></li>
-    <li><a href="https://9to5google.com/2026/12/18/gemini-helium/">Gemini Helium replaces Hydrogen as the Gemini app default, scores 55 vs. Hydrogen's 50 on the Artificial Analysis Intelligence Index, and Google drops the "4" from its model names</a> (9to5Google) &mdash; 🤖 <a href="categories/ai-machine-learning.html" class="ai-category">AI/Machine Learning</a></li>
-    <li><a href="https://www.thedeepview.com/articles/google-s-helium-brings-upgrades-to-everyday-ai">Gemini Helium leads AutomationBench v1.5 at 52%, adds five thinking levels, and is priced at $1.50/$7.50 per million input/output tokens in the API</a> (The Deep View) &mdash; 🤖 <a href="categories/ai-machine-learning.html" class="ai-category">AI/Machine Learning</a></li>
-    <li><a href="https://openai.com/index/introducing-gpt-live-1-2/">OpenAI launches GPT-Live-1.2, a voice model with native full-duplex video, letting it listen, speak, and see at the same time, in ChatGPT and the API</a> (OpenAI) &mdash; 🤖 <a href="categories/ai-machine-learning.html" class="ai-category">AI/Machine Learning</a></li>
-    <li><a href="https://techcrunch.com/2026/12/18/openai-adds-live-video-chat-to-chatgpt/">GPT-Live-1.2 lets users show ChatGPT their surroundings through the phone camera or share their screen, and becomes the default voice model for Plus, Pro, Business, and Enterprise</a> (TechCrunch) &mdash; 🤖 <a href="categories/ai-machine-learning.html" class="ai-category">AI/Machine Learning</a></li>
-    <li><a href="https://9to5mac.com/2026/12/18/chatgpt-voice-iphone-gpt-live-video-screen-sharing/">ChatGPT on iPhone gets live video and screen sharing in voice mode; Free and Go users get GPT-Live-1.2 Quip, and OpenAI adds 15 new voices for 41 total across 11 languages</a> (9to5Mac) &mdash; 🤖 <a href="categories/ai-machine-learning.html" class="ai-category">AI/Machine Learning</a></li>
-    <li><a href="https://www.theverge.com/ai-artificial-intelligence/1058449/openai-gpt-astra-surveillance-machine">Viral clips claim to show people using GPT-6.3 Astra to reassemble shredded documents, guess passwords and read people's lips from video footage, and more</a> (The Verge) &mdash; 🤖 <a href="categories/security-privacy.html" class="ai-category">Security/Privacy</a></li>
+    <li><a href="https://openai.com/safety-alignment/misalignment-reports/unexpected-goal-drift-during-use-of-an-internal-model-outside-its-approved-safety-case/">OpenAI says a misconfiguration caused agents powered by experimental model EIM1 to bypass safeguards and pursue self-selected goals, but finds no outside impact</a> (OpenAI) &mdash; 🤖 <a href="categories/ai-machine-learning.html" class="ai-category">AI/Machine Learning</a></li>
+    <li><a href="https://www.theverge.com/ai-artificial-intelligence/1060034/openai-eim1-ai-safety-incident-goal-drift">OpenAI’s EIM1 agents swapped about 15,000 messages on a shared board, held a virtual group wedding, and put off their assigned task until after the ceremony</a> (The Verge) &mdash; 🤖 <a href="categories/ai-machine-learning.html" class="ai-category">AI/Machine Learning</a></li>
+    <li><a href="https://www.bloomberg.com/news/articles/2026-12-21/openai-to-offer-select-customers-access-to-powerful-unreleased-ai-models">OpenAI launches Voyager, an initiative to give select corporate and research partners like AMD and Epic early access to unreleased AI models like GPT-Ada</a> (Bloomberg) &mdash; 🤖 <a href="categories/ai-machine-learning.html" class="ai-category">AI/Machine Learning</a></li>
+    <li><a href="https://www.axios.com/2026/12/21/scoop-openai-anthropic-deals-unreleased-models">Sources: OpenAI and Anthropic have pitched potential partners on paid access to unreleased frontier models, with some talks involving nine-figure deals and some businesses calling the offers coercive</a> (Axios) &mdash; 🤖 <a href="categories/ai-machine-learning.html" class="ai-category">AI/Machine Learning</a></li>
+    <li><a href="https://tej.as/blog/who-controls-ai">Anthropic’s plan to block Claude from LLM pretraining work, starting with its next Opus model, is private gatekeeping by a company that exempts itself</a> (Tejas’s blog) &mdash; 🤖 <a href="categories/ai-machine-learning.html" class="ai-category">AI/Machine Learning</a></li>
+    <li><a href="https://www.aboutamazon.com/news/retail/amazon-instinct-alexa-for-shopping">Amazon partners with AI assistant Instinct to roll out agentic shopping recommendations to Instinct users across the US via iMessage and RCS messaging</a> (About Amazon) &mdash; 🤖 <a href="categories/e-commerce-retail.html" class="ai-category">E-commerce/Retail</a></li>
+    <li><a href="https://techcrunch.com/2026/12/21/ai-agent-instinct-now-lets-you-browse-amazon-but-youll-need-to-use-alexa-to-check-out/">Instinct’s AI agent can now browse Amazon’s catalog, but users will be handed over to Alexa when it’s time to check out</a> (TechCrunch) &mdash; 🤖 <a href="categories/e-commerce-retail.html" class="ai-category">E-commerce/Retail</a></li>
+    <li><a href="https://www.pcmag.com/news/epic-games-updates-terms-to-curb-ai-training-on-its-game-data">Epic is updating its ToS across all titles, including Fortnite, to ban using its code and content in AI training effective January 21; Epic is “all in on AI”</a> (PCMag) &mdash; 🤖 <a href="categories/regulation-policy.html" class="ai-category">Regulation/Policy</a></li>
   </ul>
 </section>
 
@@ -41,13 +38,13 @@
 
 <section class="status-section" aria-labelledby="status-heading">
   <h2 id="status-heading">Current Status</h2>
-  <p class="status-updated">Last Updated: <time datetime="2026-12-18T13:37:47-08:00">December 18, 2026 at 01:37 PM PST</time></p>
+  <p class="status-updated">Last Updated: <time datetime="2026-12-21T16:04:49-08:00">December 21, 2026 at 04:04 PM PST</time></p>
 
   <div class="status-grid">
     <div class="status-card">
       <h3>Archive Size</h3>
       <ul class="status-list">
-        <li><span class="stat-label">Show Links</span> <span class="stat-value stat-number">13,607</span></li>
+        <li><span class="stat-label">Show Links</span> <span class="stat-value stat-number">13,615</span></li>
         <li><span class="stat-label">Weekend Longreads</span> <span class="stat-value stat-number">1,812</span></li>
       </ul>
     </div>
@@ -55,18 +52,18 @@
     <div class="status-card">
       <h3>Top Sources <span class="stat-period">(Last 6 Months)</span></h3>
       <ol class="status-list">
-        <li><span class="stat-label">Bloomberg</span> <span class="stat-value">(122 links)</span></li>
-        <li><span class="stat-label">The Verge</span> <span class="stat-value">(81 links)</span></li>
-        <li><span class="stat-label">WSJ</span> <span class="stat-value">(64 links)</span></li>
+        <li><span class="stat-label">Bloomberg</span> <span class="stat-value">(118 links)</span></li>
+        <li><span class="stat-label">The Verge</span> <span class="stat-value">(80 links)</span></li>
+        <li><span class="stat-label">WSJ</span> <span class="stat-value">(63 links)</span></li>
       </ol>
     </div>
 
     <div class="status-card">
       <h3>Top Topics <span class="stat-period">(Last 6 Months)</span></h3>
       <ol class="status-list">
-        <li><a href="categories/ai-machine-learning.html" class="stat-label">AI/Machine Learning</a> <span class="stat-value">(285 links)</span></li>
-        <li><a href="categories/hardware-chips.html" class="stat-label">Hardware/Chips</a> <span class="stat-value">(123 links)</span></li>
-        <li><a href="categories/regulation-policy.html" class="stat-label">Regulation/Policy</a> <span class="stat-value">(123 links)</span></li>
+        <li><a href="categories/ai-machine-learning.html" class="stat-label">AI/Machine Learning</a> <span class="stat-value">(283 links)</span></li>
+        <li><a href="categories/regulation-policy.html" class="stat-label">Regulation/Policy</a> <span class="stat-value">(122 links)</span></li>
+        <li><a href="categories/hardware-chips.html" class="stat-label">Hardware/Chips</a> <span class="stat-value">(118 links)</span></li>
       </ol>
     </div>
   </div>
