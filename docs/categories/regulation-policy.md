@@ -9,6 +9,8 @@ layout: category
 
 ### December
 
+- [The House votes 331-0 to pass a chip export package with the AI Overwatch, MATCH, and Chip Security Acts, sending it to Trump after unanimous Senate approval](https://www.cnbc.com/2026/12/21/house-ai-chip-export-control-nvidia.html) (CNBC)
+- [China slams the new chip curbs and threatens resolute countermeasures, accusing Washington of coercion and infringing on other nations’ sovereignty](https://www.bloomberg.com/news/articles/2026-12-22/china-commerce-ministry-us-ai-overwatch-chip-curbs-countermeasures-sovereignty) (Bloomberg)
 - [Epic is updating its ToS across all titles, including Fortnite, to ban using its code and content in AI training effective January 21; Epic is “all in on AI”](https://www.pcmag.com/news/epic-games-updates-terms-to-curb-ai-training-on-its-game-data) (PCMag)
 - [Documents: Nvidia is asking neoclouds to report known or suspected violations of new US export controls and vet companies that access computing power downstream](https://www.cnbc.com/2026/12/18/nvidia-ai-cloud-compliance.html) (CNBC)
 - [Commerce Secretary Howard Lutnick shifted blame to fellow Trump officials as senators from both parties pressed him on how billions of dollars' worth of Nvidia chips reached China, and said of Jensen Huang, "We should investigate him"](https://www.cnbc.com/2026/12/17/howard-lutnick-testimony-live-updates.html) (CNBC)

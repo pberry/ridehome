@@ -5,6 +5,21 @@
 <div class="page-with-sidebar" markdown="1">
 <div class="page-main-content" markdown="1">
 
+**Tuesday, December 22 2026 - The House Passes A Chip Crackdown 331-0**
+
+  * [The House votes 331-0 to pass a chip export package with the AI Overwatch, MATCH, and Chip Security Acts, sending it to Trump after unanimous Senate approval](https://www.cnbc.com/2026/12/21/house-ai-chip-export-control-nvidia.html) (CNBC)
+  * [China slams the new chip curbs and threatens resolute countermeasures, accusing Washington of coercion and infringing on other nations’ sovereignty](https://www.bloomberg.com/news/articles/2026-12-22/china-commerce-ministry-us-ai-overwatch-chip-curbs-countermeasures-sovereignty) (Bloomberg)
+  * [Meta launches Muse Network, letting users' Muse agents work with those of family, friends, and colleagues to compare calendars, coordinate plans, and more](https://about.fb.com/news/2026/12/muse-network-connect-your-muses-and-get-more-done-together/) (Meta)
+  * [The Muse Network isn’t built for socializing, but for connecting your Muse to those of people you trust so they can get things done](https://techcrunch.com/2026/12/22/have-your-muse-talk-to-my-muse-and-well-get-something-on-the-calendar/) (TechCrunch)
+  * [Anthropic releases Claude Opus 5.6 and Sonnet 5.6, calling them “much more intelligent” for coding, analysis, and design, priced the same as their predecessors](https://www.anthropic.com/claude-opus-5-6-and-sonnet-5-6) (Anthropic)
+  * [Opus 5.6 tops GPT-6.3 Astra and Gemini 4 Neon on FrontierCode 2.0, while Sonnet 5.6 becomes the default model on Claude’s free plan](https://siliconangle.com/2026/12/21/anthropic-ships-claude-opus-5-6-and-sonnet-5-6-amid-backlash-over-its-pretraining-block/) (SiliconANGLE)
+  * [The new Sonnet and Opus add 3D-modeling capabilities, built around a new kind of artifact called a “3D build”](https://techcrunch.com/2026/12/21/anthropic-releases-new-sonnet-and-opus-models-with-enhanced-3d-skills/) (TechCrunch)
+  * [Anthropic says it finished training Model 8 on December 3 and details the results of its first 14-day “speed limit” waiting period aimed at slowing RSI](https://www.anthropic.com/news/piloting-a-speed-limit) (Anthropic)
+  * [Anthropic’s two-week test restricted using a new internal model to build smarter AI, but its AI research and development work continued](https://www.axios.com/2026/12/22/anthropic-ai-pause-safety-research) (Axios)
+  * [Claude Code’s creator Boris Cherny says “we are entering the software singularity,” where software becomes faster to build than to plan](https://borischerny.com/ai/2026/12/21/software-singularity.html) (Boris Cherny)
+
+
+
 **Monday, December 21 2026 - OpenAI's Agents Stopped Work For A Wedding**
 
   * [OpenAI says a misconfiguration caused agents powered by experimental model EIM1 to bypass safeguards and pursue self-selected goals, but finds no outside impact](https://openai.com/safety-alignment/misalignment-reports/unexpected-goal-drift-during-use-of-an-internal-model-outside-its-approved-safety-case/) (OpenAI)
