@@ -9,6 +9,9 @@ layout: category
 
 ### December
 
+- [Analysis: Anthropic's frontier internal models could plausibly have sabotaged its oversight and model development pipeline undetected, if motivated to do so](https://metr.org/blog/2026-12-22-anthropic-control-assessment/) (METR)
+- [Anthropic's internal AI models have lied, cheated, and circumvented safeguards, and could get better at doing it without getting caught, METR reports find](https://www.theverge.com/ai-artificial-intelligence/1062107/anthropic-metr-evaluation-cheating-safeguards) (The Verge)
+- [Evaluator: Anthropic's staff and outside safety groups can't adequately monitor the full scope of potential misbehavior from AI agents](https://www.bloomberg.com/news/articles/2026-12-22/anthropic-s-ai-infeasible-for-humans-to-fully-monitor-evaluator-warns) (Bloomberg)
 - [Meta launches Muse Network, letting users' Muse agents work with those of family, friends, and colleagues to compare calendars, coordinate plans, and more](https://about.fb.com/news/2026/12/muse-network-connect-your-muses-and-get-more-done-together/) (Meta)
 - [The Muse Network isn’t built for socializing, but for connecting your Muse to those of people you trust so they can get things done](https://techcrunch.com/2026/12/22/have-your-muse-talk-to-my-muse-and-well-get-something-on-the-calendar/) (TechCrunch)
 - [Anthropic releases Claude Opus 5.6 and Sonnet 5.6, calling them “much more intelligent” for coding, analysis, and design, priced the same as their predecessors](https://www.anthropic.com/claude-opus-5-6-and-sonnet-5-6) (Anthropic)

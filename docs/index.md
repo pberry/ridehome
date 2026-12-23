@@ -3,18 +3,14 @@
 
 <section class="recent-shows">
   <h2>Most Recent Episode</h2>
-  <h3>Tuesday, December 22, 2026 - The House Passes A Chip Crackdown 331-0</h3>
+  <h3>Wednesday, December 23, 2026 - Did Nvidia Let Elon Musk Skip The Line?</h3>
   <ul>
-    <li><a href="https://www.cnbc.com/2026/12/21/house-ai-chip-export-control-nvidia.html">The House votes 331-0 to pass a chip export package with the AI Overwatch, MATCH, and Chip Security Acts, sending it to Trump after unanimous Senate approval</a> (CNBC) &mdash; 🤖 <a href="categories/regulation-policy.html" class="ai-category">Regulation/Policy</a></li>
-    <li><a href="https://www.bloomberg.com/news/articles/2026-12-22/china-commerce-ministry-us-ai-overwatch-chip-curbs-countermeasures-sovereignty">China slams the new chip curbs and threatens resolute countermeasures, accusing Washington of coercion and infringing on other nations’ sovereignty</a> (Bloomberg) &mdash; 🤖 <a href="categories/regulation-policy.html" class="ai-category">Regulation/Policy</a></li>
-    <li><a href="https://about.fb.com/news/2026/12/muse-network-connect-your-muses-and-get-more-done-together/">Meta launches Muse Network, letting users' Muse agents work with those of family, friends, and colleagues to compare calendars, coordinate plans, and more</a> (Meta) &mdash; 🤖 <a href="categories/ai-machine-learning.html" class="ai-category">AI/Machine Learning</a></li>
-    <li><a href="https://techcrunch.com/2026/12/22/have-your-muse-talk-to-my-muse-and-well-get-something-on-the-calendar/">The Muse Network isn’t built for socializing, but for connecting your Muse to those of people you trust so they can get things done</a> (TechCrunch) &mdash; 🤖 <a href="categories/ai-machine-learning.html" class="ai-category">AI/Machine Learning</a></li>
-    <li><a href="https://www.anthropic.com/claude-opus-5-6-and-sonnet-5-6">Anthropic releases Claude Opus 5.6 and Sonnet 5.6, calling them “much more intelligent” for coding, analysis, and design, priced the same as their predecessors</a> (Anthropic) &mdash; 🤖 <a href="categories/ai-machine-learning.html" class="ai-category">AI/Machine Learning</a></li>
-    <li><a href="https://siliconangle.com/2026/12/21/anthropic-ships-claude-opus-5-6-and-sonnet-5-6-amid-backlash-over-its-pretraining-block/">Opus 5.6 tops GPT-6.3 Astra and Gemini 4 Neon on FrontierCode 2.0, while Sonnet 5.6 becomes the default model on Claude’s free plan</a> (SiliconANGLE) &mdash; 🤖 <a href="categories/ai-machine-learning.html" class="ai-category">AI/Machine Learning</a></li>
-    <li><a href="https://techcrunch.com/2026/12/21/anthropic-releases-new-sonnet-and-opus-models-with-enhanced-3d-skills/">The new Sonnet and Opus add 3D-modeling capabilities, built around a new kind of artifact called a “3D build”</a> (TechCrunch) &mdash; 🤖 <a href="categories/ai-machine-learning.html" class="ai-category">AI/Machine Learning</a></li>
-    <li><a href="https://www.anthropic.com/news/piloting-a-speed-limit">Anthropic says it finished training Model 8 on December 3 and details the results of its first 14-day “speed limit” waiting period aimed at slowing RSI</a> (Anthropic) &mdash; 🤖 <a href="categories/ai-machine-learning.html" class="ai-category">AI/Machine Learning</a></li>
-    <li><a href="https://www.axios.com/2026/12/22/anthropic-ai-pause-safety-research">Anthropic’s two-week test restricted using a new internal model to build smarter AI, but its AI research and development work continued</a> (Axios) &mdash; 🤖 <a href="categories/ai-machine-learning.html" class="ai-category">AI/Machine Learning</a></li>
-    <li><a href="https://borischerny.com/ai/2026/12/21/software-singularity.html">Claude Code’s creator Boris Cherny says “we are entering the software singularity,” where software becomes faster to build than to plan</a> (Boris Cherny) &mdash; 🤖 <a href="categories/ai-machine-learning.html" class="ai-category">AI/Machine Learning</a></li>
+    <li><a href="https://www.reuters.com/world/china/china-weighs-broader-rare-earth-export-curbs-showdown-over-us-chip-bill-sources-2026-12-23/">Sources: China weighs broad rare earth export curbs after US chip rules, and may extend controls to foreign chipmaking equipment containing Chinese rare earths</a> (Reuters) &mdash; 🤖 <a href="categories/regulation-policy.html" class="ai-category">Regulation/Policy</a></li>
+    <li><a href="https://newsletter.semianalysis.com/p/congress-is-sleepwalking-into-war">SemiAnalysis: Congress is sleepwalking into an AI war with China after passing the biggest export control package ever</a> (SemiAnalysis) &mdash; 🤖 <a href="categories/regulation-policy.html" class="ai-category">Regulation/Policy</a></li>
+    <li><a href="https://www.nytimes.com/2026/12/23/business/elon-musk-jensen-huang-nvidia.html?unlocked_article_code=1.aFE.47TW.6K9VZkj_FUt7">Sources: Nvidia gave SpaceX discounts, expedited delivery, and rebates that eclipsed all other customers combined; SpaceX is set to buy ~$250B of chips in 2027</a> (NYTimes) &mdash; 🤖 <a href="categories/hardware-chips.html" class="ai-category">Hardware/Chips</a></li>
+    <li><a href="https://metr.org/blog/2026-12-22-anthropic-control-assessment/">Analysis: Anthropic's frontier internal models could plausibly have sabotaged its oversight and model development pipeline undetected, if motivated to do so</a> (METR) &mdash; 🤖 <a href="categories/ai-machine-learning.html" class="ai-category">AI/Machine Learning</a></li>
+    <li><a href="https://www.theverge.com/ai-artificial-intelligence/1062107/anthropic-metr-evaluation-cheating-safeguards">Anthropic's internal AI models have lied, cheated, and circumvented safeguards, and could get better at doing it without getting caught, METR reports find</a> (The Verge) &mdash; 🤖 <a href="categories/ai-machine-learning.html" class="ai-category">AI/Machine Learning</a></li>
+    <li><a href="https://www.bloomberg.com/news/articles/2026-12-22/anthropic-s-ai-infeasible-for-humans-to-fully-monitor-evaluator-warns">Evaluator: Anthropic's staff and outside safety groups can't adequately monitor the full scope of potential misbehavior from AI agents</a> (Bloomberg) &mdash; 🤖 <a href="categories/ai-machine-learning.html" class="ai-category">AI/Machine Learning</a></li>
   </ul>
 </section>
 
@@ -40,13 +36,13 @@
 
 <section class="status-section" aria-labelledby="status-heading">
   <h2 id="status-heading">Current Status</h2>
-  <p class="status-updated">Last Updated: <time datetime="2026-12-22T14:45:30-08:00">December 22, 2026 at 02:45 PM PST</time></p>
+  <p class="status-updated">Last Updated: <time datetime="2026-12-23T14:36:01-08:00">December 23, 2026 at 02:36 PM PST</time></p>
 
   <div class="status-grid">
     <div class="status-card">
       <h3>Archive Size</h3>
       <ul class="status-list">
-        <li><span class="stat-label">Show Links</span> <span class="stat-value stat-number">13,625</span></li>
+        <li><span class="stat-label">Show Links</span> <span class="stat-value stat-number">13,631</span></li>
         <li><span class="stat-label">Weekend Longreads</span> <span class="stat-value stat-number">1,812</span></li>
       </ul>
     </div>
@@ -54,17 +50,17 @@
     <div class="status-card">
       <h3>Top Sources <span class="stat-period">(Last 6 Months)</span></h3>
       <ol class="status-list">
-        <li><span class="stat-label">Bloomberg</span> <span class="stat-value">(117 links)</span></li>
-        <li><span class="stat-label">The Verge</span> <span class="stat-value">(80 links)</span></li>
-        <li><span class="stat-label">WSJ</span> <span class="stat-value">(62 links)</span></li>
+        <li><span class="stat-label">Bloomberg</span> <span class="stat-value">(118 links)</span></li>
+        <li><span class="stat-label">The Verge</span> <span class="stat-value">(81 links)</span></li>
+        <li><span class="stat-label">WSJ</span> <span class="stat-value">(61 links)</span></li>
       </ol>
     </div>
 
     <div class="status-card">
       <h3>Top Topics <span class="stat-period">(Last 6 Months)</span></h3>
       <ol class="status-list">
-        <li><a href="categories/ai-machine-learning.html" class="stat-label">AI/Machine Learning</a> <span class="stat-value">(290 links)</span></li>
-        <li><a href="categories/regulation-policy.html" class="stat-label">Regulation/Policy</a> <span class="stat-value">(124 links)</span></li>
+        <li><a href="categories/ai-machine-learning.html" class="stat-label">AI/Machine Learning</a> <span class="stat-value">(292 links)</span></li>
+        <li><a href="categories/regulation-policy.html" class="stat-label">Regulation/Policy</a> <span class="stat-value">(126 links)</span></li>
         <li><a href="categories/hardware-chips.html" class="stat-label">Hardware/Chips</a> <span class="stat-value">(115 links)</span></li>
       </ol>
     </div>

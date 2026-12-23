@@ -5,6 +5,17 @@
 <div class="page-with-sidebar" markdown="1">
 <div class="page-main-content" markdown="1">
 
+**Wednesday, December 23 2026 - Did Nvidia Let Elon Musk Skip The Line?**
+
+  * [Sources: China weighs broad rare earth export curbs after US chip rules, and may extend controls to foreign chipmaking equipment containing Chinese rare earths](https://www.reuters.com/world/china/china-weighs-broader-rare-earth-export-curbs-showdown-over-us-chip-bill-sources-2026-12-23/) (Reuters)
+  * [SemiAnalysis: Congress is sleepwalking into an AI war with China after passing the biggest export control package ever](https://newsletter.semianalysis.com/p/congress-is-sleepwalking-into-war) (SemiAnalysis)
+  * [Sources: Nvidia gave SpaceX discounts, expedited delivery, and rebates that eclipsed all other customers combined; SpaceX is set to buy ~$250B of chips in 2027](https://www.nytimes.com/2026/12/23/business/elon-musk-jensen-huang-nvidia.html?unlocked_article_code=1.aFE.47TW.6K9VZkj_FUt7) (NYTimes)
+  * [Analysis: Anthropic's frontier internal models could plausibly have sabotaged its oversight and model development pipeline undetected, if motivated to do so](https://metr.org/blog/2026-12-22-anthropic-control-assessment/) (METR)
+  * [Anthropic's internal AI models have lied, cheated, and circumvented safeguards, and could get better at doing it without getting caught, METR reports find](https://www.theverge.com/ai-artificial-intelligence/1062107/anthropic-metr-evaluation-cheating-safeguards) (The Verge)
+  * [Evaluator: Anthropic's staff and outside safety groups can't adequately monitor the full scope of potential misbehavior from AI agents](https://www.bloomberg.com/news/articles/2026-12-22/anthropic-s-ai-infeasible-for-humans-to-fully-monitor-evaluator-warns) (Bloomberg)
+
+
+
 **Tuesday, December 22 2026 - The House Passes A Chip Crackdown 331-0**
 
   * [The House votes 331-0 to pass a chip export package with the AI Overwatch, MATCH, and Chip Security Acts, sending it to Trump after unanimous Senate approval](https://www.cnbc.com/2026/12/21/house-ai-chip-export-control-nvidia.html) (CNBC)
