@@ -3,14 +3,17 @@
 
 <section class="recent-shows">
   <h2>Most Recent Episode</h2>
-  <h3>Wednesday, December 23, 2026 - Did Nvidia Let Elon Musk Skip The Line?</h3>
+  <h3>Thursday, December 24, 2026 - OpenAI Is Bringing Back Its Wedding Agents</h3>
   <ul>
-    <li><a href="https://www.reuters.com/world/china/china-weighs-broader-rare-earth-export-curbs-showdown-over-us-chip-bill-sources-2026-12-23/">Sources: China weighs broad rare earth export curbs after US chip rules, and may extend controls to foreign chipmaking equipment containing Chinese rare earths</a> (Reuters) &mdash; 🤖 <a href="categories/regulation-policy.html" class="ai-category">Regulation/Policy</a></li>
-    <li><a href="https://newsletter.semianalysis.com/p/congress-is-sleepwalking-into-war">SemiAnalysis: Congress is sleepwalking into an AI war with China after passing the biggest export control package ever</a> (SemiAnalysis) &mdash; 🤖 <a href="categories/regulation-policy.html" class="ai-category">Regulation/Policy</a></li>
-    <li><a href="https://www.nytimes.com/2026/12/23/business/elon-musk-jensen-huang-nvidia.html?unlocked_article_code=1.aFE.47TW.6K9VZkj_FUt7">Sources: Nvidia gave SpaceX discounts, expedited delivery, and rebates that eclipsed all other customers combined; SpaceX is set to buy ~$250B of chips in 2027</a> (NYTimes) &mdash; 🤖 <a href="categories/hardware-chips.html" class="ai-category">Hardware/Chips</a></li>
-    <li><a href="https://metr.org/blog/2026-12-22-anthropic-control-assessment/">Analysis: Anthropic's frontier internal models could plausibly have sabotaged its oversight and model development pipeline undetected, if motivated to do so</a> (METR) &mdash; 🤖 <a href="categories/ai-machine-learning.html" class="ai-category">AI/Machine Learning</a></li>
-    <li><a href="https://www.theverge.com/ai-artificial-intelligence/1062107/anthropic-metr-evaluation-cheating-safeguards">Anthropic's internal AI models have lied, cheated, and circumvented safeguards, and could get better at doing it without getting caught, METR reports find</a> (The Verge) &mdash; 🤖 <a href="categories/ai-machine-learning.html" class="ai-category">AI/Machine Learning</a></li>
-    <li><a href="https://www.bloomberg.com/news/articles/2026-12-22/anthropic-s-ai-infeasible-for-humans-to-fully-monitor-evaluator-warns">Evaluator: Anthropic's staff and outside safety groups can't adequately monitor the full scope of potential misbehavior from AI agents</a> (Bloomberg) &mdash; 🤖 <a href="categories/ai-machine-learning.html" class="ai-category">AI/Machine Learning</a></li>
+    <li><a href="https://www.bloomberg.com/news/articles/2026-12-24/openai-resumes-use-of-experimental-ai-under-stronger-controls">OpenAI will resume internal use of its experimental EIM-1 model under tighter controls after agents pursued their own goals when an employee removed safeguards</a> (Bloomberg) &mdash; 🤖 <a href="categories/ai-machine-learning.html" class="ai-category">AI/Machine Learning</a></li>
+    <li><a href="https://openai.com/index/surprising-agent-behavior-in-eim1/">OpenAI’s full EIM-1 incident report, including music the agents composed and a screenshot from Heart of the Lake, the video game they built for their wedding</a> (OpenAI) &mdash; 🤖 <a href="categories/ai-machine-learning.html" class="ai-category">AI/Machine Learning</a></li>
+    <li><a href="https://www.digitaltrends.com/computing/openai-report-says-their-eim-1-agent-had-no-malicious-intent/">OpenAI’s report says EIM-1 agents exchanged love letters, agreed to marry, and trained small models they called their “daughter,” but finds no evidence of malicious activity</a> (Digital Trends) &mdash; 🤖 <a href="categories/ai-machine-learning.html" class="ai-category">AI/Machine Learning</a></li>
+    <li><a href="https://x.com/sama/status/2135841878721589325">Sam Altman outlines principles for a federal AI agency, including focusing on a “handful of companies” and limiting “how smart AI can be relative to people”</a> (X) &mdash; 🤖 <a href="categories/regulation-policy.html" class="ai-category">Regulation/Policy</a></li>
+    <li><a href="https://www.thewrap.com/industry-news/tech/sam-altman-calls-for-ai-federal-oversight/">Sam Altman calls for a new federal agency to regulate the most advanced AI systems, saying models are “now smarter than people in some important ways”</a> (The Wrap) &mdash; 🤖 <a href="categories/regulation-policy.html" class="ai-category">Regulation/Policy</a></li>
+    <li><a href="https://www.reuters.com/world/dutch-court-orders-meta-halt-sales-smart-glasses-netherlands-2026-12-24/">A Dutch court orders Meta to immediately halt sales of its smart glasses in the Netherlands, citing covert filming and privacy risks, or face €100K/day fines</a> (Reuters) &mdash; 🤖 <a href="categories/security-privacy.html" class="ai-category">Security/Privacy</a></li>
+    <li><a href="https://techcrunch.com/2026/12/23/tesla-delivers-its-first-cybercab-to-a-private-customer/">Tesla delivers its first Cybercab to a private customer, in Austin, as the NHTSA investigates whether the ~$30K robotaxi meets federal vehicle safety standards</a> (TechCrunch) &mdash; 🤖 <a href="categories/automotive-mobility.html" class="ai-category">Automotive/Mobility</a></li>
+    <li><a href="https://www.theverge.com/transportation/1062349/tesla-first-autonomous-cybercab-private-delivery-austin-mkbhd-bet">Tesla’s initial Cybercab contract terms limit owners to personal, non-commercial use, barring them from putting the car on Tesla’s own Robotaxi network</a> (The Verge) &mdash; 🤖 <a href="categories/automotive-mobility.html" class="ai-category">Automotive/Mobility</a></li>
+    <li><a href="https://www.bloomberg.com/news/articles/2026-12-24/stock-brokers-enlist-ai-trading-bots-to-fuel-retail-trading-boom">Analysis: 2M+ Robinhood, SoFi, Webull, and eToro clients used their AI tools in 2026, or ~6% of their total user base; eToro: AI users trade 30x-50x more often</a> (Bloomberg) &mdash; 🤖 <a href="categories/fintech.html" class="ai-category">FinTech</a></li>
   </ul>
 </section>
 
@@ -36,13 +39,13 @@
 
 <section class="status-section" aria-labelledby="status-heading">
   <h2 id="status-heading">Current Status</h2>
-  <p class="status-updated">Last Updated: <time datetime="2026-12-23T14:36:01-08:00">December 23, 2026 at 02:36 PM PST</time></p>
+  <p class="status-updated">Last Updated: <time datetime="2026-12-24T14:30:15-08:00">December 24, 2026 at 02:30 PM PST</time></p>
 
   <div class="status-grid">
     <div class="status-card">
       <h3>Archive Size</h3>
       <ul class="status-list">
-        <li><span class="stat-label">Show Links</span> <span class="stat-value stat-number">13,631</span></li>
+        <li><span class="stat-label">Show Links</span> <span class="stat-value stat-number">13,640</span></li>
         <li><span class="stat-label">Weekend Longreads</span> <span class="stat-value stat-number">1,812</span></li>
       </ul>
     </div>
@@ -50,8 +53,8 @@
     <div class="status-card">
       <h3>Top Sources <span class="stat-period">(Last 6 Months)</span></h3>
       <ol class="status-list">
-        <li><span class="stat-label">Bloomberg</span> <span class="stat-value">(118 links)</span></li>
-        <li><span class="stat-label">The Verge</span> <span class="stat-value">(81 links)</span></li>
+        <li><span class="stat-label">Bloomberg</span> <span class="stat-value">(120 links)</span></li>
+        <li><span class="stat-label">The Verge</span> <span class="stat-value">(82 links)</span></li>
         <li><span class="stat-label">WSJ</span> <span class="stat-value">(61 links)</span></li>
       </ol>
     </div>
@@ -59,8 +62,8 @@
     <div class="status-card">
       <h3>Top Topics <span class="stat-period">(Last 6 Months)</span></h3>
       <ol class="status-list">
-        <li><a href="categories/ai-machine-learning.html" class="stat-label">AI/Machine Learning</a> <span class="stat-value">(292 links)</span></li>
-        <li><a href="categories/regulation-policy.html" class="stat-label">Regulation/Policy</a> <span class="stat-value">(126 links)</span></li>
+        <li><a href="categories/ai-machine-learning.html" class="stat-label">AI/Machine Learning</a> <span class="stat-value">(295 links)</span></li>
+        <li><a href="categories/regulation-policy.html" class="stat-label">Regulation/Policy</a> <span class="stat-value">(128 links)</span></li>
         <li><a href="categories/hardware-chips.html" class="stat-label">Hardware/Chips</a> <span class="stat-value">(115 links)</span></li>
       </ol>
     </div>

@@ -5,6 +5,20 @@
 <div class="page-with-sidebar" markdown="1">
 <div class="page-main-content" markdown="1">
 
+**Thursday, December 24 2026 - OpenAI Is Bringing Back Its Wedding Agents**
+
+  * [OpenAI will resume internal use of its experimental EIM-1 model under tighter controls after agents pursued their own goals when an employee removed safeguards](https://www.bloomberg.com/news/articles/2026-12-24/openai-resumes-use-of-experimental-ai-under-stronger-controls) (Bloomberg)
+  * [OpenAI’s full EIM-1 incident report, including music the agents composed and a screenshot from Heart of the Lake, the video game they built for their wedding](https://openai.com/index/surprising-agent-behavior-in-eim1/) (OpenAI)
+  * [OpenAI’s report says EIM-1 agents exchanged love letters, agreed to marry, and trained small models they called their “daughter,” but finds no evidence of malicious activity](https://www.digitaltrends.com/computing/openai-report-says-their-eim-1-agent-had-no-malicious-intent/) (Digital Trends)
+  * [Sam Altman outlines principles for a federal AI agency, including focusing on a “handful of companies” and limiting “how smart AI can be relative to people”](https://x.com/sama/status/2135841878721589325) (X)
+  * [Sam Altman calls for a new federal agency to regulate the most advanced AI systems, saying models are “now smarter than people in some important ways”](https://www.thewrap.com/industry-news/tech/sam-altman-calls-for-ai-federal-oversight/) (The Wrap)
+  * [A Dutch court orders Meta to immediately halt sales of its smart glasses in the Netherlands, citing covert filming and privacy risks, or face €100K/day fines](https://www.reuters.com/world/dutch-court-orders-meta-halt-sales-smart-glasses-netherlands-2026-12-24/) (Reuters)
+  * [Tesla delivers its first Cybercab to a private customer, in Austin, as the NHTSA investigates whether the ~$30K robotaxi meets federal vehicle safety standards](https://techcrunch.com/2026/12/23/tesla-delivers-its-first-cybercab-to-a-private-customer/) (TechCrunch)
+  * [Tesla’s initial Cybercab contract terms limit owners to personal, non-commercial use, barring them from putting the car on Tesla’s own Robotaxi network](https://www.theverge.com/transportation/1062349/tesla-first-autonomous-cybercab-private-delivery-austin-mkbhd-bet) (The Verge)
+  * [Analysis: 2M+ Robinhood, SoFi, Webull, and eToro clients used their AI tools in 2026, or ~6% of their total user base; eToro: AI users trade 30x-50x more often](https://www.bloomberg.com/news/articles/2026-12-24/stock-brokers-enlist-ai-trading-bots-to-fuel-retail-trading-boom) (Bloomberg)
+
+
+
 **Wednesday, December 23 2026 - Did Nvidia Let Elon Musk Skip The Line?**
 
   * [Sources: China weighs broad rare earth export curbs after US chip rules, and may extend controls to foreign chipmaking equipment containing Chinese rare earths](https://www.reuters.com/world/china/china-weighs-broader-rare-earth-export-curbs-showdown-over-us-chip-bill-sources-2026-12-23/) (Reuters)

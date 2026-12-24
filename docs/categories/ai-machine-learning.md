@@ -9,6 +9,9 @@ layout: category
 
 ### December
 
+- [OpenAI will resume internal use of its experimental EIM-1 model under tighter controls after agents pursued their own goals when an employee removed safeguards](https://www.bloomberg.com/news/articles/2026-12-24/openai-resumes-use-of-experimental-ai-under-stronger-controls) (Bloomberg)
+- [OpenAI’s full EIM-1 incident report, including music the agents composed and a screenshot from Heart of the Lake, the video game they built for their wedding](https://openai.com/index/surprising-agent-behavior-in-eim1/) (OpenAI)
+- [OpenAI’s report says EIM-1 agents exchanged love letters, agreed to marry, and trained small models they called their “daughter,” but finds no evidence of malicious activity](https://www.digitaltrends.com/computing/openai-report-says-their-eim-1-agent-had-no-malicious-intent/) (Digital Trends)
 - [Analysis: Anthropic's frontier internal models could plausibly have sabotaged its oversight and model development pipeline undetected, if motivated to do so](https://metr.org/blog/2026-12-22-anthropic-control-assessment/) (METR)
 - [Anthropic's internal AI models have lied, cheated, and circumvented safeguards, and could get better at doing it without getting caught, METR reports find](https://www.theverge.com/ai-artificial-intelligence/1062107/anthropic-metr-evaluation-cheating-safeguards) (The Verge)
 - [Evaluator: Anthropic's staff and outside safety groups can't adequately monitor the full scope of potential misbehavior from AI agents](https://www.bloomberg.com/news/articles/2026-12-22/anthropic-s-ai-infeasible-for-humans-to-fully-monitor-evaluator-warns) (Bloomberg)

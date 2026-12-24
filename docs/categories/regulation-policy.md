@@ -9,6 +9,8 @@ layout: category
 
 ### December
 
+- [Sam Altman outlines principles for a federal AI agency, including focusing on a “handful of companies” and limiting “how smart AI can be relative to people”](https://x.com/sama/status/2135841878721589325) (X)
+- [Sam Altman calls for a new federal agency to regulate the most advanced AI systems, saying models are “now smarter than people in some important ways”](https://www.thewrap.com/industry-news/tech/sam-altman-calls-for-ai-federal-oversight/) (The Wrap)
 - [Sources: China weighs broad rare earth export curbs after US chip rules, and may extend controls to foreign chipmaking equipment containing Chinese rare earths](https://www.reuters.com/world/china/china-weighs-broader-rare-earth-export-curbs-showdown-over-us-chip-bill-sources-2026-12-23/) (Reuters)
 - [SemiAnalysis: Congress is sleepwalking into an AI war with China after passing the biggest export control package ever](https://newsletter.semianalysis.com/p/congress-is-sleepwalking-into-war) (SemiAnalysis)
 - [The House votes 331-0 to pass a chip export package with the AI Overwatch, MATCH, and Chip Security Acts, sending it to Trump after unanimous Senate approval](https://www.cnbc.com/2026/12/21/house-ai-chip-export-control-nvidia.html) (CNBC)

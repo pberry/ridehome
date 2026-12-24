@@ -7,6 +7,11 @@ layout: category
 
 ## 2026
 
+### December
+
+- [Tesla delivers its first Cybercab to a private customer, in Austin, as the NHTSA investigates whether the ~$30K robotaxi meets federal vehicle safety standards](https://techcrunch.com/2026/12/23/tesla-delivers-its-first-cybercab-to-a-private-customer/) (TechCrunch)
+- [Tesla’s initial Cybercab contract terms limit owners to personal, non-commercial use, barring them from putting the car on Tesla’s own Robotaxi network](https://www.theverge.com/transportation/1062349/tesla-first-autonomous-cybercab-private-delivery-austin-mkbhd-bet) (The Verge)
+
 ### November
 
 - [Uber quietly launched Uber Kids as a pilot in three US cities for kids as young as 10, building on its teen ride-hailing service for those aged 13 to 17](https://techcrunch.com/2026/11/19/uber-tests-rides-for-kids-as-young-as-10-with-extra-pay-for-drivers/) (TechCrunch)
