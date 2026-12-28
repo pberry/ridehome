@@ -1,5 +1,7 @@
 {% include_relative _includes/wrapped-header.md year="2022" %}
 
+_Generated 01/14/26_
+
 ---
 
 ## 📅 Episodes & Coverage
@@ -113,4 +115,4 @@ The tech companies that dominated headlines in 2022:
 
 ---
 
-_Generated 01/14/26_ | _Data source: docs/all-links-2022.md and docs/longreads-2022.md_
+_Data source: docs/all-links-2022.md and docs/longreads-2022.md_

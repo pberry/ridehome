@@ -6,6 +6,9 @@ The format is based on [Keep a Changelog](https://keepachangelog.com/en/1.0.0/).
 
 ## [Unreleased]
 
+### Changed
+- Display the generation date near the top of Wrapped reports, using Pacific time for new reports and preserving the dates of existing reports.
+
 ### Added
 - **Festive Wrapped styling** 🎄 - Year-end Wrapped pages get holiday cheer via CSS
   - Twinkling string of lights, gentle CSS snowfall, candy-cane `h2` underlines, garland section dividers with 🎁/⛄/🔔 ornaments, present-wrapped tables with gold podium ribbons, and a holiday greeting card
