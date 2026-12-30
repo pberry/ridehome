@@ -1,5 +1,7 @@
 {% include_relative _includes/wrapped-header.md year="2026" %}
 
+_Generated 12/27/26_
+
 ---
 
 ## 📅 Episodes & Coverage
@@ -114,4 +116,4 @@ The tech companies that dominated headlines in 2026:
 
 ---
 
-_Generated 12/27/26_ | _Data source: docs/all-links-2026.md and docs/longreads-2026.md_
+_Data source: docs/all-links-2026.md and docs/longreads-2026.md_

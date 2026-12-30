@@ -1,5 +1,7 @@
 {% include_relative _includes/wrapped-header.md year="2023" %}
 
+_Generated 01/14/26_
+
 ---
 
 ## 📅 Episodes & Coverage
@@ -114,4 +116,4 @@ The tech companies that dominated headlines in 2023:
 
 ---
 
-_Generated 01/14/26_ | _Data source: docs/all-links-2023.md and docs/longreads-2023.md_
+_Data source: docs/all-links-2023.md and docs/longreads-2023.md_

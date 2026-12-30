@@ -297,7 +297,10 @@ def generate_markdown_report(stats):
     avg_daily = daily_links / daily_dates if daily_dates > 0 else 0
     avg_longreads = longreads_links / longreads_dates if longreads_dates > 0 else 0
 
+    generated_date = datetime.now(PACIFIC_TZ).strftime("%m/%d/%y")
     md = f"""{{% include_relative _includes/wrapped-header.md year="{year}" %}}
+
+_Generated {generated_date}_
 
 ---
 
@@ -433,7 +436,7 @@ def generate_markdown_report(stats):
 
     md += f"**The Ride Home covered {coverage:.1f}% of {year}**, bringing tech news to thousands of listeners.\n\n"
 
-    md += f"---\n\n_Generated {datetime.now().strftime('%D')}_ | _Data source: docs/all-links-{year}.md and docs/longreads-{year}.md_\n"
+    md += f"---\n\n_Data source: docs/all-links-{year}.md and docs/longreads-{year}.md_\n"
 
     return md
 

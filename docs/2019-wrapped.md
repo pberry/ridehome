@@ -1,5 +1,7 @@
 {% include_relative _includes/wrapped-header.md year="2019" %}
 
+_Generated 01/14/26_
+
 ---
 
 ## 📅 Episodes & Coverage
@@ -112,4 +114,4 @@ The tech companies that dominated headlines in 2019:
 
 ---
 
-_Generated 01/14/26_ | _Data source: docs/all-links-2019.md and docs/longreads-2019.md_
+_Data source: docs/all-links-2019.md and docs/longreads-2019.md_
