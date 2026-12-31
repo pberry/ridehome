@@ -18,6 +18,7 @@ The format is based on [Keep a Changelog](https://keepachangelog.com/en/1.0.0/).
 - **`extract.py --dry-run`** lists what would be added or corrected without saving, and **`--date`** processes episodes from specific days, however old
 
 ### Changed
+- **The homepage takes its show links and longreads years from the archive** instead of file names in `docs/`. Only Wrapped reports are still looked up there. Two year page settings that did nothing are gone. No page changed
 - **Reading notes has one home** - New `episode_notes.py` turns an episode's notes into links, replacing `html_parser.py` and half of `episode_ingest.py`
   - Tests put notes in and check the links that come out. Nine of the old ones tested patterns the daily run no longer used
 - **Reading the archive has one home** - New `archive.py` reads every link once, and all pages and Wrapped reports work from that instead of ten queries of their own. No page changed

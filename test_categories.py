@@ -35,7 +35,7 @@ class TestCategoryIdentity(unittest.TestCase):
         self.assertEqual(category_page('Hardware/Chips'), 'categories/hardware-chips.html')
 
 
-class TestHomepageCategories(unittest.TestCase):
+class TestHomepageNavigation(unittest.TestCase):
     def test_lists_categories_with_links_by_their_real_names(self):
         with tempfile.TemporaryDirectory() as folder:
             links = [link(category=category) for category in ('IPO', 'FinTech', 'IPO', None)]
@@ -48,6 +48,16 @@ class TestHomepageCategories(unittest.TestCase):
         column = page.split('<h3>Categories</h3>')[1].split('</ul>')[0]
         self.assertEqual(re.findall(r'<a href="(.*?)">(.*?)</a>', column),
                          [('categories/fintech.html', 'FinTech'), ('categories/ipo.html', 'IPO')])
+
+    def test_years_come_from_the_links(self):
+        with tempfile.TemporaryDirectory() as docs:
+            # A leftover page for a year without links must not be listed
+            open(os.path.join(docs, 'all-links-2017.md'), 'w').close()
+            page = generate_index_content(
+                [link(date='2026-01-05'), link(date='2025-12-30'), link(date='2025-12-19', link_type='longread')], docs)
+
+        self.assertEqual(re.findall(r'(all-links-\d+|longreads-\d+)\.html', page),
+                         ['all-links-2026', 'longreads-2025', 'all-links-2025'])
 
 
 if __name__ == '__main__':

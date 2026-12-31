@@ -16,8 +16,6 @@ PAGE_CONFIGS = {
         'output_prefix': 'all-links',
         'link_type': 'showlink',
         'header_template': 'showlinks-header.md',
-        'deprecation_notice': None,  # Removed: already in header include
-        'header_spacing': '\n\n',  # Double newline after date header
         'frontmatter': None,
         'include_episode_title': True,  # Show episode titles for showlinks
     },
@@ -25,8 +23,6 @@ PAGE_CONFIGS = {
         'output_prefix': 'longreads',
         'link_type': 'longread',
         'header_template': 'longreads-header.md',
-        'deprecation_notice': None,
-        'header_spacing': '\n',  # Single newline after date header
         'frontmatter': '---\ntitle: Weekend Longreads {year}\n---\n',
         'include_episode_title': False,  # No episode titles for longreads
     }
@@ -73,11 +69,6 @@ def generate_markdown_content(year, links, config):
     parts.append(f"{{% include_relative _includes/{config['header_template']} %}}")
     parts.append('')
 
-    # Add deprecation notice if specified
-    if config['deprecation_notice']:
-        parts.append(config['deprecation_notice'])
-        parts.append('')
-
     # Add AUTO-GENERATED marker
     parts.append('<!-- AUTO-GENERATED CONTENT BELOW -->')
     parts.append('')
@@ -97,7 +88,7 @@ def generate_markdown_content(year, links, config):
             include_episode_title=config.get('include_episode_title', False)
         )
         parts.append(header)
-        parts.append(config['header_spacing'].rstrip())  # Remove trailing newlines (we'll add them consistently)
+        parts.append('')
 
         # Links as markdown list
         for link in date_links:

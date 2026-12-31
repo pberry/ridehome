@@ -3,7 +3,7 @@
 """
 Content for the homepage, index.md; rebuild_all.py writes the file.
 Builds recent/archive navigation based on current year.
-Only links to files that actually exist.
+Show links and longreads years come from the links, Wrapped years from the docs folder.
 """
 import os
 from pathlib import Path
@@ -23,48 +23,20 @@ def get_most_recent_episode(links):
     return next(iter(group_by_episode(shows).values()), [])
 
 
-def scan_existing_files(docs_dir='docs'):
+def find_years(links, docs_dir='docs'):
     """
-    Scan docs directory for existing files.
+    Return the years that have a page of each kind, newest first.
 
-    Returns:
-        dict: {
-            'showlinks': [2026, 2025, ...],
-            'longreads': [2025, 2024, ...],
-            'wrapped': [2025, 2024, ...]
-        }
+    The build writes a show links and a longreads page for every year with such
+    links. Wrapped reports are written on request, so only the folder knows them.
     """
-    docs_path = Path(docs_dir)
-    existing = {
-        'showlinks': [],
-        'longreads': [],
-        'wrapped': []
+    wrapped = {path.stem.removesuffix('-wrapped') for path in Path(docs_dir).glob('*-wrapped.md')}
+    years = {
+        'showlinks': {link.year for link in links if link.link_type == 'showlink'},
+        'longreads': {link.year for link in links if link.link_type == 'longread'},
+        'wrapped': {int(year) for year in wrapped if year.isdigit()},
     }
-
-    # Find showlinks files (all-links-YYYY.md)
-    for file in docs_path.glob('all-links-*.md'):
-        year = file.stem.replace('all-links-', '')
-        if year.isdigit():
-            existing['showlinks'].append(int(year))
-
-    # Find longreads files (longreads-YYYY.md)
-    for file in docs_path.glob('longreads-*.md'):
-        year = file.stem.replace('longreads-', '')
-        if year.isdigit():
-            existing['longreads'].append(int(year))
-
-    # Find wrapped files (YYYY-wrapped.md)
-    for file in docs_path.glob('*-wrapped.md'):
-        year = file.stem.replace('-wrapped', '')
-        if year.isdigit():
-            existing['wrapped'].append(int(year))
-
-    # Sort years descending
-    existing['showlinks'].sort(reverse=True)
-    existing['longreads'].sort(reverse=True)
-    existing['wrapped'].sort(reverse=True)
-
-    return existing
+    return {kind: sorted(found, reverse=True) for kind, found in years.items()}
 
 
 def format_recent_shows_section(links):
@@ -127,8 +99,7 @@ def generate_index_content(links, docs_dir='docs', today=None):
     today = today or archive.today()
     current_year = links[0].year if links else today.year
 
-    # Scan filesystem for existing files
-    existing = scan_existing_files(docs_dir)
+    existing = find_years(links, docs_dir)
 
     # Get most recent episode
     recent_episode = get_most_recent_episode(links)
