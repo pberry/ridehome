@@ -64,7 +64,7 @@ uv run python test_episode_notes.py TestShowLinks.test_list_below_links_header
 2. **Episode ingest** (`episode_ingest.py`): from feed episodes to stored links
    - Considers the episodes from the last 14 days on every run, or those named with `--date`
    - Matches episodes by feed id (`episode_guid`), because titles and dates change and two episodes can share a day
-   - The host edits notes after release: new links are added, a changed title, address or source is corrected, nothing is deleted
+   - The host edits notes after release: new links are added, a changed title, address, source or link type is corrected, nothing is deleted
    - Warns when recent notes mention links or longreads but none could be read
 
    - Source names live in `sources.py`. To merge or rename one, edit its lists; the next run applies them to every stored link

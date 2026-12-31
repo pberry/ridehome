@@ -149,6 +149,20 @@ class TestChangedEpisodes(IngestTest):
         self.ingest(episode('e1', links('B')))
         self.assertEqual(self.titles(), ['A', 'B'])
 
+    def test_longreads_header_added_later(self):
+        """The notes first list a longread among the show links, then under its own header"""
+        result = self.ingest(episode('e1', '<p>Links:</p>' + links('A') + '<p>Weekend Longreads:</p>' + links('B')))
+        self.assertEqual((result.added, result.corrected), (0, 1))
+        self.assertEqual(result.changes, ['~ 2026-11-10 type: B: showlink → longread'])
+        self.assertEqual((self.titles(), self.titles('longread')), (['A'], ['B']))
+
+    def test_longreads_stay_longreads_when_their_header_disappears(self):
+        """April 17, 2020: the longreads are stored right, but the notes no longer yield them as longreads"""
+        self.ingest(episode('e1', '<p>Weekend Longreads:</p>' + links('C')))
+        result = self.ingest(episode('e1', '<p>Links:</p>' + links('A', 'B', 'C')))
+        self.assertEqual((result.added, result.corrected), (0, 0))
+        self.assertEqual(self.titles('longread'), ['C'])
+
     def test_renamed_and_redated_episode_is_not_stored_twice(self):
         result = self.ingest(episode('e1', links('A', 'B', 'C'), title='Renamed', published='2026-11-11 17:00'))
         self.assertEqual(result.added, 1)

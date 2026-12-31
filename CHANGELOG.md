@@ -54,6 +54,7 @@ The format is based on [Keep a Changelog](https://keepachangelog.com/en/1.0.0/).
   - A GitHub Actions warning appears when recent notes mention links or longreads but none could be read
 
 ### Fixed
+- **Longreads added later stayed show links** - When the host put a longreads header above links already stored as show links, the link type was not corrected. Ingest now corrects it. A stored longread stays one when the notes stop yielding it, as on 2020-04-17
 - **Sources written onto pages unescaped** - Current Status, Source Trends and the Wrapped reports now escape sources through `page_text.py`, as the other pages do. A source containing `{%` could have stopped the site build. No page changed
 - **Sponsors stored as show links** - A sponsor list was taken for the show links when it was the only list, or the first of two headed "Links:". 41 such links from 2020 to 2024 were removed
 - **Show links lost** - 19 links were added to four episodes: 2021-04-15, 2021-09-30, 2022-01-15 and 2022-06-06, which had both "WWDC Links:" and "Non-WWDC Links:". The Wrapped reports for 2020, 2021, 2022 and 2024 were rewritten

@@ -120,13 +120,13 @@ def _notes_html(entry):
 def _store(conn, episode, result):
     _claim_links_without_id(conn, episode)
     stored = conn.execute('''
-        SELECT id, url, title, source, date, date_unix, episode_title FROM links
+        SELECT id, url, title, source, link_type, date, date_unix, episode_title FROM links
         WHERE episode_guid = ? ORDER BY id
     ''', (episode.guid,)).fetchall()
 
     # Late links join the episode as it was first stored, even if since renamed or re-dated
     if stored:
-        date, date_unix, episode_title = stored[0][4:]
+        date, date_unix, episode_title = stored[0][5:]
     else:
         date, date_unix, episode_title = str(episode.date), int(episode.published.timestamp()), episode.title
 
@@ -136,7 +136,7 @@ def _store(conn, episode, result):
 
     for link in episode.links:
         if link['url'] in by_url:
-            row_id, _, old_title, old_source = by_url[link['url']][:4]
+            row_id, _, old_title, old_source, old_type = by_url[link['url']][:5]
             if link['title'] and link['title'] != old_title:
                 conn.execute('UPDATE links SET title = ? WHERE id = ?', (link['title'], row_id))
                 result.corrected += 1
@@ -145,6 +145,12 @@ def _store(conn, episode, result):
                 conn.execute('UPDATE links SET source = ? WHERE id = ?', (link['source'], row_id))
                 result.corrected += 1
                 result.changes.append(f"~ {date} source: {link['title']}: {old_source} → {link['source']}")
+            # A longreads header the host adds later turns show links into longreads.
+            # A missing one proves nothing: 2020-04-17 is stored right, but its notes no longer yield longreads
+            if old_type == 'showlink' and link['link_type'] == 'longread':
+                conn.execute('UPDATE links SET link_type = ? WHERE id = ?', (link['link_type'], row_id))
+                result.corrected += 1
+                result.changes.append(f"~ {date} type: {link['title']}: {old_type} → {link['link_type']}")
         elif link['title'] in by_title:
             row_id, old_url = by_title.pop(link['title'])[:2]
             if conn.execute('UPDATE OR IGNORE links SET url = ? WHERE id = ?', (link['url'], row_id)).rowcount:
